@@ -22,7 +22,7 @@ To fill out this form, follow these steps:
 *   **Respondent age**: Enter age in years.
 *   **School or institution**: Enter the name of school or program.
 *   **Participation in civic activities**: Select from the options Volunteering, Student government, Community service, and Advocacy campaigns.
-*   **Interest in future civic engagement**: Select from the options True, Maybe, or False.
+*   **Interest in future civic engagement**: Select from the options Yes, Maybe, or No.
 *   **Barriers for youth engagement**: Describe obstacles for youth participation.
 *   **Preferred program types**: Select all that appeal: Workshops, Mentorship, Volunteer projects, and Internships.
 *   **Support services needed**: Enter needs for support services: Transportation, childcare stipends, etc.

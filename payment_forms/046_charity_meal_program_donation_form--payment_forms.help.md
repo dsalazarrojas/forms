@@ -42,6 +42,6 @@ To complete this form, please follow the steps below:
 * **Tax Receipt Needed** (`tax_receipt`, `select_one`, required): Select "Yes, send receipt" if you need a tax receipt for your donation.
 * **Recognition Preference** (`recognition_preference`, `select_one`, required): Choose how you would like to be recognized for your donation from the options provided.
 * **Interested in Volunteering** (`volunteer_interest`, `select_one`, optional): Select "Yes definitely" if you are interested in volunteering.
-* **Does Your Employer Match Donations** (`corporate_match`, `select_one`, optional): Select "True" if your employer matches donations.
+* **Does Your Employer Match Donations** (`corporate_match`, `select_one`, optional): Select Yes if your employer matches donations.
 * **Dedicate This Donation** (`dedication`, `text`, optional): Provide any dedication you would like to make with your donation.
 * **Additional Comments** (`additional_comments`, `text`, optional): Enter any additional comments or notes about your donation.

@@ -20,7 +20,7 @@ The Kissing Experience Survey is a set of questions designed to collect informat
 * **Favorite Kissing Positions** (3/10)
 	+ Select your most enjoyable kissing positions from the options provided: Top, Side, Chin, Lips, Cheek, or Other (please specify).
 * **What Is The Most Comfortable Kissing Position For You** (4/10)
-	+ Choose the option that best describes your comfort level with kissing, from "True" (comfortable), "False" (uncomfortable), or "Undecided" (neutral).
+	+ Choose the option that best describes your comfort level with kissing, from Yes (comfortable), No (uncomfortable), or "Undecided" (neutral).
 * **What Is Your Preferred Frequency Of Kissing** (5/10)
 	+ Select all the frequencies with which you prefer to kiss, such as "Yes" for frequent or "No" for infrequent.
 * **How Long Do You Like To Kiss** (6/10)

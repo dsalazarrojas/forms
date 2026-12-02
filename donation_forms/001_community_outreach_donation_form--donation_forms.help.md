@@ -27,5 +27,5 @@ To complete this form, please follow these steps:
 * **Donation designation or program (Donation designation or program)** (`text`, optional): Specify the project or program for this gift or leave blank for the general fund.
 * **Mailing address (Mailing address)** (`text`, optional): Enter your street address, city, state, and postal code.
 * **Payment method (Payment method)** (`select_one`, required): Select credit card, bank transfer, check, or online payment.
-* **Opt in for acknowledgement and updates (Opt in for acknowledgement and updates)** (`select_one`, optional): Select "True" to receive newsletters and impact reports.
+* **Opt in for acknowledgement and updates (Opt in for acknowledgement and updates)** (`select_one`, optional): Select Yes to receive newsletters and impact reports.
 * **Additional notes or instructions (Additional notes or instructions)** (`text`, optional): Enter any special instructions related to your donation, if needed.

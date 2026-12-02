@@ -22,6 +22,6 @@ To complete this form, follow these steps:
 * **Measurement two millimeters** (`measurement_2`, number, optional): Enter the measurement of the second dimension in millimeters, if required.
 * **Condition notes** (`condition_notes`, text, optional): Add any observations or notes about the blade's condition.
 * **Follow up required** (`follow_up_required`, select_one, required): Select 'True' if follow-up actions are needed.
-* **Follow up actions** (`follow_up_actions`, text, optional): Describe the recommended follow-up actions if 'True' is selected. 
+* **Follow up actions** (`follow_up_actions`, text, optional): Describe the recommended follow-up actions if Yes is selected. 
 
 Note: Please ensure that all fields with 'True' as 'required' are filled out. The fields with 'False' as 'required' are optional.

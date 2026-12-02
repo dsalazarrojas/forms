@@ -19,4 +19,4 @@ To complete the Quality Inspection Incident Form, follow these steps:
 * **Incident Description** (text, required/optional): Provide a detailed description of the incident.
 * **Root Cause** (text, required/optional): Identify the root cause of the incident.
 * **Corrective Actions** (text, required/optional): Describe the actions taken or planned to address the incident.
-* **Incident Resolved** (select one, required/optional): Mark whether the incident was resolved (True), not resolved (False), or not yet (Not Yet).
+* **Incident Resolved** (select one, required/optional): Mark whether the incident was resolved (Yes), not resolved (No), or not yet (Not Yet).

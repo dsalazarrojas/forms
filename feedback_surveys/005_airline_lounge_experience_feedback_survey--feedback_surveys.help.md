@@ -37,4 +37,4 @@ This form is designed to gather feedback from visitors to our airline lounges. Y
 * **Suggestions for Improvement** (`improvement_suggestions`, text, False): Share any suggestions you may have for us.
 * **Will you visit this lounge again?** (`visit_again`, select_one, True): Let us know if you'll visit this lounge again (Definitely, Likely, Unlikely).
 
-Note: This guide assumes that all fields are required unless otherwise specified as Optional or False.
+Note: This guide assumes that all fields are required unless otherwise specified as Optional or No.

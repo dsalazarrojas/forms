@@ -49,22 +49,22 @@ To complete this form, please follow these steps:
 	+ Moderate
 	+ High
 * **Health Certificate** (`health_certificate`, select_one, required): Confirm if you have received a health certificate or test results:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Test Results** (`test_results`, select_one, required): Report if you have received test results:
-	+ True
+	+ Yes
 	+ False
 	+ Not Done
 * **Travel Restrictions** (`travel_restrictions`, select_one, required): Report if there are any travel restrictions:
-	+ True
+	+ Yes
 	+ False
 * **Contact Tracing** (`contact_tracing`, select_one, required): Confirm if contact tracing is required:
-	+ True
+	+ Yes
 	+ False
 * **Self Isolation** (`self_isolation`, select_one, required): Confirm if you are self-isolating:
-	+ True
+	+ Yes
 	+ False
 * **Health Clinics** (`health_clinics`, select_one, required): Report if you have visited a health clinic:
-	+ True
+	+ Yes
 	+ False

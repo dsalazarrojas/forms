@@ -20,7 +20,7 @@ To complete this form, simply follow these steps:
 * **Data Classification** (`data_classification`, select_one, optional): Choose the classification of data that applies to your organization. This could be "public", "private", or "confidential".
 * **Security Standards** (`security_standards`, text, optional): Enter any security standards or regulations that your organization adheres to.
 * **Data Protection** (`data_protection`, select_multiple, optional): Select all the data protection measures that apply to your organization. This could include "firewall", "antivirus", or "backup".
-* **Incident Response** (`incident_response`, select_multiple, optional): Select all the incident response procedures that apply to your organization. This could be "True" or "False" depending on whether you have incident response procedures in place.
+* **Incident Response** (`incident_response`, select_multiple, optional): Select all the incident response procedures that apply to your organization. This could be Yes or No depending on whether you have incident response procedures in place.
 * **Security Practices** (`security_practices`, text, optional): Enter any security practices or protocols that your organization follows.
 * **Compliance Reporting** (`compliance_reporting`, text, optional): Enter any information about compliance reporting requirements or procedures.
 

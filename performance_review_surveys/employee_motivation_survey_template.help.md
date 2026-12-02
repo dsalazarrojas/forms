@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
 
 ### Do you feel supported in your professional development?
 * **Do you feel supported in your professional development?** (Single): Answer this question with the provided options:
-	+ True
+	+ Yes
 	+ False
 	+ Partially
 

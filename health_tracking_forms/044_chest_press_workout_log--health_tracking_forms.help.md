@@ -54,7 +54,7 @@ To complete this form, follow these steps:
 * **Rest Between Sets** (Optional): Enter the average rest time in seconds.
 * **Warm-up Sets** (Optional): Enter the number of warm-up sets completed.
 * **Did You Use a Spotter?** (Required): Select whether a spotter was present:
-	+ True
+	+ Yes
 	+ False
 * **Form Quality** (Required): Select your form quality:
 	+ Excellent
@@ -76,7 +76,7 @@ To complete this form, follow these steps:
 * **Did You Set a Personal Record?** (Required): Select whether you set a new personal record:
 	+ Yes, new max
 	+ Yes, new reps
-	+ False
+	+ No
 * **Workout Notes** (Optional): Enter any notes about the workout.
 * **Next Workout Goals** (Optional): Enter your goals for the next workout.
 * **Coach Name** (Optional): Enter the name of your coach if applicable.

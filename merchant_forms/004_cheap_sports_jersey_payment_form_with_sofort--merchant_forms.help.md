@@ -28,8 +28,8 @@ This form is designed to collect information from customers for payment processi
 * **Jersey size** (`jersey_size`, select_one, required): Select the desired jersey size.
 * **Jersey color** (`jersey_color`, select_one, required): Select the desired jersey color.
 * **Do you want player name and number?** (`player_customization`, select_one, required): If you would like to customize your jersey with a player's name and number, select "True".
-* **Player name for customization** (`player_name`, text, optional): If you selected "True" for the previous field, enter the player's name here.
-* **Player number for customization** (`player_number`, number, optional): If you selected "True" for the previous field, enter the player's number here.
+* **Player name for customization** (`player_name`, text, optional): If you selected Yes for the previous field, enter the player's name here.
+* **Player number for customization** (`player_number`, number, optional): If you selected Yes for the previous field, enter the player's number here.
 * **Quantity** (`quantity`, number, required): Specify the quantity of jerseys you would like to order.
 * **Unit price** (`unit_price`, number, required): Enter the unit price for the order (this will be used to calculate the total cost).
 * **Shipping address** (`shipping_address`, text, required): Fill in your shipping address, including city, state or province, and postal code.
@@ -38,7 +38,7 @@ This form is designed to collect information from customers for payment processi
 * **Postal code** (`postal_code`, text, required): Enter the postal code of your shipping address.
 * **Country** (`country`, text, required): Enter the country of your shipping address.
 * **Shipping method** (`shipping_method`, select_one, required): Select your preferred shipping method.
-* **Add gift wrapping?** (`gift_wrap`, select_one, optional): If you would like to add gift wrapping to your order, select "True".
+* **Add gift wrapping?** (`gift_wrap`, select_one, optional): If you would like to add gift wrapping to your order, select Yes.
 * **Special instructions or notes** (`order_notes`, text, optional): Enter any special instructions or notes for the order.
 * **Payment method** (`payment_method`, select_one, required): Select your preferred payment method.
 * **Billing address same as shipping?** (`billing_same`, select_one, required): Confirm whether your billing address is the same as your shipping address.

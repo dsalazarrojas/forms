@@ -28,7 +28,7 @@ To fill out this form, follow these steps:
 * **Feedback for Nurse** (`doctor_appointment_feedback_form_nurse_name`, text, optional): Enter the name of the nurse who treated you. This field is optional.
 * **Doctor** (`doctor_appointment_feedback_form_doctor_name_2`, text, optional): Enter the name of the doctor who treated you. This field is optional.
 * **Comments** (`doctor_appointment_feedback_form_comments`, text, required): Enter any comments about your experience.
-* **Agreed on Recommendations** (`doctor_appointment_feedback_form_agreed_on_recommendations`, select_multiple, optional): Select whether you agreed on the recommended treatments or not (True, False, or Not Sure).
+* **Agreed on Recommendations** (`doctor_appointment_feedback_form_agreed_on_recommendations`, select_multiple, optional): Select whether you agreed on the recommended treatments or not (Yes, No, or Not Sure).
 * **Recommendations** (`doctor_appointment_feedback_form_recommendations`, text, required): Enter any recommended treatments or actions.
 * **Recommendations for** (`doctor_appointment_feedback_form_recommendations_for`, select_one, optional): Select whether you recommend this doctor or not (Yes or No).
 * **Suggestions** (`doctor_appointment_feedback_form_suggestions`, text, required): Enter any suggestions for improvement.

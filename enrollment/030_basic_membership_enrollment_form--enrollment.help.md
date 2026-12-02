@@ -26,8 +26,8 @@ The Basic Membership Enrollment Form is used to collect information for enrollme
 * **Select your areas of interest** (`interests`, `select_multiple`, optional): Choose one or more areas of interest that you'd like to participate in (Sports, Recreation, Wellness, Social Events, Professional Development, Community Service, Other).
 * **Preferred activities** (`preferred_activities`, `text`, optional): Enter any preferred activities you'd like to participate in.
 * **Preferred communication method** (`communication_method`, `select_one`, optional): Select your preferred method of communication (Email, Phone, Text Message, Mail, No Contact).
-* **Subscribe to newsletter** (`newsletter_subscription`, `select_one`, optional): Choose whether you'd like to subscribe to the newsletter (True, False).
-* **Receive event notifications** (`event_notifications`, `select_one`, optional): Choose whether you'd like to receive event notifications (True, False).
+* **Subscribe to newsletter** (`newsletter_subscription`, `select_one`, optional): Choose whether you'd like to subscribe to the newsletter (Yes, No).
+* **Receive event notifications** (`event_notifications`, `select_one`, optional): Choose whether you'd like to receive event notifications (Yes, No).
 * **Preferred payment method** (`payment_method`, `select_one`, optional): Select your preferred payment method (Credit Card, Debit Card, Check, Bank Transfer, PayPal, Cash).
 * **Billing frequency** (`billing_frequency`, `select_one`, optional): Select the billing frequency that suits your needs (Monthly, Quarterly, Annually).
 * **Emergency contact name** (`emergency_contact_name`, `text`, optional): Enter the name of your emergency contact.

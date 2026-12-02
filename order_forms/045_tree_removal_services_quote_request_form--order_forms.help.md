@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 * **Quote Request** (`Quote Request`, text, optional): A brief description of your request.
 * **Property Address** (`Property Address`, text, optional): Enter your property address where the tree removal service will be performed.
 * **Service Type** (`Service Type`, select_one, optional): Select the type of service you are requesting (Tree, Branch, Stump, or Root removal).
-* **Removal Service Required** (`Removal Service Required`, select_multiple, optional): Check "True" if you need the tree removal service. 
+* **Removal Service Required** (`Removal Service Required`, select_multiple, optional): Check Yes if you need the tree removal service. 
 * **Contact First Name** (`Contact First Name`, text, optional): Enter your first name.
 * **Contact Last Name** (`Contact Last Name`, text, optional): Enter your last name.
 * **Contact Email** (`Contact Email`, email, optional): Enter your email address.

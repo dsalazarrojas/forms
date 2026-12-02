@@ -23,7 +23,7 @@ This survey is intended to gather feedback on the accuracy and precision of our 
 * **Impact of inaccuracy** (Text, Optional): Describe the consequences of inaccuracies you've observed.
 * **Examples of inaccuracy** (Text, Optional): If you have specific examples, please provide them here.
 * **Suggestions for correction** (Text, Optional): Offer practical steps to improve the accuracy of the product or service.
-* **Willingness to discuss further** (Select one, Optional): If you're open to discussing your feedback with our team, select "True". Otherwise, select "False".
+* **Willingness to discuss further** (Select one, Optional): If you're open to discussing your feedback with our team, select Yes. Otherwise, select No.
 * **Additional comments** (Text, Optional): Any other feedback or comments about the product or service.
 
 Tips:

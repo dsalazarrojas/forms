@@ -32,7 +32,7 @@ This form is used to assess the engagement and effectiveness of the training pro
 * **Attendees** (`attendees`, text, optional): Please enter the names of the attendees.
 * **Attendees Count** (`attendees_count`, number, optional): Please enter the number of attendees.
 * **Session Date** (`session_date`, date, optional): Please enter the date of the training session.
-* **Submitted** (`submitted`, select_multiple, optional): Please indicate if you have submitted this form before, with the options: True, False.
+* **Submitted** (`submitted`, select_multiple, optional): Please indicate if you have submitted this form before, with the options: Yes, No.
 * **Submitted On** (`submitted_on`, date, optional): Please enter the date you submitted the form.
 * **Session Type** (`session_type`, select_one, optional): Please select the type of training session you attended, with the options: Instructor Led, Self Paced, Virtual Class.
 * **Session Location** (`session_location`, select_one, optional): Please select the location of the training session, with the options: Online, Offline.

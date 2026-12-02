@@ -26,4 +26,4 @@ This guide will walk you through the process of completing the Hotel Meal Servic
 * **Assigned To** (`assigned_to`, select_one, optional): Choose the staff member you would like to be assigned to (e.g., Chatjimmy, John Doe).
 * **Status** (`status`, select_one, optional): Select the status of your meal request (e.g., In progress, Completed, Pending).
 * **Note** (`note`, note, optional): Add any additional notes about your meal request.
-* **Confirmation** (`confirmation`, select_one, optional): Indicate whether you've received confirmation of your meal request from our team (e.g., True, False).
+* **Confirmation** (`confirmation`, select_one, optional): Indicate whether you've received confirmation of your meal request from our team (e.g., Yes, No).

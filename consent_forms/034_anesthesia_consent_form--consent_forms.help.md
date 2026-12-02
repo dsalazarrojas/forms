@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ *Required field*.
 * **Risks explained to patient**: Confirm whether the patient has been informed about the risks associated with the procedure.
 	+ *Required field*.
-	+ Options: 'True' or 'False'.
+	+ Options: Yes or No.
 * **Known allergies**: List any known allergies or adverse reactions.
 	+ *Optional field*.
 * **Signature printed name**: Enter the patient's printed name to signify their consent.

@@ -50,7 +50,7 @@ To complete this form, follow these steps:
 ### Certification Issued
 * **Certification Issued** (`certification_issued`, select_one, required)
 	+ Select one of the following options:
-		- True
+		- Yes
 		- False
 		- Pending
 

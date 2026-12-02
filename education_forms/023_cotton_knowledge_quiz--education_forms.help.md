@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 * **Quiz Score (5)** (`quiz_score`, number, optional): Enter your quiz score out of 100.
 * **Quiz Score Out of (6)** (`quiz_score_out_of`, number, optional): This field is for the maximum possible score.
 * **Quiz Submission (7)** (`quiz_submission`, select_multiple, optional): Choose your submission method:
-	+ True
+	+ Yes
 	+ False
 	+ maybe
 * **Quiz Submission Method (8)** (`quiz_submission_method`, select_one, optional): Choose how you submit your quiz:
@@ -39,7 +39,7 @@ To complete this form, follow these steps:
 * **Quiz Completion Notes (12)** (`quiz_completion_notes`, note, optional): Add any additional comments or notes about your quiz completion.
 * **Quiz Completion Notes (13)** (`quiz_completion_notes`, note, optional): Another field for additional comments or notes.
 * **Email Notification (14)** (`email_notification`, select_one, optional): Choose if you want to receive email notifications:
-	+ True
+	+ Yes
 	+ False
 * **Email Notification Time (15)** (`email_notification_time`, select_one, optional): Choose the time for email notifications:
 	+ 1 minute
@@ -50,7 +50,7 @@ To complete this form, follow these steps:
 	+ minutes
 	+ hours
 * **Quiz Participation (17)** (`quiz_participation`, select_one, optional): Choose if you participate in quizzes:
-	+ True
+	+ Yes
 	+ False
 * **Quiz Participation Time (18)** (`quiz_participation_time`, select_one, optional): Choose the time you participate in quizzes:
 	+ 1 minute

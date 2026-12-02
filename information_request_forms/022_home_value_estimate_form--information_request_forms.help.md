@@ -22,16 +22,16 @@ This form is divided into multiple pages, each with a specific purpose. Please r
 * **Lot Size** (Number field, required) - This field is used to collect the total lot size of the property.
 
 ### 6. Is the property a single-story or multi-story?
-* **Is the Property a Single-Story or Multi-Story?** (Select One field, not required) - This field is used to collect information about the number of stories in the property. Please select from the options: "True" or "False".
+* **Is the Property a Single-Story or Multi-Story?** (Select One field, not required) - This field is used to collect information about the number of stories in the property. Please select from the options: Yes or No.
 
 ### 7. How many stories is the property?
 * **Number of Stories** (Select Multiple field, not required) - This field is used to collect information about the number of stories in the property. Please select all that apply from the options: "Yes", "No", or "Other" (if the property has a different number of stories).
 
 ### 8. What is the property type?
-* **Is this Property a Single-Family or Multi-Family Property?** (Select One field, not required) - This field is used to collect information about the type of property. Please select from the options: "True" or "False".
+* **Is this Property a Single-Family or Multi-Family Property?** (Select One field, not required) - This field is used to collect information about the type of property. Please select from the options: Yes or No.
 
 ### 9. Is this a mobile home?
-* **Is this a Mobile Home?** (Select One field, not required) - This field is used to collect information about the type of property. Please select from the options: "True" or "False".
+* **Is this a Mobile Home?** (Select One field, not required) - This field is used to collect information about the type of property. Please select from the options: Yes or No.
 
 ### 10. What is the property owner's email address?
 * **Email of the Property Owner** (Text field, required) - This field is used to collect the email address of the property owner.

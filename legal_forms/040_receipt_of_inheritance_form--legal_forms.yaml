@@ -79,8 +79,8 @@ inputSchema:
       hint: Check if the tax reported
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: tax_identified_by
@@ -165,8 +165,8 @@ inputSchema:
       hint: Check if the declaration was witnessed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 24
       name: witness1_name

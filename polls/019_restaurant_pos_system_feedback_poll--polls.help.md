@@ -43,7 +43,7 @@ To complete this form, follow these steps:
 	+ Staff
 	+ Customer
 * **Have you had any issues with the POS system in this location?**: Select if you have had any issues with the POS system:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **How would you rate the customer service at this location?**: Select how you would rate the customer service:
 	+ Excellent
@@ -56,7 +56,7 @@ To complete this form, follow these steps:
 	+ Fair
 	+ Poor
 * **Would you recommend this location to a friend?**: Select if you would recommend this location:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **How often do you visit this location?**: Select how often you visit this location:
 	+ Often

@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 * **Quantity required** (id: 4, required): Enter a numeric value indicating the amount of materials needed.
 * **Delivery address** (id: 5, required): Enter the address where the materials should be sent.
 * **Required by date** (id: 6, optional): Enter the date by which the materials need to be delivered.
-* **Is artwork attached** (id: 7, optional): Select "True" if artwork or additional files are needed with the order.
+* **Is artwork attached** (id: 7, optional): Select Yes if artwork or additional files are needed with the order.
 * **Contact phone** (id: 8, required): Enter a phone number for communication and delivery queries.
 
 ## Tips

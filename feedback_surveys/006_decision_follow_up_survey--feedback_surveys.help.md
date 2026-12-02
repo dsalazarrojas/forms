@@ -17,7 +17,7 @@ This form is used to follow up on the decision made by a decision leader on a pr
 - **Date of Decision** (`date_of_decision`, date, not required): Enter the date when the decision was made.
 - **Time of Decision** (`time_of_decision`, time, not required): Enter the time when the decision was made.
 - **Decision Satisfied** (`decision_satisfied`, select_multiple, not required): Select all that apply:
-  - True
+  - Yes
   - False
 - **Impact on Project** (`impact_on_project`, select_multiple, not required): Select all that apply:
   - High

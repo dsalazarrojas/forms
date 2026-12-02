@@ -49,7 +49,7 @@ To complete this form, please follow the instructions below:
 
 ### 8. Frostbite Prevention Self-Reported
 * **Frostbite prevention self-reported** (`8`, `select_one`, required: `false`): Do you believe you have taken action to prevent frostbite?
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 ### 9. Frostbite Prevention Confidence

@@ -26,4 +26,4 @@ The Alumni Contact Directory Form is a collection of personal and professional d
 * **Country** (`country`, text, required): The country where you currently live or work.
 * **Contact Email** (`contact_email`, email, required): Your email address that we'll use to contact you.
 * **Display Email in Directory** (`display_email_permission`, select_one, required): Choose 'True' if you're okay with sharing your email with others; choose 'False' to keep it hidden.
-* **Consent to receive alumni newsletters** (`profile_update_consent`, select_one, optional): Check 'True' to stay updated on campus and alumni events; check 'False' to opt-out.
+* **Consent to receive alumni newsletters** (`profile_update_consent`, select_one, optional): Check Yes to stay updated on campus and alumni events; check No to opt-out.

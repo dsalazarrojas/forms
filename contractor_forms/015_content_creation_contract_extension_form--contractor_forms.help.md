@@ -60,7 +60,7 @@ This form is used to request an extension of a content creation contract.
 	+ No, I Do Not Approve
 	+ Pending Review
 * **Are Contract Terms Modified?** (`terms_modified`, Select One, Required): Select if any contract terms have been modified:
-	+ True
+	+ Yes
 	+ False
 * **Modified Terms Details** (`modified_terms_details`, Text, Optional): If terms have been modified, describe the changes.
 * **Extension Effective Date** (`effective_date`, Date, Required): Enter the date this extension takes effect.

@@ -52,7 +52,7 @@ The Business Process Audit Consulting Application form is designed for businesse
 	+ Over $50,000
 * **Desired Timeline** (`desired_timeline`, text, optional): Enter the date and time when you would like the audit to occur (optional).
 * **Previous Audits Conducted** (`previous_audits`, select_one, optional): Have you had audits conducted before?
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Process Documentation Status** (`process_documentation`, select_one, required): Indicate the status of your process documentation:

@@ -28,13 +28,13 @@ To complete the form, follow these steps:
 * **Family Members** (`family_members`, select_multiple, required/optional): Select all family members living at the student's home (e.g., "Member 1," "Member 2," etc.).
 
 ### Does He/She Play On A School Sports Team?
-* **Does He/She Play On A School Sports Team?** (`sports_team`, select_one, required/optional): Select "True" if the student plays on a school sports team, "False" otherwise.
+* **Does He/She Play On A School Sports Team?** (`sports_team`, select_one, required/optional): Select Yes if the student plays on a school sports team, No otherwise.
 
 ### Does He/She Have A Computer At Home?
-* **Does He/She Have A Computer At Home?** (`computer_at_home`, select_one, required/optional): Select "True" if the student has a computer at home, "False" otherwise.
+* **Does He/She Have A Computer At Home?** (`computer_at_home`, select_one, required/optional): Select Yes if the student has a computer at home, No otherwise.
 
 ### Does He/She Have Internet Access At Home?
-* **Does He/She Have Internet Access At Home?** (`internet_access_at_home`, select_one, required/optional): Select "True" if the student has internet access at home, "False" otherwise.
+* **Does He/She Have Internet Access At Home?** (`internet_access_at_home`, select_one, required/optional): Select Yes if the student has internet access at home, No otherwise.
 
 ### What Is He/She Planning After Graduating High School?
 * **What Is He/She Planning After Graduating High School?** (`graduate_planning`, select_multiple, required/optional): Select the student's graduation plans (e.g., "College," "University," "School," "Vocational," etc.).

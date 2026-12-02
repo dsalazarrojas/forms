@@ -108,13 +108,13 @@ The Commuter Transport Preference Survey is designed to gather information about
 	+ Maybe, need more info
 	+ No, not interested
 * **Would you be interested in vanpooling?** (`vanpool_interest`, select_one, optional): Select one of the following options:
-	+ True
+	+ Yes
 	+ Maybe
 	+ False
 * **Would you use public transit if improved?** (`transit_interest`, select_one, optional): Select one of the following options:
 	+ Yes, definitely
 	+ Maybe
-	+ False
+	+ No
 * **Would you consider biking to work?** (`biking_interest`, select_one, optional): Select one of the following options:
 	+ Yes, if bike lanes available
 	+ Yes, if secure parking provided

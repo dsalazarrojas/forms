@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 * **Start Date** (`Start Date`, `date`, required/optional): Enter the start date for the report.
 * **End Date** (`End Date`, `date`, required/optional): Enter the end date for the report.
 * **Agreement** (`Agreement`, `select_multiple`, required/optional): Choose whether the agreement was made:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

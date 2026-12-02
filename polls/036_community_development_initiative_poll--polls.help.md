@@ -16,5 +16,5 @@ To complete this form, follow these steps:
 * **Resident area or neighborhood**: Enter the name of your neighborhood or area you are providing feedback for. (Optional text field, required only if you're anonymous)
 * **Top priority issue for development**: Select one of the options listed to indicate the most important issue that needs to be addressed in your neighborhood. (Select one of the five options: Housing affordability, Local jobs and economy, Public safety, Parks and recreation, or Transportation)
 * **Support level for proposed initiative**: Select one of the five options to indicate your level of support for the proposed initiative. (Select one of the five options: Strongly support, Support, Neutral, Oppose, or Strongly oppose)
-* **Willing to participate in planning**: If you're willing, select True to indicate you'd like to participate in planning meetings or volunteer for related projects. (Optional select one option: True, False, or Maybe)
+* **Willing to participate in planning**: If you're willing, select True to indicate you'd like to participate in planning meetings or volunteer for related projects. (Optional select one option: Yes, No, or Maybe)
 * **Additional comments**: Provide any additional feedback or comments you'd like to share. (Optional text field)

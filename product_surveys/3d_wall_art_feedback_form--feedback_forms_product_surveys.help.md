@@ -25,4 +25,4 @@ To complete the form, please follow these steps:
 *   **Light Condition** (`light_condition`, `select_one`, optional): Rate how lighting affects the appearance of the 3D effect, from Excellent in all lighting to Poor in all lighting.
 *   **Improvement Suggestion** (`improvement_suggestion`, `text`, optional): Share any additional comments or suggestions you have for our 3D wall art products.
 *   **Additional Comments** (`additional_comments`, `text`, optional): Add any other thoughts or suggestions you have.
-*   **Contact Permission** (`contact_permission`, `select_one`, optional): Choose if you'd like us to contact you for further feedback or product updates, from True to False.
+*   **Contact Permission** (`contact_permission`, `select_one`, optional): Choose if you'd like us to contact you for further feedback or product updates, from Yes to No.

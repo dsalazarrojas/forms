@@ -28,5 +28,5 @@ To complete this form, simply fill in the required fields and provide any additi
 	+ Seasonal
 * **Rental History** (`rental_history`, `note`, optional): Enter any relevant information about your rental history, such as previous rental properties or evictions.
 * **Criminal Record** (`criminal_record`, `select_multiple`, optional): Select whether you have a criminal record or not.
-	+ True
+	+ Yes
 	+ False

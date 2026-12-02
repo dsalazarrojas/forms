@@ -56,7 +56,7 @@ To complete this form, follow these steps:
 	+ Need Support
 * **Data Sharing Consent** (`data_sharing_consent`, select_one, required): Confirm that you are willing to share evaluation data:
 	+ Yes Consent Given
-	+ False
+	+ No
 * **Institutional Review Board Approval Status** (`irb_approval`, select_one, required): Confirm your institutional review board approval status:
 	+ Approved
 	+ Pending

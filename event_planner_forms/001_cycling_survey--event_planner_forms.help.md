@@ -23,15 +23,15 @@ The Cycling Survey is designed to gather information about your cycling habits a
 * **Ride Type** (`ride_type`, select_one, required/optional): Select the type of ride you usually do. Options are On-Road, Off-Road, Both.
 * **Bike Type** (`bike_type`, select_one, required/optional): Choose the type of bike you use. Options are Mountain, Road, Hybrid, Electric.
 * **Ride with** (`ride_with`, select_one, required/optional): Choose who you usually ride with. Options are Alone, With a group, With a group of friends.
-* **Ride with a Child** (`ride_with_child`, select_one, required/optional): Do you ride with a child? Options are True, False.
-* **Ride with Pets** (`ride_with_pets`, select_one, required/optional): Do you ride with pets? Options are True, False.
+* **Ride with a Child** (`ride_with_child`, select_one, required/optional): Do you ride with a child? Options are Yes, No.
+* **Ride with Pets** (`ride_with_pets`, select_one, required/optional): Do you ride with pets? Options are Yes, No.
 * **Ride in Weather** (`ride_in_weather`, select_one, required/optional): Do you ride in rain or shine? Options are Rain or shine, Only sunny days, Only dry days.
-* **Ride in Traffic** (`ride_in_traffic`, select_one, required/optional): Do you ride in traffic? Options are True, False.
+* **Ride in Traffic** (`ride_in_traffic`, select_one, required/optional): Do you ride in traffic? Options are Yes, No.
 * **Safety Equipment Used** (`safety_equipment_used`, select_multiple, required/optional): Select the safety equipment you use. Options are Helmet, Lights, Other.
-* **Ride on Weekend** (`ride_on_weekend`, select_multiple, required/optional): Do you ride on weekend? Options are True, False.
-* **Ride on Holiday** (`ride_on_holiday`, select_multiple, required/optional): Do you ride on holiday? Options are True, False.
-* **Safety Training Completed** (`safety_training_completed`, select_one, required/optional): Have you completed safety training? Options are True, False.
-* **Safety Course Completed** (`safety_course_completed`, select_one, required/optional): Have you completed a safety course? Options are True, False.
-* **Safety Certificate Obtained** (`safety_certificate_obtained`, select_one, required/optional): Have you obtained a safety certificate? Options are True, False.
-* **Insurance Held** (`insurance_held`, select_one, required/optional): Do you hold insurance for cycling? Options are True, False.
+* **Ride on Weekend** (`ride_on_weekend`, select_multiple, required/optional): Do you ride on weekend? Options are Yes, No.
+* **Ride on Holiday** (`ride_on_holiday`, select_multiple, required/optional): Do you ride on holiday? Options are Yes, No.
+* **Safety Training Completed** (`safety_training_completed`, select_one, required/optional): Have you completed safety training? Options are Yes, No.
+* **Safety Course Completed** (`safety_course_completed`, select_one, required/optional): Have you completed a safety course? Options are Yes, No.
+* **Safety Certificate Obtained** (`safety_certificate_obtained`, select_one, required/optional): Have you obtained a safety certificate? Options are Yes, No.
+* **Insurance Held** (`insurance_held`, select_one, required/optional): Do you hold insurance for cycling? Options are Yes, No.
 * **Emergency Contact Info** (`emergency_contact_info`, text, required/optional): Please provide emergency contact information (e.g., phone number).

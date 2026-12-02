@@ -144,7 +144,7 @@ inputSchema:
       - Yes - Severe
       - Yes - Moderate
       - Yes - Mild
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: medications
@@ -152,8 +152,8 @@ inputSchema:
       hint: Current medications
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: study_availability

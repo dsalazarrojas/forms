@@ -22,7 +22,7 @@ To complete this form, please follow these steps:
 * **Student or Guardian Consent** (`student_consent`, select_one, false): Choose whether you are the student or your guardian providing the consent.
 	+ Options: Student, Guardian
 * **Promotional Use** (`promotional_use`, select_multiple, false): Choose whether your project can be used for promotional purposes.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Student Name** (`student_name`, text, false): Enter your name.
 * **Student Email** (`student_email`, email, false): Enter your email address.
 * **Student Phone** (`student_phone`, text, false): Enter your phone number.

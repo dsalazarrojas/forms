@@ -34,13 +34,13 @@ To complete this form, follow these steps:
 * **References Link (text)**: This is a text field where you can provide a link to your references or portfolio.
 * **How did you hear about us? (select_one)**: Choose the source that led you to the Bold Leaders Community. Options include Facebook, LinkedIn, and Other.
 * **Additional Comments (text)**: This is a text field where you can provide any additional comments or information.
-* **Agreement (select_one)**: Confirm your agreement to the Bold Leaders Community's terms and conditions. Options include True and False.
-* **Contact Agreement (select_one)**: Confirm your agreement to be contacted by the Bold Leaders Community. Options include True and False.
-* **Payment Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's payment terms. Options include True and False.
-* **Contact Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's contact terms. Options include True and False.
+* **Agreement (select_one)**: Confirm your agreement to the Bold Leaders Community's terms and conditions. Options include Yes and No.
+* **Contact Agreement (select_one)**: Confirm your agreement to be contacted by the Bold Leaders Community. Options include Yes and No.
+* **Payment Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's payment terms. Options include Yes and No.
+* **Contact Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's contact terms. Options include Yes and No.
 * **Contact Agreement Text (text)**: This is a text field where you can provide any additional comments or information related to your contact agreement.
-* **Agreement (select_one)**: Confirm your agreement to the Bold Leaders Community's terms and conditions. Options include True and False.
-* **Payment Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's payment terms. Options include True and False.
-* **Contact Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's contact terms. Options include True and False.
-* **Contact Agreement (select_one)**: Confirm your agreement to be contacted by the Bold Leaders Community. Options include True and False.
+* **Agreement (select_one)**: Confirm your agreement to the Bold Leaders Community's terms and conditions. Options include Yes and No.
+* **Payment Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's payment terms. Options include Yes and No.
+* **Contact Terms (select_one)**: Confirm your agreement to the Bold Leaders Community's contact terms. Options include Yes and No.
+* **Contact Agreement (select_one)**: Confirm your agreement to be contacted by the Bold Leaders Community. Options include Yes and No.
 * **Agreement Text (text)**: This is a text field where you can provide any additional comments or information related to your agreement.

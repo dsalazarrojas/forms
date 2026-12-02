@@ -57,11 +57,11 @@ This form is designed to help assess the current state of workplace health and s
 * **Emergency Exit Path Location (Page 4)** (`emergency_exit_path_location`, `text`, required)
 	+ Describe the location of the emergency exit path at your workplace.
 * **Emergency Exit Path Designated (Page 4)** (`emergency_exit_path_designated`, `select_one`, required)
-	+ Assess if the emergency exit path is designated at your workplace using the following options: True, False.
+	+ Assess if the emergency exit path is designated at your workplace using the following options: Yes, No.
 * **First Aid Kits Location (Page 5)** (`first_aid_kits_location`, `select_multiple`, required)
 	+ Confirm if first aid kits are located in designated areas at your workplace using the following options: Designated area, Not designated area.
 * **First Aid Kits Location Designated (Page 5)** (`first_aid_kits_location_designated`, `select_one`, required)
-	+ Assess if the first aid kits location is designated at your workplace using the following options: True, False.
+	+ Assess if the first aid kits location is designated at your workplace using the following options: Yes, No.
 * **Fire Extinguisher Service (Page 5)** (`fire_extinguisher_service`, `select_multiple`, required)
 	+ Confirm if fire extinguishers are serviced monthly at your workplace using the following options: Monthly, Not monthly.
 * **Emergency Exit Path Condition (Page 5)** (`emergency_exit_path_condition`, `select_one`, required)
@@ -75,7 +75,7 @@ This form is designed to help assess the current state of workplace health and s
 * **First Aid Kits Service (Page 5)** (`first_aid_kits_service`, `select_multiple`, required)
 	+ Confirm if first aid kits are serviced monthly at your workplace using the following options: Monthly, Not monthly.
 * **Emergency Exit Path Condition Designated (Page 5)** (`emergency_exit_path_condition_designated`, `select_one`, required)
-	+ Assess if the emergency exit path condition is designated at your workplace using the following options: True, False.
+	+ Assess if the emergency exit path condition is designated at your workplace using the following options: Yes, No.
 * **Emergency Exit Lights Service (Page 5)** (`emergency_exit_lights_service`, `select_multiple`, required)
 	+ Confirm if emergency exit lights are serviced regularly at your workplace using the following options: Working, Not working.
 * **Emergency Exit Signs Service (Page 5)** (`emergency_exit_signs_service`, `select_multiple`, required)

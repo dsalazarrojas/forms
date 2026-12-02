@@ -111,19 +111,19 @@ To complete this form, please answer the questions honestly and to the best of y
 
 ### **Medication** (select_multiple)
 * **medication** (medication, select_multiple, optional): Choose all that apply:
-    * True
+    * Yes
     * False
 *   Note: This question is optional to assess if you are currently taking any medication.
 
 ### **Therapy** (select_multiple)
 * **therapy** (therapy, select_multiple, optional): Choose all that apply:
-    * True
+    * Yes
     * False
 *   Note: This question is optional to assess if you are currently receiving therapy.
 
 ### **Hospitalization** (select_one)
 * **hospitalization** (hospitalization, select_one, optional): Choose one:
-    * True
+    * Yes
     * False
 *   Note: This question is optional to assess if you have ever been hospitalized.
 
@@ -136,7 +136,7 @@ To complete this form, please answer the questions honestly and to the best of y
 
 ### **Medication Side Effects** (select_multiple)
 * **medication_side_effects** (medication_side_effects, select_multiple, optional): Choose all that apply:
-    * True
+    * Yes
     * False
 *   Note: This question is optional to assess if you are experiencing any side effects from your medication.
 

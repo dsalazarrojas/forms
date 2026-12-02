@@ -12,7 +12,7 @@ The Community Condition Report form is designed to gather information about comm
 5. Select the primary category of the issue in the "Type of Issue" field.
 6. Choose the severity level of the issue from the "Severity Level" options.
 7. Describe the issue in detail in the "Detailed Description" field.
-8. (Optional) If the issue poses an immediate safety hazard, select "True" in the "Is This a Safety Hazard" field.
+8. (Optional) If the issue poses an immediate safety hazard, select Yes in the "Is This a Safety Hazard" field.
 9. Specify who or what is affected by the issue in the "Area Affected" field.
 10. Indicate how long the issue has been present in the "Duration of Issue" field.
 11. If you have reported this issue before, select "True" in the "Have You Reported This Before" field.

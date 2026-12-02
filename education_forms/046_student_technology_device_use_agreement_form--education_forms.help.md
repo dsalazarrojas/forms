@@ -30,7 +30,7 @@ To complete this form, please follow the steps below:
 * **Agreement duration** (`agreement_duration`, required): Enter the duration of the agreement in months.
 * **Student signature** (`student_signature`, required): Sign your name to acknowledge your agreement.
 * **Institution signature** (`institution_signature`, required): Sign your name as the institution representative.
-* **Device return status** (`device_return_status`, optional): Check 'True' if you will return the device at the end of the agreement.
+* **Device return status** (`device_return_status`, optional): Check Yes if you will return the device at the end of the agreement.
 * **Device return note** (`device_return_note`, optional): Enter any notes about returning the device.
 * **Student contact number** (`student_contact_number`, optional): Enter your contact number.
 * **Student contact email** (`student_contact_email`, optional): Enter your contact email.

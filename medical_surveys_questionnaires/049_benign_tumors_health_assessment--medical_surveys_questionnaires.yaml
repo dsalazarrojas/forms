@@ -58,8 +58,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unknown
       required: true
     - id: 9
@@ -75,8 +75,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: previous_diagnosis_details
@@ -98,8 +98,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: symptom_description
@@ -187,8 +187,8 @@ inputSchema:
       hint: Ultrasound, MRI, CT scan, etc.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending
       required: true
     - id: 24
@@ -211,8 +211,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending
       required: false
     - id: 27
@@ -228,7 +228,7 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Likely Benign
       - Uncertain
       - Likely Malignant

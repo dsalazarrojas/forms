@@ -58,7 +58,7 @@ Choose from the available guardian relationships:
 
 ### 11. **Student Special Education Services** (`student_special_education_services`, select_one, optional)
 Choose from the available options:
-	* True
+	* Yes
 	* False
 
 ### 12. **Student Language** (`student_language`, select_multiple, optional)

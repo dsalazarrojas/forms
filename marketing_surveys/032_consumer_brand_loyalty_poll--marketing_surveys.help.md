@@ -110,9 +110,9 @@ This form is designed to gather information about your relationship with a brand
 * **Do You Follow Brand on Social Media** (`social_media_following`, select_one, optional): Select if you follow the brand on social media.
 	+ Yes, Multiple Platforms
 	+ Yes, One Platform
-	+ 'False'
+	+ No
 * **Subscribed to Brand Newsletter** (`newsletter_subscription`, select_one, optional): Select if you subscribe to the brand's newsletter.
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Purchase Frequency** (`purchase_frequency`, select_one, required): Select how often you purchase from the brand.
 	+ Weekly

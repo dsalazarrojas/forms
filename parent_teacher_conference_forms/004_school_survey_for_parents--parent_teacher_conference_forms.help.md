@@ -22,7 +22,7 @@ To complete this form, please follow these steps:
 * **Parent Occupation** (`parent_occupation`, text, optional): Enter your occupation (if you choose to share this information).
 * **Student Interests** (`student_interests`, select_multiple, optional): Select any interests your child enjoys (Music, Art, Sports, Reading).
 * **Student Hobbies** (`student_hobbies`, select_multiple, optional): Select any hobbies your child enjoys (Reading, Playing Sports, Playing Music, Hiking).
-* **Student Homeschooled** (`student_homeschooled`, select_one, optional): Select if your child is homeschooled (False, True).
+* **Student Homeschooled** (`student_homeschooled`, select_one, optional): Select if your child is homeschooled (No, Yes).
 * **Student Languages** (`student_languages`, select_multiple, optional): Select any languages your child speaks (English, Mandarin, Spanish, French).
 * **Other Language** (`student_languages_other`, text, optional): If the above language options do not apply, enter a different language here.
 * **Other Interests** (`student_interests_other`, text, optional): If the above interest options do not apply, enter a different interest here.

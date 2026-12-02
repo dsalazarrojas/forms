@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **Contact Person** (optional, select_one): Select the contact person from the provided options.
 * **Department** (optional, select_multiple): Select the department(s) from the provided options.
 * **Phone Number** (required, text): Enter your phone number.
-* **Consent** (optional, select_one): Select "True" if you agree with the release, otherwise select "False".
+* **Consent** (optional, select_one): Select Yes if you agree with the release, otherwise select No.
 * **Reason For Release** (required, text): Enter the reason for releasing the waste management records.
 * **Date of Signature** (required, date): Enter the date of signature.
 * **Time of Signature** (required, time): Enter the time of signature.

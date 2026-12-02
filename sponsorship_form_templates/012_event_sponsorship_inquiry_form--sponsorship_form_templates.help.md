@@ -68,19 +68,19 @@ To complete this form, please fill out the following sections:
 
 ### Sponsors Accepted (15)
 * **Sponsors Accepted (Select Multiple)**: Check the boxes for any sponsorships that have been accepted:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 
 ### Sponsors Declined (16)
 * **Sponsors Declined (Select Multiple)**: Check the boxes for any sponsorships that have been declined:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 
 ### Other Sponsorships (17)
 * **Other Sponsorships (Select Multiple)**: Check the boxes for any other sponsorships:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 

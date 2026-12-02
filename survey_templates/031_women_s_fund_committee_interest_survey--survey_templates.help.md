@@ -22,7 +22,7 @@ This form is used by the Women's Fund Committee to collect information about the
 	+ Volunteer
 	+ Other (please specify)
 * **Follow-up** (`Follow-up`, select one, optional): This field is used to indicate if the committee would like to be followed up on. Please select one of the options provided:
-	+ True
+	+ Yes
 	+ False
 * **Follow-up Time** (`Follow-up Time`, date, optional): This field is used to collect the date for the follow-up. Please provide the date for the follow-up.
 * **Follow-up Date** (`Follow-up Date`, time, optional): This field is used to collect the time for the follow-up. Please provide the time for the follow-up.

@@ -15,7 +15,7 @@ The Curbside Halloween Event Registration Form is intended to collect informatio
 *   **How do you want to be contacted?** (`contact_method`, select multiple, optional): Select one or more ways you would like to be contacted, such as First Name, Last Name, Phone Number, or Email Address.
     Select all the ways you would like to be contacted. For example, if you want both phone and email, make sure to select both.
 
-*   **Are you attending the Curbside Halloween event?** (`event_participation`, select one, optional): Indicate if you're attending the event. Select 'True' if you are attending and 'False' if not.
+*   **Are you attending the Curbside Halloween event?** (`event_participation`, select one, optional): Indicate if you're attending the event. Select Yes if you are attending and No if not.
     Choose 'True' if you are attending the event.
 
 *   **Additional Comments** (`additional_comments`, text, optional): Add any additional comments about your attendance or preferences.

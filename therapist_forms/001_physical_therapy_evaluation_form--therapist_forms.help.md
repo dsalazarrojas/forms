@@ -22,12 +22,12 @@ To complete this form, follow these steps:
 * **Pain Level (4)**: Enter your current pain level on a numeric scale.
 * **Physical Function (5)**: Describe your current physical function, including any limitations or difficulties you are experiencing.
 * **Range of Motion (6)**: Answer the question about your range of motion by selecting one or more of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Limited
 	+ Not Applicable
 * **Muscle Strengthening (7)**: Answer the question about your muscle strengthening by selecting one or more of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Muscle Strengthening Frequency (8)**: Describe your muscle strengthening frequency, such as how often you perform exercises or activities to strengthen your muscles.
 

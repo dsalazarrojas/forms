@@ -12,7 +12,7 @@ To complete this form, simply fill out each question as instructed below.
 
 - **how_do_you_feel_about_the_workplace** (`question_1`, text, optional): Describe how you feel about your work in the current workplace.
 - **do_you_feel_supported** (`question_2`, select_one, optional): How often do you feel supported at work?
-  - True
+  - Yes
   - False
   - Undecided
 

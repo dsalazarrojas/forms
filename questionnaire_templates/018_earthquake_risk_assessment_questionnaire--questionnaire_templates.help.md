@@ -18,26 +18,26 @@ To complete this form, please follow these steps:
 * **Building Age** (`building_age`, number, optional): Enter the age of the building in years.
 * **Building Height** (`building_height`, number, optional): Enter the height of the building in meters.
 * **Building Designation** (`building_designation`, select_one, optional): Select whether the building has:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not Applicable
 * **Building Designation 2** (`building_designation_2`, select_multiple, optional): Select the additional features or characteristics of the building:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not Applicable
 * **Property Use** (`property_use`, text, optional): Describe the usage of the property.
 * **Building Structure** (`building_structure`, text, optional): Describe the building structure.
 * **Building Type 2** (`building_type_2`, select_one, optional): Select whether the building has:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not Applicable
 * **Building Height 2** (`building_height_2`, number, optional): Enter the height of the building in meters.
 * **Building Designation 3** (`building_designation_3`, select_one, optional): Select whether the building has:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not Applicable
 * **Building Designation 4** (`building_designation_4`, select_multiple, optional): Select the additional features or characteristics of the building:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not Applicable
 

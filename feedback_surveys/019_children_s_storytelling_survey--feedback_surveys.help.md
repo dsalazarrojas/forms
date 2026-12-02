@@ -26,6 +26,6 @@ This form is a collection of questions aimed at understanding children's thought
 	+ Did not like it
 * **Suggestions for Improvement** (`suggestions`, text, optional): If there's anything you'd like to see changed or added in future sessions, please let us know.
 * **Would you recommend this to a friend?** (`recommend_to_friend`, select_one, **required**): Would you suggest this storytelling session to a friend?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Additional Comments** (`additional_comments`, text, optional): If you have any other feedback or thoughts, please share them with us.

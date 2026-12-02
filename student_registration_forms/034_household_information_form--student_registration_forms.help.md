@@ -47,11 +47,11 @@ To complete this form, please follow these steps:
 		- Greater than $100,000
 * **Household Employed** (`household_employed`, select_one, optional)
 	+ Select one of the options to indicate if the household head is employed:
-		- True
+		- Yes
 		- False
 * **Household Business Employed** (`household_business_employed`, select_one, optional)
 	+ Select one of the options to indicate if the household head is self-employed:
-		- True
+		- Yes
 		- False
 * **Household Income Frequency 2-11** (`household_income_frequency_2`, select_one, optional)
 	+ Select one of the options to indicate how often the household's income is received:
@@ -81,11 +81,11 @@ To complete this form, please follow these steps:
 		- Greater than $100,000
 * **Household Employed 2** (`household_employed_2`, select_one, optional)
 	+ Select one of the options to indicate if the household head is employed:
-		- True
+		- Yes
 		- False
 * **Household Business Employed 2** (`household_business_employed_2`, select_one, optional)
 	+ Select one of the options to indicate if the household head is self-employed:
-		- True
+		- Yes
 		- False
 * **Household Income Frequency 8-11** (`household_income_frequency_8`, select_one, optional)
 	+ Select one of the options to indicate how often the household's income is received:

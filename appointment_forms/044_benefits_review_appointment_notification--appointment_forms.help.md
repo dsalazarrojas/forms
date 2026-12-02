@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 * **Can You Attend This Appointment** (`able_to_attend`, select_one, required): Confirm if you can attend the appointment (e.g., True, False, Need to Reschedule).
 * **Reason for Rescheduling** (`reschedule_reason`, text, optional): If unable to attend, enter the reason for rescheduling.
 * **Preferred Alternative Times** (`alternate_times`, text, optional): If rescheduling is necessary, enter preferred alternative times.
-* **Request Benefits Materials Before Meeting** (`materials_requested`, select_one, optional): Select if benefits materials are requested before the meeting (e.g., True, False).
+* **Request Benefits Materials Before Meeting** (`materials_requested`, select_one, optional): Select if benefits materials are requested before the meeting (e.g., Yes, No).
 * **Questions for HR Benefits Team** (`questions_for_hr`, text, optional): Enter any questions for the HR benefits team.
 * **Date of Confirmation** (`confirmation_date`, date, required): Confirm the date of confirmation for the appointment.
 

@@ -27,7 +27,7 @@ The Blood Donation Campaign Fund Form is a tool used to accept donations for the
 * **Honoree Name** (`Honoree Name`, `text`, `optional`): Enter the name of the person being honored.
 * **Send Notification** (`Send Notification`, `select_one`, `optional`): Choose if you'd like to send a notification to someone: Yes Send Card, Yes Send Email, or No (False).
 * **Notification Address** (`Notification Address`, `text`, `optional`): Enter the address to send the notification to, if applicable.
-* **Employer Matching** (`Employer Matching`, `select_one`, `optional`): Check if your employer will match your donation: True, False, or Not Sure.
+* **Employer Matching** (`Employer Matching`, `select_one`, `optional`): Check if your employer will match your donation: Yes, No, or Not Sure.
 * **Receipt Preference** (`Receipt Preference`, `select_one`, `required`): Choose how you'd like to receive your receipt: Email, Mail, or Both.
 * **Newsletter Signup** (`Newsletter Signup`, `select_one`, `required`): Check if you'd like to receive campaign updates: Yes Sign Me Up, No Thanks.
 * **Additional Comments** (`Additional Comments`, `text`, `optional`): Enter any additional comments or notes about your donation.

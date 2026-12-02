@@ -27,7 +27,7 @@ inputSchema:
       type: select_one
       options:
       - Algaecide
-      - 'False'
+      - 'No'
       required: false
     - id: 4
       name: stabilizer
@@ -36,7 +36,7 @@ inputSchema:
       type: select_one
       options:
       - Stabilizer
-      - 'False'
+      - 'No'
       required: false
     - id: 5
       name: clarifier
@@ -45,7 +45,7 @@ inputSchema:
       type: select_one
       options:
       - Clarifier
-      - 'False'
+      - 'No'
       required: false
     - id: 6
       name: other_chemicals
@@ -53,8 +53,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
       name: other_chemicals_used
@@ -97,6 +97,6 @@ inputSchema:
       hint: null
       type: radio
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

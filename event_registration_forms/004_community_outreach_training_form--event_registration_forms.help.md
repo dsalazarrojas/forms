@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Why are you interested in this training?** (`training_motivation`, `text`, required): Please describe your motivation for attending the training.
 * **Any Dietary Requirements?** (`dietary_needs`, `text`, optional): If you have any dietary requirements, please specify them.
 * **Do you require accessibility accommodations?** (`accessibility_needs_check`, `select_one`, required): Select "True" if you require accessibility accommodations, or "False" otherwise.
-* **Please Specify Accommodations Needed** (`accessibility_details`, `text`, optional): If you selected "True" to the previous question, please specify the accommodations you need.
+* **Please Specify Accommodations Needed** (`accessibility_details`, `text`, optional): If you selected Yes to the previous question, please specify the accommodations you need.
 * **Registration Confirmation**: You will receive a confirmation email shortly after submitting this form.
 
 ## Tips

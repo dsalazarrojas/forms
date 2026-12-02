@@ -54,10 +54,10 @@ To complete this form, please select the options that apply to you from the prov
 	+ Social difficulties
 	+ Other
 * **Self-mutilation History** (`self_mutilation_history`, select_one, required): Select one of the options that apply to you.
-	+ False
+	+ No
 	+ True
 * **Self-harm prevented** (`self_harm_prevented`, select_one, required): Select one of the options that apply to you.
-	+ True
+	+ Yes
 	+ False
 * **Self-harm prevented reasons** (`self_harm_prevented_reasons`, select_multiple, required): Select all the options that apply to you.
 	+ Physical health
@@ -70,7 +70,7 @@ To complete this form, please select the options that apply to you from the prov
 	+ Other
 	+ Other (please specify)
 * **Self-harm danger** (`self_harm_danger`, select_one, required): Select one of the options that apply to you.
-	+ False
+	+ No
 	+ True
 * **Self-harm danger reasons** (`self_harm_danger_reasons`, select_multiple, required): Select all the options that apply to you.
 	+ Emotional difficulties
@@ -101,7 +101,7 @@ To complete this form, please select the options that apply to you from the prov
 	+ Not effective
 	+ No answer
 * **Self-harm prevention would** (`self_harm_prevention_would`, select_one, required): Select one of the options that apply to you.
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

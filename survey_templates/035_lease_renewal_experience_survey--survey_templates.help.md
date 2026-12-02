@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Satisfaction (lease_renewal_experience_survey_satisfaction)** (`lease_renewal_experience_survey_satisfaction`, number, optional): Rate your overall satisfaction with the lease renewal process.
 	+ This field allows you to provide a numeric value between 1 and 5, where 1 is the lowest and 5 is the highest satisfaction.
 * **Likely to Renew (lease_renewal_experience_survey_likely_to_renew)** (`lease_renewal_experience_survey_likely_to_renew`, select_one, optional): Indicate whether you are likely to renew your lease.
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Comments (lease_renewal_experience_survey_comments)** (`lease_renewal_experience_survey_comments`, text, optional): Provide any additional comments about your experience.

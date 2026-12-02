@@ -10,7 +10,7 @@ This form is used to collect participant information for a healthcare design lab
 
 ## Field-by-Field Explanation
 * **Participant Information** (`participant_info`, text, optional): This field is to provide additional details about yourself as a participant. Feel free to include any relevant information that might be helpful for the study.
-* **Consent** (`consent`, select_one, optional): Please select "True" to indicate your consent for participating in the study.
+* **Consent** (`consent`, select_one, optional): Please select Yes to indicate your consent for participating in the study.
 * **Participant ID** (`participant_id`, number, optional): This is your unique identifier for the study. If you have a participant ID, please enter it here.
 * **Contact Method** (`contact_method`, select_multiple, optional): Choose the best way for the researchers to contact you (Phone, Email, Mail, In-person).
 * **Study Details** (`study_details`, text, optional): Provide any additional study-specific information.

@@ -52,7 +52,7 @@ To complete this form, follow these steps:
 ### 9. Will You Contact Us Again
 
 * **Will You Contact Us Again** (<code>will_contact_again</code>, <type>select_multiple</type>, required): Please select all the following options that apply:
-	+ True
+	+ Yes
 	+ False
 	+ Possibly
 

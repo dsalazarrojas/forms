@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **Server IP or URL** (text, required): Enter the IP address or URL of the server.
 * **Access Method** (select_one, required): Choose from the options: Web Interface, SSH, RDP, VPN, or API Key.
 * **Administrative Username** (text, required): Enter the administrative username for the login management.
-* **MFA Enabled** (select_one, required): Choose from the options: True, False, or Pending Setup.
+* **MFA Enabled** (select_one, required): Choose from the options: Yes, No, or Pending Setup.
 * **Primary Account Owner** (text, required): Identify the primary account owner for the login management.
 * **Last Password Reset Date** (date, required): Record the last date the password was reset.
 * **Specific Configuration Notes** (text, required): Enter any specific configuration notes or dependencies relevant to the login management.

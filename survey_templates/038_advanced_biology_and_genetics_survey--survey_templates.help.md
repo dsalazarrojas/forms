@@ -22,6 +22,6 @@ To complete this form, follow these steps:
 * **Attitude toward Genetic Modification in Agriculture** (`attitude_toward_genetic_modification_in_agriculture`, select_one, required): Indicate your attitude towards genetic modification in agriculture (Strongly Support, Support, Neutral, Oppose, Strongly Oppose).
 * **Importance of Bioethics in Curriculum** (`importance_of_bioethics_in_curriculum`, select_one, required): Indicate the importance of bioethics in curriculum (Crucial, Important, Secondary, Not Important).
 * **Thoughts on Future of Genomics** (`thoughts_on_future_of_genomics`, text, optional): Provide your thoughts on the future of genomics.
-* **Interest in Advanced Lab Training** (`interest_in_advanced_lab_training`, select_one, optional): Indicate your interest in advanced lab training (True, False).
+* **Interest in Advanced Lab Training** (`interest_in_advanced_lab_training`, select_one, optional): Indicate your interest in advanced lab training (Yes, No).
 * **Specific Lab Techniques to Learn** (`specific_lab_techniques_to_learn`, text, optional): Describe the specific lab techniques you would like to learn.
 * **Attitude toward Bioethics in Curriculum** (`attitude_toward_bioethics_in_curriculum`, select_one, optional): Indicate your attitude towards bioethics in curriculum (Support, Oppose, Neutral).

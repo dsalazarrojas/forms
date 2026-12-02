@@ -143,11 +143,11 @@ The Community Recreation Participation Survey aims to gather feedback and inform
 	+ $10-$20
 	+ $20+
 * **Would You Purchase a Membership** (select one, Required): Select whether you would be interested in purchasing a membership:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Would You Like to Volunteer** (select one, Optional): Select whether you would like to volunteer with the organization:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **How Do You Prefer to Receive Information** (select one, Required): Select your preferred method of information delivery:

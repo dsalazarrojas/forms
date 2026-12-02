@@ -29,7 +29,7 @@ This form is used to register attendees for the Additive Manufacturing Technolog
 ### Dietary Requirements
 * **Dietary requirements (Dietary requirements, text, optional)**: If you have any dietary requirements, please enter them here.
 ### Accommodation Needed
-* **Accommodation needed (Accommodation needed, select_one, optional)**: If you require accommodation assistance, select "True".
+* **Accommodation needed (Accommodation needed, select_one, optional)**: If you require accommodation assistance, select Yes.
 ### Additional Notes
 * **Additional notes (Additional notes, text, optional)**: Add any additional information for the organizers.
 

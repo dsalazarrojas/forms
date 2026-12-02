@@ -44,49 +44,49 @@ The ESim Profile Management Survey is a tool designed to gather feedback from us
 *   **eSIM Survey Notes** (`esim_survey_notes`, note, required): Enter any comments or feedback you'd like to share.
 *   **eSIM Survey No. of Responses** (`esim_survey_nos`, number, required): Enter the number of responses for this survey.
 *   **eSIM Survey Yes/No Question** (`esim_survey_yn`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 2** (`esim_survey_ynq`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 3** (`esim_survey_ynq2`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 4** (`esim_survey_ynq3`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 5** (`esim_survey_ynq4`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 6** (`esim_survey_ynq5`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 7** (`esim_survey_ynq6`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 8** (`esim_survey_ynq7`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 9** (`esim_survey_ynq8`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 10** (`esim_survey_ynq9`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 11** (`esim_survey_ynq10`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 12** (`esim_survey_ynq11`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 13** (`esim_survey_ynq12`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 14** (`esim_survey_ynq13`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 *   **eSIM Survey Yes/No Question 15** (`esim_survey_ynq14`, select_one, required): Select Yes or No for this question:
-    *   True
+    *   Yes
     *   False
 
 ## Tips

@@ -17,7 +17,7 @@ This form is used to collect information about the safety equipment used by an e
 * **Time of Last Use** (`time_of_last_use`, `time`, optional): Enter the time of your last use of the safety equipment.
 * **Last Use Duration** (`last_use_duration`, `number`, optional): Enter the duration of your last use of the safety equipment in any of the following units: minutes, hours, days, years, or months.
 * **Last Use Location** (`last_use_location`, `text`, optional): Enter the location where you last used the safety equipment.
-* **Was last use at work?** (`was_last_use_at_work`, `select_one`, optional): Select "True" if you last used the safety equipment at work, or "False" if you did not.
+* **Was last use at work?** (`was_last_use_at_work`, `select_one`, optional): Select Yes if you last used the safety equipment at work, or No if you did not.
 * **User Last Use** (`user_last_use`, `select_one`, optional): Select who last used the safety equipment: "Self", "Other", or "Both".
 * **Other User Last Use** (`user_last_use_other_user`, `text`, optional): Enter the name of the person who last used the safety equipment if you selected "Other" in the previous question.
 * **Last Use By** (`last_use_by`, `select_one`, optional): Select who last used the safety equipment: "Self", "Another".
@@ -32,4 +32,4 @@ This form is used to collect information about the safety equipment used by an e
 * **ESD Safety Equipment Survey Form Completed By** (`esd_safety_equipment_survey_form_completed_by`, `text`, optional): Enter the name of the person who completed the survey form.
 * **ESD Safety Equipment Survey Form Completed** (`esd_safety_equipment_survey_form_completed`, `date`, optional): Enter the date when the survey form was completed.
 * **ESD Safety Equipment Survey Form Completed Time** (`esd_safety_equipment_survey_form_completed_time`, `time`, optional): Enter the time when the survey form was completed.
-* **ESD Safety Equipment Survey Form Completed At Work** (`esd_safety_equipment_survey_form_completed_at_work`, `select_one`, optional): Select "True" if the survey form was completed at work, or "False" if it was not.
+* **ESD Safety Equipment Survey Form Completed At Work** (`esd_safety_equipment_survey_form_completed_at_work`, `select_one`, optional): Select Yes if the survey form was completed at work, or No if it was not.

@@ -30,7 +30,7 @@ This form is used to book an in-vehicle service for your vehicle. Please provide
 - **Preferred Service Date** (`service_date`, `date`, required): Choose a preferred service date for your appointment.
 - **Preferred Time** (`service_time`, `select_one`, required): Select a preferred time slot for your appointment.
 - **Additional Concerns or Issues** (`additional_concerns`, `text`, optional): Enter any specific issues or concerns with your vehicle.
-- **Under Warranty** (`warranty_coverage`, `select_one`, optional): If your vehicle is still under manufacturer warranty, select 'True'. Otherwise, select 'False' or 'Not Sure'. 
+- **Under Warranty** (`warranty_coverage`, `select_one`, optional): If your vehicle is still under manufacturer warranty, select Yes. Otherwise, select No or 'Not Sure'. 
 
 ## Tips
 * Please ensure that you have provided all necessary information for a successful appointment booking.

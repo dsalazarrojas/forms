@@ -44,8 +44,8 @@ inputSchema:
       hint: Will this be a one-time leave or a recurring request?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: frequency_2
@@ -53,8 +53,8 @@ inputSchema:
       hint: Will you be taking multiple leave days during this period?
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: start_date_2

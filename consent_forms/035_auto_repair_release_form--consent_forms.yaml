@@ -44,8 +44,8 @@ inputSchema:
       hint: I authorize the use of recycled or aftermarket parts as discussed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: authorize_test_drive
@@ -53,8 +53,8 @@ inputSchema:
       hint: I authorize technicians to operate the vehicle for testing purposes
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: liability_waiver
@@ -62,8 +62,8 @@ inputSchema:
       hint: I release the shop from liability for loss or damage to vehicle or contents
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: storage_lien_header
@@ -78,8 +78,8 @@ inputSchema:
       hint: I acknowledge a mechanic's lien on the vehicle for repairs
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: storage_fees
@@ -88,8 +88,8 @@ inputSchema:
         hours
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: confirmation_header

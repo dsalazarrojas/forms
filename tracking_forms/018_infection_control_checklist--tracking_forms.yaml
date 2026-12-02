@@ -31,8 +31,8 @@ inputSchema:
       type: select_one
       options:
       - None
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: contact_location
@@ -70,8 +70,8 @@ inputSchema:
       hint: Select multiple control measures
       type: select_multiple
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 10
       name: follow_up_action
@@ -80,7 +80,7 @@ inputSchema:
       type: select_one
       options:
       - None
-      - 'True'
+      - 'Yes'
       required: true
     - id: 11
       name: follow_up_contact
@@ -89,7 +89,7 @@ inputSchema:
       type: select_one
       options:
       - None
-      - 'True'
+      - 'Yes'
       required: true
     - id: 12
       name: follow_up_time
@@ -118,8 +118,8 @@ inputSchema:
       hint: Select one of the following options
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 16
       name: reviewer

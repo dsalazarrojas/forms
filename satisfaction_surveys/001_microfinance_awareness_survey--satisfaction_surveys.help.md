@@ -47,7 +47,7 @@ To complete the form, follow these steps:
 	+ Negative
 	+ Neutral
 * **Would you like to contact us?** (Select one, Optional): Choose if you would like to be contacted by us. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Email** (Email field, Optional): If you provide your email address, we may contact you for follow-up questions or to provide more information.
 * **Phone** (Text field, Optional): If you provide your phone number, we may contact you for follow-up questions or to provide more information.
@@ -86,4 +86,4 @@ To complete the form, follow these steps:
 	+ Somewhat aware
 	+ Not very aware
 	+ Not at all aware
-* **Have you ever taken a survey like this before?** (Select one, Optional): If you have taken a survey like this before, choose 'True'. Otherwise, choose 'False'
+* **Have you ever taken a survey like this before?** (Select one, Optional): If you have taken a survey like this before, choose Yes. Otherwise, choose No

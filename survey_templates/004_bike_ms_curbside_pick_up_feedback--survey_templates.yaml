@@ -71,8 +71,8 @@ inputSchema:
       hint: e.g., distancing, masking if applicable
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Sure
       required: true
     - id: 8
@@ -102,7 +102,7 @@ inputSchema:
       - Definitely
       - Probably
       - Maybe
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: contact_follow_up
@@ -110,8 +110,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: rider_name_optional

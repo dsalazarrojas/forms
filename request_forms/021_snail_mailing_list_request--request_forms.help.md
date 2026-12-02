@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Snail Mail Subject** (`snail_mail_subject`, text, **optional**): This field is used to provide a subject for your email.
 * **Snail Mail Message** (`snail_mail_message`, text, **optional**): This is the content of your email message.
 * **Want Snail Mail** (`want_snail_mail`, select_one, **optional**): Please choose whether you want to receive snail mail or not:
-	+ True
+	+ Yes
 	+ False
 * **Mail List** (`mail_list`, select_one, **optional**): Please choose whether you want to be included in the mailing list or not:
 	+ Yes

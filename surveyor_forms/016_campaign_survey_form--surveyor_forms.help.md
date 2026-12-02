@@ -28,7 +28,7 @@ To complete the form, please follow the instructions below:
   - 65 and older
   - Prefer not to say
 - **Are you a registered voter** (`voter_registration`, select\_one, required\*: Indicate if you are a registered voter.
-  - True
+  - Yes
   - False
   - Unsure
 - **Party Affiliation** (`party_affiliation`, select\_one, optional\*: Choose your party affiliation from the options below:
@@ -66,7 +66,7 @@ To complete the form, please follow the instructions below:
 - **What are your main concerns about current leadership** (`main_concerns`, text, optional\*: Share your concerns about current leadership.
 - **What solutions are most important to you** (`solutions_important`, text, optional\*: Share the solutions that are most important to you.
 - **Are you interested in volunteering for the campaign** (`volunteer_interest`, select\_one, optional\*: Indicate if you are interested in volunteering for the campaign.
-  - True
+  - Yes
   - False
   - Maybe
 - **How likely are you to vote in the next election** (`likely_to_vote`, select\_one, required\*: Indicate how likely you are to vote in the next election.
@@ -76,7 +76,7 @@ To complete the form, please follow the instructions below:
   - Unlikely
   - Very Unlikely
 - **Would you persuade friends and family to support our candidate** (`friend_persuade`, select\_one, optional\*: Indicate if you would persuade friends and family to support our candidate.
-  - True
+  - Yes
   - False
   - Maybe
 - **Additional comments or feedback** (`additional_comments`, text, optional\*: Share any additional comments or feedback you have about the campaign.

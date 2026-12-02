@@ -47,11 +47,11 @@ To complete this form, follow these steps:
 	+ Palliative
 	+ Other
 * **Emotional Support** (select_multiple, optional): Indicate whether you receive emotional support from others, such as friends or family:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Spiritual Support** (select_multiple, optional): Indicate whether you receive spiritual support from others, such as religious leaders or support groups:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Medical Conditions** (select_multiple, optional): Select any applicable medical conditions from the dropdown menu:
@@ -75,7 +75,7 @@ To complete this form, follow these steps:
 * **Hospice Location** (text, optional): Enter the location of your hospice care.
 * **Discharge Location** (text, optional): Enter the location where you will be discharged.
 * **Hospice Service Agreement** (select_multiple, optional): Indicate whether you have a hospice service agreement:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Hospice Service Start** (date, optional): Enter the start date of your hospice services.

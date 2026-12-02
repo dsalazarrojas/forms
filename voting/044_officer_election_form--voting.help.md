@@ -25,7 +25,7 @@ The "Officer Election Form" is used to collect information about candidates for 
 * **Contact Address** (`contact_address`, text, required/optional): Provide your address or the address of the entity you represent.
 * **Contact Note** (`contact_note`, note, required/optional): Add any additional notes about your contact information.
 * **Vote Issued By Other Note** (`vote_issued_by_other_note`, note, required/optional): Add any additional notes about who is issuing the vote.
-* **Submit** (`submit`, select_one, required/optional): Confirm that the submission is true or not. Options include True, False, Not Applicable, Other, Not Provided, and Undecided.
+* **Submit** (`submit`, select_one, required/optional): Confirm that the submission is true or not. Options include Yes, No, Not Applicable, Other, Not Provided, and Undecided.
 * **Submitted By** (`submitted_by`, select_one, required/optional): Choose who submitted the form.
 * **Submission Date** (`submission_date`, date, required/optional): Enter the date and time of submission.
 * **Submission Time** (`submission_time`, time, required/optional): Enter the time of submission.

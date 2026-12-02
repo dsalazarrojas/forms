@@ -41,17 +41,17 @@ To complete this form, follow the steps below:
 	+ Somewhat Dissatisfied
 	+ Very Dissatisfied
 * **Satisfied** (`participant_id_2`, `select_one`, optional): Select one of the following options to indicate if you were satisfied with the program:
-	+ True
+	+ Yes
 	+ False
 * **Not Satisfied** (`participant_rating_4`, `select_one`, optional): Select one of the following options to indicate how not satisfied you are with the program:
-	+ True
+	+ Yes
 	+ False
 * **Somewhat Dissatisfied** (`participant_id_3`, `select_one`, optional): Select one of the following options to indicate if you were somewhat dissatisfied with the program:
-	+ True
+	+ Yes
 	+ False
 * **Not Dissatisfied** (`participant_rating_5`, `select_one`, optional): Select one of the following options to indicate how not dissatisfied you are with the program:
-	+ True
+	+ Yes
 	+ False
 * **Comments 2** (`comments_2`, `select_one`, optional): Select one of the following options to provide additional comments:
-	+ True
+	+ Yes
 	+ False

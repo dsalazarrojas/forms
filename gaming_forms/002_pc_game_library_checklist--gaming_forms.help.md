@@ -11,7 +11,7 @@ To complete this form, follow these steps:
 4. (Optional) Enter the publisher of the game.
 5. Enter the release date of the game.
 6. (Optional) Enter the number of hours played.
-7. Check if you own the game, with options to select "True", "False", or "Partial".
+7. Check if you own the game, with options to select Yes, No, or "Partial".
 8. Check the progress of the game, with options to select "Not Started", "In Progress", or "Completed".
 9. (Optional) Enter any additional notes about the game.
 
@@ -23,6 +23,6 @@ To complete this form, follow these steps:
 * **Release Date** (Date): Enter the release date of the game.
 * **Playtime** (Number, Optional): Enter the number of hours played, if applicable.
 * **Hours Played** (Number, Optional): Enter the estimated hours played, if applicable.
-* **Owned** (Select Multiple): Check if you own the game, with options to select "True", "False", or "Partial".
+* **Owned** (Select Multiple): Check if you own the game, with options to select Yes, No, or "Partial".
 * **Progress** (Select Multiple): Check the progress of the game, with options to select "Not Started", "In Progress", or "Completed".
 * **Notes** (Text, Optional): Enter any additional notes or comments about the game.

@@ -18,9 +18,9 @@ The form is used to collect feedback and suggestions from community members on p
 - **Describe your selected project** (`project_description`, text, required): Enter a brief description of your selected project.
   - This field is required and should provide a clear and concise description of your project.
 - **Do you support the selected project?** (`vote_confirmation`, select_one, required): Confirm whether or not you support your selected project.
-  - This field is required and has three options: True, False, and Abstain.
+  - This field is required and has three options: Yes, No, and Abstain.
 - **Confirm your email address** (`email_confirmation`, select_one, required): Confirm your email address.
-  - This field is required and has three options: True, False.
+  - This field is required and has three options: Yes, No.
 - **Provide your name** (`name_selection`, text, required): Enter your name.
   - This field is required and should be a valid name.
 - **Contact Phone** (`contact_number`, text, optional): Enter your phone number (optional).
@@ -34,4 +34,4 @@ The form is used to collect feedback and suggestions from community members on p
 - **Additional Comments** (`additional_comments`, note, optional): Enter any additional comments or suggestions you have (optional).
   - This field is optional and not required.
 - **Confirm Email** (`confirm_email`, select_one, required): Confirm that your email address is correct.
-  - This field is required and has two options: True, False.
+  - This field is required and has two options: Yes, No.

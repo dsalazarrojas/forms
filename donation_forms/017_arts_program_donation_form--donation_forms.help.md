@@ -19,5 +19,5 @@ This form is used to collect donations for the Arts Program, a program that aims
 - **Donation Frequency** (select_one, required): Choose how often you would like to make this donation (one-time, monthly recurring, or annual recurring).
 - **Where should your gift be directed** (select_one, required): Select from the options provided, such as General Fund - Greatest Need, Youth Art Scholarships, etc.
 - **Is this gift in honor or memory of someone** (text, optional): Enter the name of the person this donation is in honor or memory of, e.g., In Memory of Jane Doe.
-- **Does your employer match donations** (select_one, optional): Select "True" if your employer matches donations.
+- **Does your employer match donations** (select_one, optional): Select Yes if your employer matches donations.
 - **Subscribe to our monthly arts newsletter** (select_one, optional): Choose to receive our monthly newsletter or decline.

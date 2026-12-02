@@ -58,10 +58,10 @@ To complete this form, please follow these steps:
 	+ Mask
 	+ Other
 * **Have you ever had hair coloring?**: Answer whether you've ever had hair coloring:
-	+ True
+	+ Yes
 	+ False
 * **Have you had any hair treatment recently?**: Answer whether you've had any hair treatment recently:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

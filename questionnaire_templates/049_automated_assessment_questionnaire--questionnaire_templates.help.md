@@ -53,6 +53,6 @@ The Automated Assessment Questionnaire is a tool used to evaluate an individual'
 	+ Disagree
 * **Feedback on Assessment Process**: If you have any suggestions for improving the assessment process, provide them here. This is an optional field.
 * **Ready for Promotion or Certification**: Indicate whether the individual is ready for promotion or certification. This is a required field with options:
-	+ True
+	+ Yes
 	+ False
 	+ Pending further review

@@ -16,10 +16,10 @@ To complete this form, please follow these steps:
 
 * **Application Information** (`application_info`, text, optional): This is the first page of the form where you will provide general information about yourself and your application. Please fill in your name, address, and any other relevant details.
 * **Criminal History** (`criminal_history`, note, optional): On this page, please answer the question "Have you ever been convicted of a crime in the past?"
-* **Criminal Convictions** (`criminal_convictions`, select_one, optional): Please select "True" if you have been convicted of a crime, and "False" if you have not.
-* **Criminal Convictions Details** (`criminal_convictions_details`, text, optional): If you selected "True" for the previous question, please provide details about your criminal conviction(s) on this page.
+* **Criminal Convictions** (`criminal_convictions`, select_one, optional): Please select Yes if you have been convicted of a crime, and No if you have not.
+* **Criminal Convictions Details** (`criminal_convictions_details`, text, optional): If you selected Yes for the previous question, please provide details about your criminal conviction(s) on this page.
 * **Criminal Convictions Count** (`criminal_convictions_count`, number, optional): If you have multiple criminal convictions, please count the number of convictions you have.
-* **Criminal Conviction Date** (`criminal_conviction_date`, date, optional): If you selected "True" for the previous question, please provide the date of your criminal conviction(s) on this page.
+* **Criminal Conviction Date** (`criminal_conviction_date`, date, optional): If you selected Yes for the previous question, please provide the date of your criminal conviction(s) on this page.
 
 ## Tips
 * Please be honest and accurate when answering the questions on this form.

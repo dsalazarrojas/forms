@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 10. Enter the total amount paid for the claim in the "Total Amount Paid (USD)" field, as shown on your receipt.
 11. Indicate whether you have your itemized receipt available for upload.
 12. Choose your preferred reimbursement method from the list in the "Preferred Reimbursement Method" field.
-13. Certify that the information provided is true and correct by selecting the correct option in the "I Certify That the Information Provided is True and Correct" field.
+13. Certify that the information provided is true and correct by selecting the correct option in the "I Certify That the Information Provided is Yes and Correct" field.
 14. Enter the date of submission in the "Submission Date" field.
 15. If necessary, provide additional information for the claims adjuster in the "Additional Information for Claims Adjuster" field.
 

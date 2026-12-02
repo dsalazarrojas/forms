@@ -29,7 +29,7 @@ The purpose of this form is to gather information from employees about their att
 ## Field-by-Field Explanation
 
 * **Travel Agency**: (`travel_agency`, text, required) The travel agency you will be working with during the trip.
-* **Status**: (`rsvp_status`, select_one, optional) Your RSVP status, which can be True, False, or Maybe.
+* **Status**: (`rsvp_status`, select_one, optional) Your RSVP status, which can be Yes, No, or Maybe.
 * **Attendee First Name**: (`attendee_first_name`, text, required) Your first name.
 * **Attendee Last Name**: (`attendee_last_name`, text, required) Your last name.
 * **Attendee Email**: (`attendee_email`, email, required) Your email address.

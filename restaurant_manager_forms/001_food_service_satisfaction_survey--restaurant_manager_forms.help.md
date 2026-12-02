@@ -33,14 +33,14 @@ To complete this form, follow these steps:
 	+ 15-30 minutes
 	+ Over 30 minutes
 * **will_return** (`will_return`, select_one, false): Would you return to this restaurant?
-	+ True
+	+ Yes
 	+ False
 * **will_recommend** (`will_recommend`, select_one, false): Will you recommend this restaurant to friends?
-	+ True
+	+ Yes
 	+ False
 * **food_service_satisfaction_rating** (`food_service_satisfaction_rating`, number, false): Rate your overall satisfaction with the food service.
 * **have_dined** (`have_dined`, select_one, false): Have you dined in this restaurant before?
-	+ True
+	+ Yes
 	+ False
 * **visit_frequency** (`visit_frequency`, select_one, false): How often do you visit this restaurant?
 	+ Very often

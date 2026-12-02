@@ -17,5 +17,5 @@ To complete this form, follow these steps:
 * **Appearance** (`appearance`, `text`, required/optional): Describe the appearance of the snack product. What does it look like?
 * **Smell** (`smell`, `text`, required/optional): Describe the smell of the snack product. Is it strong or weak?
 * **Overall Satisfaction** (`overall_satisfaction`, `number`, required/optional): On a scale of 1-5, how satisfied are you with the snack product overall?
-* **Would you Recommend** (`would_recommend`, `select_one`, required/optional): Would you recommend this snack product? Choose one of the options: "True", "False", or "not sure"
+* **Would you Recommend** (`would_recommend`, `select_one`, required/optional): Would you recommend this snack product? Choose one of the options: Yes, No, or "not sure"
 * **Comments** (`comments`, `text`, required/optional): Share any additional comments or thoughts about the snack product. This is an opportunity to mention anything that didn't fit in the previous answers.

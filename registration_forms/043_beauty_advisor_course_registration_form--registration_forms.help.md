@@ -21,8 +21,8 @@ To complete this form, follow these steps:
 14. Indicate your level of experience in the beauty industry from the "Beauty Industry Experience" dropdown menu.
 15. Describe what you hope to achieve through the course in the "Career Goals" field.
 16. Select your preferred payment method from the "Payment Method" dropdown menu.
-17. (Optional) If you need a payment plan, select "True" from the "Payment Plan Needed" field.
-18. (Optional) If you are applying for financial aid, select "True" from the "Financial Aid Application" field.
+17. (Optional) If you need a payment plan, select Yes from the "Payment Plan Needed" field.
+18. (Optional) If you are applying for financial aid, select Yes from the "Financial Aid Application" field.
 19. (Optional) Select how you heard about the course from the "How Did You Hear About Us" dropdown menu.
 20. Select "True" from the "Terms and Conditions Accepted" field to confirm you have read and agree to the terms.
 

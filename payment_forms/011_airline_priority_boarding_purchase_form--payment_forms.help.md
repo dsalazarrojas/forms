@@ -26,7 +26,7 @@ To complete the Airline Priority Boarding Purchase Form, follow the step-by-step
 *   **Cardholder Name** (`Cardholder Name`, `text`, `required`): Enter the name of the cardholder.
 *   **Billing Address** (`Billing Address`, `text`, `required`): Enter the billing address associated with the credit card.
 *   **I agree to the terms and conditions of priority boarding purchase** (`Agreement`, `select_one`, `required`): Review and select 'I agree' to confirm you have read and agreed to the terms and conditions.
-*   **Send payment confirmation to my email** (`Notification Opt-in`, `select_one`, `optional`): Select 'True' to receive payment confirmation via email, or 'False' if you do not want to receive it.
+*   **Send payment confirmation to my email** (`Notification Opt-in`, `select_one`, `optional`): Select Yes to receive payment confirmation via email, or No if you do not want to receive it.
 
 ## Tips
 

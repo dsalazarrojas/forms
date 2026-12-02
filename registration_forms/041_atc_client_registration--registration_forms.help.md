@@ -34,9 +34,9 @@ The ATC Client Registration form is designed to collect information about you as
 * **Industry** (*): Select your industry sector from the drop-down menu.
 * **Company Size** (optional): Select the approximate number of employees in your company.
 * **Which After the Close events are you interested in** (*): Select all that apply.
-* **Do you have any dietary restrictions or allergies** (optional): Choose "True" if you have dietary restrictions.
+* **Do you have any dietary restrictions or allergies** (optional): Choose Yes if you have dietary restrictions.
 * **If yes, please specify your dietary restrictions** (optional): Enter details about your dietary needs.
-* **Do you have any accessibility needs we should accommodate** (optional): Choose "True" if you require special accommodations.
+* **Do you have any accessibility needs we should accommodate** (optional): Choose Yes if you require special accommodations.
 * **If yes, please specify your accessibility needs** (optional): Enter details about your required accommodations.
-* **May we send you information about future events and services** (optional): Choose "True" if you agree to receive marketing communications.
+* **May we send you information about future events and services** (optional): Choose Yes if you agree to receive marketing communications.
 * **I agree to the terms and conditions of participation** (*): Confirm your agreement with our policies by selecting "True".

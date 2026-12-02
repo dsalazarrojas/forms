@@ -113,7 +113,7 @@ To complete this form, please provide accurate and detailed information about yo
 ### 20. Monitoring and reporting plan (`monitoring_plan`): 
 *   Details about your plan for monitoring and reporting emissions.
 *   Optional: Yes
-*   Options: True, In Development, False, Will Develop Later
+*   Options: Yes, In Development, No, Will Develop Later
 
 ### 21. Additional information or comments (`additional_information`): 
 *   Any additional comments or information about your application.

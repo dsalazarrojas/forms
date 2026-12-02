@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 * **Number of Guests** (`number_of_guests`, `number`, required): Indicate the number of people you will be bringing to the event.
 
 ### Volunteer Interest (Volunteer Interest)
-* **Volunteer Interest** (`volunteer_interest`, `select_one`, optional): Mark 'True' if you are interested in volunteering at the rally.
+* **Volunteer Interest** (`volunteer_interest`, `select_one`, optional): Mark Yes if you are interested in volunteering at the rally.
 
 ### Accessibility Needs (Accessibility Needs)
 * **Accessibility Needs** (`accessibility_needs`, `text`, optional): Describe any accommodations or requirements you need for the event.

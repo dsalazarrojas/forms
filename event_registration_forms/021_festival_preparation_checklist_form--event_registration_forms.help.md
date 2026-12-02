@@ -21,7 +21,7 @@ To complete this form, please select the relevant options for each field, ensuri
 * **festival_food_supplies** (festival food supplies, select_one, required: true): Select the level of food supplies required for the festival, with options for 2.5kva, 5.0kva, and 10.0kva.
 * **festival_waste_disposal** (festival waste disposal, select_one, required: true): Select the waste disposal method, with options for 2.0m, 5.0m, and 10.0m.
 * **festival_waste_disposal_equipment** (festival waste disposal equipment, text, required: false): Describe any equipment needed for waste disposal, such as bins or compactors.
-* **festival_camping** (festival camping, select_one, required: true): Indicate if there will be camping on site, with options for True, False, and maybe.
+* **festival_camping** (festival camping, select_one, required: true): Indicate if there will be camping on site, with options for Yes, No, and maybe.
 * **festival_equipment_provisions** (festival equipment provisions, text, required: false): Provide any equipment provisions, such as tables, chairs, or stage equipment.
 * **festival_shelter_equipment** (festival shelter equipment, select_multiple, required: false): Select any shelter equipment that will be needed, including tents, canopies, and marquees.
 * **festival_parking_lot** (festival parking lot, text, required: false): Mention any parking lot arrangements or requirements.

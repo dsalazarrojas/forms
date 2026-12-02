@@ -77,7 +77,7 @@ The Emergency Action Plan Quiz is a tool to help employees prepare for emergency
 * **Alarm Check**: This section is for selecting whether to check the alarm system regularly. Please choose the most accurate response.
 	+ Type: Select Multiple
 	+ Required: No
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Other Alarm Check**: This section is for entering the other alarm check frequency.
 	+ Type: Text
 	+ Required: No
@@ -87,7 +87,7 @@ The Emergency Action Plan Quiz is a tool to help employees prepare for emergency
 * **Alarm and Exit**: This section is for selecting whether to alarm and exit the area. Please choose the most accurate response.
 	+ Type: Select Multiple
 	+ Required: No
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Other Alarm and Exit**: This section is for entering the other alarm and exit response.
 	+ Type: Text
 	+ Required: No

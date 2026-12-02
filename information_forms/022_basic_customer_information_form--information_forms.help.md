@@ -31,7 +31,7 @@ To complete this form, please follow these steps:
 * **Country** (`13`, `text`, optional): Enter your country, if applicable.
 * **Preferred contact method** (`15`, `select_one`, optional): Choose your preferred contact method (Email, Phone, Text Message, or Mail).
 * **Best time to contact** (`16`, `select_one`, optional): Choose the best time to contact you (Morning, Afternoon, Evening, or Weekends).
-* **Is billing address same as shipping?** (`18`, `select_one`, optional): If the billing address is the same as the shipping address, select "True".
+* **Is billing address same as shipping?** (`18`, `select_one`, optional): If the billing address is the same as the shipping address, select Yes.
 * **Billing address (if different)** (`19`, `text`, optional): Enter the billing address, if different.
 * **Preferred payment method** (`20`, `select_one`, optional): Choose your preferred payment method (Credit Card, Debit Card, Check, Bank Transfer, or PayPal).
 * **Company name (if applicable)** (`22`, `text`, optional): Enter your company name, if applicable.

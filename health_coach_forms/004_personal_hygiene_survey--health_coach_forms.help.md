@@ -30,16 +30,16 @@ To complete this form, please answer the questions as honestly as possible. You 
 	+ Several times a week
 	+ Less than once a week
 * **Exercise Frequency** (`exercise_frequency`, select_one, required): Do you exercise regularly?
-	+ True
+	+ Yes
 	+ False
 * **Smoking Frequency** (`smoking_frequency`, select_one, required): How often do you smoke?
-	+ True
+	+ Yes
 	+ False
 * **Alcohol Use** (`alcohol_use`, select_one, required): Do you use alcohol?
-	+ True
+	+ Yes
 	+ False
 * **Stress Management** (`stress_management`, select_one, required): Do you practice stress management?
-	+ True
+	+ Yes
 	+ False
 * **Sleep Quality** (`sleep_quality`, select_one, required): How would you rate your sleep quality?
 	+ Good
@@ -48,7 +48,7 @@ To complete this form, please answer the questions as honestly as possible. You 
 	+ Good
 	+ Bad
 * **Self-Care** (`self_care`, select_one, required): Do you practice self-care?
-	+ True
+	+ Yes
 	+ False
 * **Health Issues** (`health_issues`, select_multiple, required): Which of the following health issues do you experience?
 	+ Headaches

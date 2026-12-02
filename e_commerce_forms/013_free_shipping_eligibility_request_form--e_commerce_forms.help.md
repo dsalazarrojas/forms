@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 *   **ContactMethod** (`Contact Method`, select_one, optional): Select 'Yes' if you would like us to contact you regarding your order.
 *   **EmailAddress** (`Email Address`, email, optional): Enter your email address.
 *   **ShippingAddress** (`Shipping Address`, text, optional): Enter your shipping address.
-*   **FreeShipping** (`Free Shipping`, select_one, optional): Select 'True' if this order is eligible for free shipping.
+*   **FreeShipping** (`Free Shipping`, select_one, optional): Select Yes if this order is eligible for free shipping.
 *   **Reason** (`Reason`, text, optional): Enter a brief explanation for your free shipping request.
 *   **AdditionalComments** (`Additional Comments`, text, optional): Enter any additional information about your order.
 *   **DateOfLastPurchase** (`Date Of Last Purchase`, date, optional): Enter the date of your last purchase.

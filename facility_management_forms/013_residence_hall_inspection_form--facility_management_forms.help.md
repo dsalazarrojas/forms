@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 	* Bathroom Fixtures: Select all the items that apply (Present, Absent, Partially Present)
 	* Kitchen Equipment: Select all the items that apply (Working, Not Working, Partially Working)
 	* Trash Can: Choose one of the three options (Full, Empty, Half Full)
-	* Clean Lights: Choose one of the three options ('True', 'False', Partially On)
+	* Clean Lights: Choose one of the three options (Yes, No, Partially On)
 	* Clean Toilets: Choose one of the three options (Clean, Dirty, Partially Clean)
 	* Clean Sinks: Choose one of the three options (Clean, Dirty, Partially Clean)
 	* Clean Showers: Choose one of the three options (Clean, Dirty, Partially Clean)
@@ -49,7 +49,7 @@ To complete this form, follow these steps:
 * **Bathroom Fixtures** (`bathroom_fixtures`, select_multiple, required): Select all the items that apply to the bathroom fixtures (Present, Absent, Partially Present).
 * **Kitchen Equipment** (`kitchen_equipment`, select_multiple, required): Select all the items that apply to the kitchen equipment (Working, Not Working, Partially Working).
 * **Trash Can** (`trash_can`, select_one, required): Choose one of the three options (Full, Empty, Half Full) to describe the condition of the trash can.
-* **Clean Lights** (`clean_lights`, select_one, required): Choose one of the three options ('True', 'False', Partially On) to describe the condition of the lights.
+* **Clean Lights** (`clean_lights`, select_one, required): Choose one of the three options (Yes, No, Partially On) to describe the condition of the lights.
 * **Clean Toilets** (`clean_toilets`, select_one, required): Choose one of the three options (Clean, Dirty, Partially Clean) to describe the condition of the toilets.
 * **Clean Sinks** (`clean_sinks`, select_one, required): Choose one of the three options (Clean, Dirty, Partially Clean) to describe the condition of the sinks.
 * **Clean Showers** (`clean_shower`, select_one, required): Choose one of the three options (Clean, Dirty, Partially Clean) to describe the condition of the showers.

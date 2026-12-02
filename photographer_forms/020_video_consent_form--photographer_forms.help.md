@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 *   **Video** (id: 1, text, optional): Enter a brief description of the video content.
 *   **Producer** (id: 2, select_one, optional): Select "Yes" if you are the video's creator or producer. If not, select "No".
 *   **Video Owner** (id: 3, select_one, optional): Indicate if you are the video's owner by selecting "Yes" or "No".
-*   **Use** (id: 4, select_one, optional): Choose whether the video can be used for a specific purpose by selecting "True" or "False".
+*   **Use** (id: 4, select_one, optional): Choose whether the video can be used for a specific purpose by selecting Yes or No.
 *   **For** (id: 5, text, optional): Provide the purpose for which the video can be used.
 *   **Description** (id: 6, text, optional): Add a description of the video's purpose or use case.
 *   **Signed On** (id: 7, date, optional): Record the date and time the consent was signed.

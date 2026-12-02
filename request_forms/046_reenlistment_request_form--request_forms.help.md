@@ -19,4 +19,4 @@ The Reenlistment Request Form is designed to collect information from individual
 * **Reason** (`Reason`, `note`, optional): Provide a brief explanation for your reenlistment request. This is your opportunity to outline your motivations, goals, and any relevant experience.
 * **Reenlistment Date** (`Reenlistment Date`, `date`, required): Enter the date you plan to reenlist or re-enter the military or defense service.
 * **Review** (`Review`, `note`, required): Summarize your reenlistment request in this field. If you have additional comments or questions, this is the place to provide them.
-* **Sign** (`Sign`, `select_one`, optional): Confirm your reenlistment request by selecting 'True' from the options. This ensures that you understand and agree to the terms and conditions of reenlistment.
+* **Sign** (`Sign`, `select_one`, optional): Confirm your reenlistment request by selecting Yes from the options. This ensures that you understand and agree to the terms and conditions of reenlistment.

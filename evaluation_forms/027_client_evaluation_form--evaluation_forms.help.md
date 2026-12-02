@@ -78,7 +78,7 @@ To complete this form, please follow these steps:
 	+ Yes, Completely
 	+ Yes, Mostly
 	+ Partially
-	+ 'False'
+	+ No
 	+ No Problems Occurred
 * **17. Facility Rating (if visited in person)** (`facility_rating`, Select One, Optional): If you visited our facility, how would you rate it?
 	+ Excellent

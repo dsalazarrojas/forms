@@ -21,7 +21,7 @@ To complete this form, please follow the instructions below:
 * **Number of household members over age 65** (8, number, required): Enter the number of household members over the age of 65.
 * **List any specific medical or health supplies needed** (9, text, optional): If your household has specific medical or health needs, list them here, e.g. insulin, specialized formula, masks.
 * **Preferred time for assistance delivery or pickup** (10, select_one, required): Select one of the options provided to indicate the preferred time for assistance delivery or pickup.
-* **Certification** (11, note, optional): This section certifies that the information provided is for non-profit support use. Please select 'True' to confirm.
+* **Certification** (11, note, optional): This section certifies that the information provided is for non-profit support use. Please select Yes to confirm.
 * **I certify that the information provided is true and correct** (12, select_one, required): Select 'True' to confirm that the information provided is accurate.
 
 ## Tips

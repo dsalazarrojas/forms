@@ -55,7 +55,7 @@ This survey is designed to assess the behavioral, emotional, and situational fac
 	+ Yes - severe
 	+ Yes - moderate
 	+ Yes - mild
-	+ 'False'
+	+ No
 	+ Unsure
 * **Maximum Time Alone** (15, select_one, required): Select the maximum time your dog can be left alone:
 	+ Less than 30 minutes

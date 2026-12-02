@@ -14,7 +14,7 @@ To complete this form, please follow these steps:
 
 * **Message ID (1)** (number, required): Enter the ID of the message you would like to delete.
 * **Reason for Deletion (2)** (text, required): Enter a brief description of why the message should be deleted.
-* **Delete Message (3)** (select_one, optional): Select 'True' to confirm that you would like to delete the message, or 'False' to cancel.
+* **Delete Message (3)** (select_one, optional): Select Yes to confirm that you would like to delete the message, or No to cancel.
 * **Reason for Rejection (4)** (text, optional): If the message is being rejected, enter a reason for rejection.
 
 ## Tips

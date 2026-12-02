@@ -34,12 +34,12 @@ To complete this form, follow these steps:
 * **Financial Aid Program Name** (`financial_aid_program_name`): Enter the name of your financial aid program.
 * **Other Financial Aid Sources Percent** (`other_financial_aid_sources_percent`): Enter the percentage of funding provided by other financial aid sources.
 * **Court Fee Waiver Request** (`court_fee_waiver_request`): Select whether you are requesting a fee waiver:
-	+ True
+	+ Yes
 	+ False
 * **Court Fee Waiver Amount** (`court_fee_waiver_amount`): Enter the amount of fee waiver requested.
 * **Total Expenses** (`total_expenses`): Enter the total amount of expenses you are experiencing.
 * **Financial Aid Program Funding** (`financial_aid_program_funding`): Select if your financial aid program provides funding for court fees:
-	+ True
+	+ Yes
 	+ False
 * **Court Fee Waiver Amount** (`court_fee_waiver_amount`): Enter the amount of fee waiver requested.
 * **Date Submitted** (`date_submitted`): Enter the date the form was submitted.

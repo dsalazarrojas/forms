@@ -23,8 +23,8 @@ inputSchema:
       hint: Check if the facility has a license.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
       name: facility_license_number
@@ -46,8 +46,8 @@ inputSchema:
       hint: Check if the facility has insurance.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: facility_insurance_provider
@@ -139,8 +139,8 @@ inputSchema:
       hint: Enter the state of the facility's insurance provider.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: facility_insurance_provider_postcode

@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 * **General Information (1)** (`text`, optional): Enter your name and any other relevant information about yourself.
 * **Support Request (2)** (`text`, optional): Provide a clear and concise description of your support request. Please include any necessary details about your issue or inquiry.
 * **Contact Information (3)** (`text`, optional): Enter your email address and phone number for us to contact you about your support request.
-* **Request Type (4)** (`select_one`, optional): Choose the type of request you are submitting (e.g., "True" or "False"). This helps us understand the nature of your request.
+* **Request Type (4)** (`select_one`, optional): Choose the type of request you are submitting (e.g., Yes or No). This helps us understand the nature of your request.
 * **Selected Multiple (5)** (`select_multiple`, optional): If applicable, select multiple categories for your request. This helps us tailor our support to your specific needs.
 * **Date (6)** (`date`, optional): Specify your preferred date for assistance.
 * **Time (7)** (`time`, optional): Specify your preferred time for assistance.

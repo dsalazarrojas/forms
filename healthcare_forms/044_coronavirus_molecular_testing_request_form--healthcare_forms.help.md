@@ -15,7 +15,7 @@ To complete this form, please provide the necessary details for the requested fi
 * **Location** (`location`, `text`, optional): Specify the location where the test will be conducted. This can be a hospital, clinic, or any other relevant site.
 * **Symptoms** (`symptoms`, `text`, optional): If you're experiencing any symptoms, please describe them here. This will help us assess your condition and proceed with the test.
 * **Comments** (`comments`, `text`, optional): Provide any additional comments or information you'd like to share about your testing request.
-* **Consent** (`consent`, `select_one`, optional): Confirm whether you consent to the testing process by selecting 'True'. This is an essential field to ensure we can proceed with the test.
+* **Consent** (`consent`, `select_one`, optional): Confirm whether you consent to the testing process by selecting Yes. This is an essential field to ensure we can proceed with the test.
 * **Test Result** (`test_result`, `date`, optional): Enter the date of the test results.
 * **Test Result Time** (`test_result_time`, `time`, optional): Specify the time when the test results were obtained.
 * **Test Result Comments** (`test_result_comments`, `text`, optional): Describe any comments or observations about the test results.

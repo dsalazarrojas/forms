@@ -32,10 +32,10 @@ To complete this form, follow these steps:
 ### Section 4: Personnel and Injuries
 *   **Any Injuries Sustained** (`injuries_sustained`, Select One, Required): Report any injuries sustained, including No injuries, Minor injuries, Moderate injuries, Severe injuries, or Fatalities.
 *   **Number of People Injured** (`persons_injured_count`, Number, Optional): Enter the number of people injured.
-*   **First Aid Provided** (`first_aid_provided`, Select One, Optional): Indicate if first aid was provided, including True, False, or In Progress.
+*   **First Aid Provided** (`first_aid_provided`, Select One, Optional): Indicate if first aid was provided, including Yes, No, or In Progress.
 
 ### Section 5: Documentation
 *   **Witnesses Present** (`witnesses_present`, Select One, Required): Indicate if witnesses are present, including True, False.
 *   **Number of Witnesses** (`witness_count`, Number, Optional): Enter the number of witnesses.
-*   **Incident Recorded on Security Video** (`video_recorded`, Select One, Optional): Indicate if the incident was recorded on security video, including True, False, or Unknown.
+*   **Incident Recorded on Security Video** (`video_recorded`, Select One, Optional): Indicate if the incident was recorded on security video, including Yes, No, or Unknown.
 *   **Additional Details or Observations** (`additional_details`, Text, Optional): Enter any additional details or observations about the incident.

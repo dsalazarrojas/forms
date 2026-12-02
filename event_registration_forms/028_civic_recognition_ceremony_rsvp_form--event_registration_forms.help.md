@@ -21,8 +21,8 @@ To complete this form, follow these steps:
 * **Number of guests** (`number_of_guests`, number, required): Include yourself in the count.
 * **Dietary requirements** (`dietary_requirements`, text, optional): Specify food allergies or preferences.
 * **Seating preference** (`seating_preference`, text, optional): Describe your accessibility or preferred area.
-* **Interest in participating in program** (`program_participation`, select_one, optional): Select "True" if you wish to participate.
+* **Interest in participating in program** (`program_participation`, select_one, optional): Select Yes if you wish to participate.
 * **Accessibility needs** (`accessibility_needs`, text, optional): Indicate any required accommodations.
-* **Consent for event photos** (`photo_consent`, select_one, optional): Select "True" if you consent to photos.
+* **Consent for event photos** (`photo_consent`, select_one, optional): Select Yes if you consent to photos.
 * **Additional notes** (`additional_notes`, text, optional): Provide any additional information for the organizers.
 * **Submission date** (`submission_date`, date, required): Select the current date.

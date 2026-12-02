@@ -135,7 +135,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I will report any illness or symptoms
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: medication_disclosure
@@ -144,7 +144,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I will disclose all medications
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: beta_blocker_acknowledgment
@@ -163,7 +163,7 @@ inputSchema:
       options:
       - Yes, I will inform immediately
       - Not applicable
-      - 'False'
+      - 'No'
       required: true
     - id: 19
       name: appointment_compliance
@@ -211,7 +211,7 @@ inputSchema:
       - Yes, medications discussed
       - Yes, avoidance strategies discussed
       - Yes, both discussed
-      - 'False'
+      - 'No'
       required: true
     - id: 24
       name: questions_answered
@@ -230,7 +230,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I consent voluntarily
-      - 'False'
+      - 'No'
       required: true
     - id: 26
       name: right_to_withdraw
@@ -239,7 +239,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand I can withdraw anytime
-      - 'False'
+      - 'No'
       required: true
     - id: 27
       name: patient_signature

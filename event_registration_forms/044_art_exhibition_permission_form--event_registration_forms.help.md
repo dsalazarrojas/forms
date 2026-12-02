@@ -44,7 +44,7 @@ To fill out this form, follow these steps:
 * **Insurance Responsibility** (select one, required): Select "Gallery responsible," "Artist responsible," or "Shared responsibility" for insurance responsibility.
 * **Commission or Sale Agreement** (text, optional): Enter any commission or sale agreement percentage (if applicable).
 * **Agree to Exhibition Removal Procedures** (select one, required): Select "Yes, I agree" to exhibition removal procedures.
-* **Artist Statement or Bio Included** (select one, optional): Select "True" to include an artist statement or bio.
+* **Artist Statement or Bio Included** (select one, optional): Select Yes to include an artist statement or bio.
 * **I Acknowledge and Grant the Above Permissions** (select one, required): Select "Yes, I acknowledge" to confirm the granted permissions.
 
 ## Tips

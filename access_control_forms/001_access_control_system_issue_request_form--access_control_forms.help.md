@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 * **Priority Level** (`Priority Level`, select_one, required): Choose how urgently the issue needs to be resolved.
 * **Detailed Description of the Issue** (`Detailed Description of the Issue`, text, required): Provide as much detail as possible including error messages or unusual behavior.
 * **Number of People Affected** (`Number of People Affected`, number, optional): Enter the number of people affected by the issue.
-* **Is a Temporary Workaround Available** (`Is a Temporary Workaround Available`, select_one, optional): Select "True" if a temporary workaround is available.
+* **Is a Temporary Workaround Available** (`Is a Temporary Workaround Available`, select_one, optional): Select Yes if a temporary workaround is available.
 * **Has This Issue Been Reported Before** (`Has This Issue Been Reported Before`, text, optional): If yes, provide the previous ticket number if available.
 * **Preferred Contact Method for Updates** (`Preferred Contact Method for Updates`, select_one, optional): Choose your preferred method of contact for updates.
 

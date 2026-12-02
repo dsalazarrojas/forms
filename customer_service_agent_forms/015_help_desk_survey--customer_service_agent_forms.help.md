@@ -29,7 +29,7 @@ This form is designed to help us better understand your experience with our help
 	+ Very dissatisfied
 * **Comments** (`contact_comments`, text): Share any additional thoughts or feedback about your experience with our help desk services.
 * **Have you had a meeting with our team?** (`help_meetings`, select_one): Choose whether you've had a meeting with our team:
-	+ True
+	+ Yes
 	+ False
 * **If you have had a meeting, when was it?** (`help_meetings_time`, date): If you've had a meeting, provide the date and time of the meeting.
 * **Rating** (`rating`, time): Rate your satisfaction with our support services, in the format of hours and minutes.

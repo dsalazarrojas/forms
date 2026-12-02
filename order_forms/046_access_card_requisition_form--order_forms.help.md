@@ -52,7 +52,7 @@ To complete this form, follow the steps below:
 *   **Approving supervisor or manager name** (`supervisor_name`, text, required): Enter the name of your approving supervisor or manager.
 *   **Supervisor email address** (`supervisor_email`, email, required): Enter the email address of your approving supervisor or manager.
 *   **Has the old card been returned** (`old_card_returned`, select_one, required): If you are requesting a replacement card, indicate if the old card has been returned:
-    *   True
+    *   Yes
     *   False
     *   Not applicable
 *   **Date of request** (`request_date`, date, required): Enter the date you submitted this request.

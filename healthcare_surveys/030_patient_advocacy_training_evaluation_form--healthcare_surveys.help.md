@@ -17,10 +17,10 @@ To complete this form, simply follow these steps:
 
 * **Introduction** (`1`, `text`, required): This section introduces the form and explains its purpose. Please read it carefully to understand what the form is asking you to evaluate.
 * **Do you consent to participate in this study?** (`2`, `select_one`, required): This question is used to check if you are willing to participate in the study. Please select either "I agree" or "I do not agree".
-* **Has your patient advocacy training been satisfactory?** (`3`, `select_multiple`, required): This question asks about your experience with the training. Please select all the options that apply to you (e.g., "True", "False").
-* **Was your patient advocacy training relevant to your job?** (`4`, `select_multiple`, required): This question asks about the relevance of the training to your work. Please select all the options that apply to you (e.g., "True", "False").
-* **Was the patient advocacy training evaluation process clear to you?** (`5`, `select_multiple`, required): This question asks about your understanding of the evaluation process. Please select all the options that apply to you (e.g., "True", "False").
-* **Would you like to have a follow-up meeting?** (`6`, `select_multiple`, required): This question asks if you would like to have a follow-up meeting to discuss your experience. Please select all the options that apply to you (e.g., "True", "False").
+* **Has your patient advocacy training been satisfactory?** (`3`, `select_multiple`, required): This question asks about your experience with the training. Please select all the options that apply to you (e.g., Yes, No).
+* **Was your patient advocacy training relevant to your job?** (`4`, `select_multiple`, required): This question asks about the relevance of the training to your work. Please select all the options that apply to you (e.g., Yes, No).
+* **Was the patient advocacy training evaluation process clear to you?** (`5`, `select_multiple`, required): This question asks about your understanding of the evaluation process. Please select all the options that apply to you (e.g., Yes, No).
+* **Would you like to have a follow-up meeting?** (`6`, `select_multiple`, required): This question asks if you would like to have a follow-up meeting to discuss your experience. Please select all the options that apply to you (e.g., Yes, No).
 * **Comments about the patient advocacy training evaluation form** (`7`, `text`, required): This is a text field where you can provide any comments or feedback on the form itself. Please keep your comments clear and concise.
 * **Suggestions for improving the patient advocacy training evaluation form** (`8`, `text`, required): This is another text field where you can suggest any improvements or changes to the form. Please keep your suggestions clear and specific.
 

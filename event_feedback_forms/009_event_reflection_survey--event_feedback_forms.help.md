@@ -17,7 +17,7 @@ To complete this form, simply fill out the fields as requested. Make sure to pro
 	+ Not At All Satisfied
 - **Comments** (`event_reflection_survey_comments`, note, optional): Provide any additional comments or feedback you may have about the event.
 - **Recommend** (`event_reflection_survey_recommend`, select_multiple, required): Select all that apply:
-	+ True
+	+ Yes
 - **Follow-up** (`event_reflection_survey_follow_up`, select_multiple, optional): Select all that apply:
 	+ Yes, I'm interested
 	+ No, thanks

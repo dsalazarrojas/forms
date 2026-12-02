@@ -38,7 +38,7 @@ To complete this form, please follow the steps:
  **payment_status** (Select, Required): Confirm your payment status: Paid, Pending, or Reserved.
 
 ### Volunteer Interest
- **volunteer_interest** (Select, Optional): If you're interested in volunteering, select True; otherwise, choose False or Maybe.
+ **volunteer_interest** (Select, Optional): If you're interested in volunteering, select Yes; otherwise, choose No or Maybe.
 
 ### Special Accommodations
  **special_accommodations** (Text, Optional): If you need any accessibility or seating requests, provide details here.

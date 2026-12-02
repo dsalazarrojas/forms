@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
 * **School Name**: Enter the name of your child's school.
 * **Student ID**: Enter your child's student ID number.
 * **Guardian Consent**: Select whether you, as the guardian, give consent to the school's Covid-19 procedures.
-	+ "True"
+	+ Yes
 	+ "False"
 * **Emergency Contact Name**: Enter the name of the emergency contact person.
 * **Emergency Contact Number**: Enter the contact number of the emergency contact person.
@@ -36,10 +36,10 @@ To complete this form, please follow these steps:
 * **Emergency Contact Address**: Enter the address of the emergency contact person.
 * **Emergency Contact Relationship Type**: Describe the type of relationship between you and the emergency contact person.
 * **Parent Consent**: Select whether you, as the parent, give consent to the school's Covid-19 procedures.
-	+ "True"
+	+ Yes
 	+ "False"
 * **Emergency Contact Consent**: Select whether the emergency contact gives consent to the school's Covid-19 procedures.
-	+ "True"
+	+ Yes
 	+ "False"
 
 ## Tips

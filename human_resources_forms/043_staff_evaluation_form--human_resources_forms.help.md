@@ -31,6 +31,6 @@ To complete this form, follow these steps:
 * **evaluation_end_time** (`evaluation_end_time`, time, optional): Enter the end time of the evaluation period.
 * **evaluation_duration** (`evaluation_duration`, number, optional): Enter the duration of the evaluation period.
 * **evaluation_status** (`evaluation_status`, select_one, optional): Select the status of the evaluation (e.g., "incomplete", "complete").
-* **form_submitted** (`form_submitted`, select_multiple, optional): Select whether the form was submitted (e.g., "True", "False").
+* **form_submitted** (`form_submitted`, select_multiple, optional): Select whether the form was submitted (e.g., Yes, No).
 
 Note: Some fields may not be required, but providing accurate and complete information is essential for a thorough evaluation. Ensure that you have all the necessary information before starting the evaluation.

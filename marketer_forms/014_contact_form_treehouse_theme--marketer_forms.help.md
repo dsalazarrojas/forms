@@ -48,7 +48,7 @@ To get in touch with us, please fill out the following form with your contact in
 	+ Video Meeting
 	+ In Person
 * **Subscribe to Newsletter** (`subscribe`, `select_one`, required: false): Would you like to subscribe to our newsletter for updates:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

@@ -44,7 +44,7 @@ This form is designed to collect information from users about their experience a
 	+ This question is an open-ended question asking you to describe the solution hint.
 * **Will the solution be submitted?** (`submission_type`, `select_one`, `required: false`)
 	+ This question asks you to select from the following options:
-		- True
+		- Yes
 		- False
 		- Ask
 * **What is the submission date?** (`submission_date`, `date`, `required: false`)

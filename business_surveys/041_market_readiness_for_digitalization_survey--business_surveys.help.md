@@ -46,7 +46,7 @@ This form is designed to help us assess your company's market readiness for digi
 	+ Enter the date of your last market trends assessment.
 * **Company Compliance** (Page 6, Select One)
 	+ Select the option that best describes your company's current compliance level:
-	+ True
+	+ Yes
 	+ False
 * **Digitalization Barometer Score** (Page 7, Number)
 	+ Enter a numerical value between 0 and 100 to indicate your company's current digitalization readiness score.

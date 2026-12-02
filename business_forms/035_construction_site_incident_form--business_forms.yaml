@@ -165,8 +165,8 @@ inputSchema:
       hint: Did anyone see the incident
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: witness_names
@@ -230,8 +230,8 @@ inputSchema:
       hint: If PPE was worn
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 24
@@ -250,7 +250,7 @@ inputSchema:
       - Yes, Immediately
       - Yes, Within 1 Hour
       - Yes, Later
-      - 'False'
+      - 'No'
       required: true
     - id: 26
       name: photos_taken
@@ -258,8 +258,8 @@ inputSchema:
       hint: Was incident documented
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 27
       name: root_cause

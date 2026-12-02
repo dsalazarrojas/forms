@@ -80,7 +80,7 @@ To complete this form, follow these steps:
 *   **Required**: Yes.
 
 ### 13. Alternative Options Have Been Discussed
-*   **Alternative options have been discussed**: Select "True" if alternative options have been discussed. If not applicable, select "Not applicable."
+*   **Alternative options have been discussed**: Select Yes if alternative options have been discussed. If not applicable, select "Not applicable."
 *   **Type**: Select One field.
 *   **Required**: No.
 

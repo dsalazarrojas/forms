@@ -81,7 +81,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Understand
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: confidentiality_agreement
@@ -90,7 +90,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Understand
-      - 'False'
+      - 'No'
       required: true
     - id: 12
       name: voluntary_participation
@@ -99,7 +99,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Understand
-      - 'False'
+      - 'No'
       required: true
     - id: 13
       name: right_to_withdraw
@@ -108,7 +108,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Understand
-      - 'False'
+      - 'No'
       required: true
     - id: 14
       name: data_usage_consent
@@ -126,7 +126,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Consent
-      - 'False'
+      - 'No'
       - Not Applicable
       required: true
     - id: 16
@@ -136,7 +136,7 @@ inputSchema:
       type: select_one
       options:
       - Yes I Consent
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: contact_information_provided
@@ -144,8 +144,8 @@ inputSchema:
       hint: I have received researcher contact info
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: questions_addressed
@@ -177,6 +177,6 @@ inputSchema:
       hint: Have you received a copy of this form
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

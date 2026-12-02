@@ -40,7 +40,7 @@ To complete this form, please follow these steps:
 * **Total Days of Absence** (`total_absence_days`, number, optional): Enter the number of workshop days missed.
 * **Type of Absence** (`absence_type`, select_one, required): Select the reason for absence from the given options.
 * **Reason for Absence** (`reason_description`, text, required): Provide a detailed explanation for the absence.
-* **Documentation available** (`documentation_available`, select_one, optional): If you have a doctor's note, proof of emergency, or any other supporting documentation, select "True".
+* **Documentation available** (`documentation_available`, select_one, optional): If you have a doctor's note, proof of emergency, or any other supporting documentation, select Yes.
 * **Type of Documentation** (`documentation_type`, text, optional): If you have a supporting document, describe its type.
 * **Plan to Make Up Work** (`makeup_work_plan`, text, optional): If you have a plan to catch up on any missed work, describe it.
 * **Can attend scheduled make-up** (`can_attend_makeup`, select_one, optional): Indicate if you can attend scheduled make-up sessions.

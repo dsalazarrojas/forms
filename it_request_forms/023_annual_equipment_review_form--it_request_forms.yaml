@@ -194,8 +194,8 @@ inputSchema:
       hint: Any problems identified?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: issue_details
@@ -213,7 +213,7 @@ inputSchema:
       - Yes, Urgent
       - Yes, Soon
       - Considering
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: replacement_justification
@@ -235,8 +235,8 @@ inputSchema:
       hint: Does equipment need disposal?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending Decision
       required: false
     - id: 28

@@ -42,7 +42,7 @@ To complete this form, follow these steps:
 	+ Required: optional
 * **Confirm Dog**: Indicate whether or not you are confirming that you are interested in adopting a dog.
 	+ Type: select_one
-	+ Options: True, False
+	+ Options: Yes, No
 	+ Required: required
 * **Other Notes**: If you have any other information that you would like to share with us, please use this space.
 	+ Type: note

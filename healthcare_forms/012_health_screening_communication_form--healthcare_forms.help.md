@@ -52,7 +52,7 @@ To complete this form, follow these steps:
 * **Patient Allergies** (`patient_allergies`, text, optional): List any allergies the patient has.
 * **Medical Provider** (`medical_provider`, text, optional): Specify the medical provider responsible for the patient's care.
 * **Health Screening Result** (`health_screening_result`, text, optional): Enter the result of the health screening.
-* **Vaccination Status** (`vaccination_status`, select_one, optional): Select the vaccination status of the patient from the provided options (e.g., True, False, unsure).
+* **Vaccination Status** (`vaccination_status`, select_one, optional): Select the vaccination status of the patient from the provided options (e.g., Yes, No, unsure).
 * **Follow Up Recommendation** (`follow_up_recommendation`, text, optional): Provide any follow-up recommendations for the patient's care.
 * **Follow Up Status** (`follow_up_status`, select_one, optional): Select the follow-up status of the patient's care from the provided options (e.g., completed, pending).
 * **Comments** (`comments`, note, optional): Enter any comments or notes related to the patient's care.

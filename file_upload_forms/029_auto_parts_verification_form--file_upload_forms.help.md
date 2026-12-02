@@ -12,8 +12,8 @@ The Auto Parts Verification Form is used to collect information about an auto pa
 7. Enter the manufacturer's part number in the "Manufacturer Part Number" field.
 8. Select the source of the part from the options "OEM", "Aftermarket", or "Recycled".
 9. Select the condition of the part from the options "New", "Like New", "Fair", or "Defective".
-10. Answer whether the part's packaging was intact or not from the options "True" or "False".
-11. Confirm whether the part fits the vehicle's specifications from the options "True" or "False".
+10. Answer whether the part's packaging was intact or not from the options Yes or No.
+11. Confirm whether the part fits the vehicle's specifications from the options Yes or No.
 12. Enter any notes or discrepancies found during the inspection in the "Verification Notes or Discrepancies" field.
 
 ## Field-by-Field Explanation

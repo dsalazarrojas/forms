@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 	+ Not at all important
 * **Meeting Notes** (`meeting_notes`, note, optional): Please describe the meeting notes.
 * **Minimalism Relevant** (`minimalism2`, select_one, optional): Do you think minimalism is relevant in this meeting?
-	+ True
+	+ Yes
 	+ False
 * **Minimalism Importance** (`minimalism3`, number, optional): Please select the importance of minimalism in this meeting.
 * **Next Meeting2** (`next_meeting2`, date, optional): Please select the next meeting date, if applicable.

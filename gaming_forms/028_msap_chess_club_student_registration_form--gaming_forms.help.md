@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 * **Parent Name** (text, optional): If you are under 18 years old, enter your parent's/guardian's name here.
 * **Emergency Contact Name** (text, optional): Enter your emergency contact's name here.
 * **Relationship** (select one, required): Select your relationship with the emergency contact (e.g., Parent, Guardian, Emergency Contact).
-* **Consent to Share Info** (select multiple, optional): If you give consent to share your information with the club, select "True".
+* **Consent to Share Info** (select multiple, optional): If you give consent to share your information with the club, select Yes.
 * **Emergency Contact Email** (email, optional): Enter your emergency contact's email address here.
 * **Emergency Contact Address** (text, optional): Enter your emergency contact's address here.
 

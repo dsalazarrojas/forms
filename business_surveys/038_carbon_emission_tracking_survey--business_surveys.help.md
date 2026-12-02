@@ -60,7 +60,7 @@ This form is designed to collect data on carbon emissions tracking for an organi
 * **Do you participate in recycling?** (`recycling_participation`, `select_one`, **optional**): Select how often you participate in recycling:
 	+ Yes - Regularly
 	+ Yes - Sometimes
-	+ False
+	+ No
 	+ Not Available
 * **Waste reduction efforts (select all that apply)** (`waste_reduction_efforts`, `select_multiple`, **optional**): Select all that apply:
 	+ Reduce Consumption

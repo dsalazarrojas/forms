@@ -19,12 +19,12 @@ To complete this form, follow these steps:
 * **Dry Cough or Persistent Cough** (`cough`, `select_one`, required): Answer "True" if you have a dry cough or persistent cough.
 * **Difficulty Breathing or Shortness of Breath** (`difficulty_breathing`, `select_one`, required): Answer "True" if you experience difficulty breathing or shortness of breath.
 * **Loss of Taste or Smell** (`loss_of_taste_smell`, `select_one`, required): Answer "True" if you have experienced loss of taste or smell.
-* **Fatigue or Weakness** (`fatigue`, `select_one`, optional): Answer "True" if you feel unusually fatigued or weak. This is an optional field.
-* **Sore Throat** (`sore_throat`, `select_one`, optional): Answer "True" if you have a sore throat. This is an optional field.
+* **Fatigue or Weakness** (`fatigue`, `select_one`, optional): Answer Yes if you feel unusually fatigued or weak. This is an optional field.
+* **Sore Throat** (`sore_throat`, `select_one`, optional): Answer Yes if you have a sore throat. This is an optional field.
 * **Close Contact with Confirmed COVID-19 Case** (`close_contact_confirmed`, `select_one`, required): Answer "True" if you had close contact with a confirmed COVID-19 case within the last 14 days.
 * **Close Contact with Someone Showing Symptoms** (`close_contact_symptoms`, `select_one`, required): Answer "True" if you had close contact with someone showing symptoms within the last 14 days.
 * **Recent Travel** (`recent_travel`, `select_one`, required): Answer "True" if you have traveled in the last 14 days, especially to high-risk areas.
-* **Travel Destination** (`travel_destination`, `text`, optional): If you answered "True" to the previous question, enter the destination you traveled to.
+* **Travel Destination** (`travel_destination`, `text`, optional): If you answered Yes to the previous question, enter the destination you traveled to.
 * **Part of a Vulnerable Population** (`vulnerable_population`, `select_one`, required): Answer "True" if you are part of a vulnerable population, such as the elderly, those with compromised immune systems, or chronic illness.
 * **Current Medications or Health Conditions** (`medications`, `text`, optional): If you have any medications or health conditions affecting your immune system, please list them here.
 * **Vaccination Status** (`vaccination_status`, `select_one`, required): Answer "Fully vaccinated," "Partially vaccinated," "Not vaccinated," or "Prefer not to say" to indicate your current vaccination status.

@@ -22,7 +22,7 @@ The Campground Guest Check Out Form is a crucial tool used to gather essential i
 * **Any Damage Found** (`damage_present`, `select_one`, required): Indicate if any damage was found on the campsite or equipment (No damage, Minor damage, Major damage).
 * **Describe Any Damage** (`damage_description`, `text`, optional): Provide a description of any damage found (if applicable).
 * **Trash Properly Disposed of** (`trash_properly_disposed`, `select_one`, required): Confirm that trash was properly disposed of during their stay (True, False).
-* **Campfire Properly Extinguished** (`campfire_extinguished`, `select_one`, optional): Indicate if the campfire was properly extinguished upon departure (True, False, Not Applicable).
+* **Campfire Properly Extinguished** (`campfire_extinguished`, `select_one`, optional): Indicate if the campfire was properly extinguished upon departure (Yes, No, Not Applicable).
 * **Overall Satisfaction** (`overall_satisfaction`, `select_one`, required): Rate their overall satisfaction with their stay (Extremely Satisfied, Satisfied, Neutral, Dissatisfied, Extremely Dissatisfied).
 * **Most Enjoyed Aspects** (`most_enjoyed`, `text`, optional): Describe what they enjoyed most about their stay.
 * **Areas for Improvement** (`improvements_suggested`, `text`, optional): Suggest any areas for improvement to enhance their stay.

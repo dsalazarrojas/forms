@@ -22,11 +22,11 @@ This form is part of the citizenship application process. It is used to collect 
 * **Consent to Background Check** (`consent_background_check`, Select One, Required): Indicate your consent to a background check. Options include I consent, I do not consent.
 * **Consent to Information Verification** (`consent_verification`, Select One, Required): Indicate your consent to verification of all provided information. Options include I consent, I do not consent.
 * **Information Accuracy Statement** (`accuracy_statement`, Select One, Required): Confirm that all information provided is true and accurate. Options include I confirm accuracy, I need to make corrections.
-* **Have You Previously Applied for Citizenship** (`previous_applications`, Select One, Required): Indicate if you have previously applied for citizenship. Options include True, False.
+* **Have You Previously Applied for Citizenship** (`previous_applications`, Select One, Required): Indicate if you have previously applied for citizenship. Options include Yes, No.
 * **Please Provide Details of Previous Application** (`previous_application_detail`, Text, Optional): If you have previously applied for citizenship, provide a brief explanation of your application.
-* **Do You Have Any Criminal History?** (`criminal_history`, Select One, Required): Indicate if you have any criminal history. Options include True, False.
+* **Do You Have Any Criminal History?** (`criminal_history`, Select One, Required): Indicate if you have any criminal history. Options include Yes, No.
 * **Please Provide Details** (`criminal_history_detail`, Text, Optional): If you have a criminal history, provide a brief explanation.
-* **Have You Traveled Outside the Country?** (`travel_history`, Select One, Required): Indicate if you have traveled outside the country. Options include True, False.
+* **Have You Traveled Outside the Country?** (`travel_history`, Select One, Required): Indicate if you have traveled outside the country. Options include Yes, No.
 * **Language Proficiency** (`language_proficiency`, Select One, Required): Indicate your language proficiency level. Options include Fluent, Intermediate, Basic, or None.
 * **Have You Prepared for the Citizenship Test?** (`test_preparation`, Select One, Required): Indicate if you have prepared for the citizenship test. Options include Yes, completed preparation, Yes, currently preparing, No, not yet.
 * **Do You Have Legal Representation?** (`legal_representation`, Select One, Required): Indicate if you have legal representation. Options include Yes, attorney, Yes, accredited representative, False.

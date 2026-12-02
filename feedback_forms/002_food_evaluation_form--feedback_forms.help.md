@@ -23,5 +23,5 @@ To complete this form, please follow these steps:
 * **Overall Satisfaction** (`overall_satisfaction`, select_one, optional): Choose from Very Satisfied, Neutral, or Very Dissatisfied to rate your overall satisfaction with the food establishment.
 * **How would you rate the food quality?** (`food_quality_rating`, select_one, optional): Select from Excellent, Good, Average, Fair, or Poor to rate the quality of the food you ordered.
 * **How would you rate the service quality?** (`service_quality_rating`, select_one, optional): Choose from Excellent, Good, Average, Fair, or Poor to rate the quality of the service you received.
-* **Will you come back to this restaurant?** (`will_revisit`, select_multiple, optional): Select one or more of True, False, or Undecided to indicate your likelihood of revisiting the restaurant.
+* **Will you come back to this restaurant?** (`will_revisit`, select_multiple, optional): Select one or more of Yes, No, or Undecided to indicate your likelihood of revisiting the restaurant.
 * **Do you have any recommendations for us?** (`recommendations`, text, optional): Share any suggestions or constructive feedback you have for the food establishment to improve its services.

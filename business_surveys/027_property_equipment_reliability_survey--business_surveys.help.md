@@ -68,19 +68,19 @@ To complete this form, follow these steps:
 * **What is the model of the equipment?** (`property_equipment_reliability_survey_14`, `text`, Optional): Enter the model of the equipment.
 
 ### Is the equipment certified? (15)
-* **Is the equipment certified?** (`property_equipment_reliability_survey_15`, `select_one`, Optional): Check whether the equipment is certified. Select "True" if it is, "False" otherwise.
+* **Is the equipment certified?** (`property_equipment_reliability_survey_15`, `select_one`, Optional): Check whether the equipment is certified. Select Yes if it is, No otherwise.
 
 ### What is the serial number of the equipment? (16)
 * **What is the serial number of the equipment?** (`property_equipment_reliability_survey_16`, `text`, Optional): Enter the serial number of the equipment.
 
 ### Is the equipment under warranty? (17)
-* **Is the equipment under warranty?** (`property_equipment_reliability_survey_17`, `select_one`, Optional): Check whether the equipment is under warranty. Select "True" if it is, "False" otherwise.
+* **Is the equipment under warranty?** (`property_equipment_reliability_survey_17`, `select_one`, Optional): Check whether the equipment is under warranty. Select Yes if it is, No otherwise.
 
 ### What is the warranty expiry date of the equipment? (18)
 * **What is the warranty expiry date of the equipment?** (`property_equipment_reliability_survey_18`, `date`, Optional): Enter the warranty expiry date of the equipment in the format `YYYY-MM-DD`.
 
 ### Is the equipment part of a critical system? (19)
-* **Is the equipment part of a critical system?** (`property_equipment_reliability_survey_19`, `select_one`, Optional): Check whether the equipment is part of a critical system. Select "True" if it is, "False" otherwise.
+* **Is the equipment part of a critical system?** (`property_equipment_reliability_survey_19`, `select_one`, Optional): Check whether the equipment is part of a critical system. Select Yes if it is, No otherwise.
 
 ### Has the equipment been replaced or modified? (20)
 * **Has the equipment been replaced or modified?** (`property_equipment_reliability_survey_20`, `text`, Optional): Describe any replacements or modifications made to the equipment.
@@ -89,16 +89,16 @@ To complete this form, follow these steps:
 * **What is the reason for replacement or modification?** (`property_equipment_reliability_survey_21`, `text`, Optional): Explain the reason for any replacements or modifications made to the equipment.
 
 ### Is the equipment a standard piece of equipment? (22)
-* **Is the equipment a standard piece of equipment?** (`property_equipment_reliability_survey_22`, `select_one`, Optional): Check whether the equipment is a standard piece of equipment. Select "True" if it is, "False" otherwise.
+* **Is the equipment a standard piece of equipment?** (`property_equipment_reliability_survey_22`, `select_one`, Optional): Check whether the equipment is a standard piece of equipment. Select Yes if it is, No otherwise.
 
 ### Is the equipment part of a critical system? (23)
-* **Is the equipment part of a critical system?** (`property_equipment_reliability_survey_23`, `select_one`, Optional): Check whether the equipment is part of a critical system. Select "True" if it is, "False" otherwise.
+* **Is the equipment part of a critical system?** (`property_equipment_reliability_survey_23`, `select_one`, Optional): Check whether the equipment is part of a critical system. Select Yes if it is, No otherwise.
 
 ### Is the equipment a critical spare part? (24)
-* **Is the equipment a critical spare part?** (`property_equipment_reliability_survey_24`, `select_one`, Optional): Check whether the equipment is a critical spare part. Select "True" if it is, "False" otherwise.
+* **Is the equipment a critical spare part?** (`property_equipment_reliability_survey_24`, `select_one`, Optional): Check whether the equipment is a critical spare part. Select Yes if it is, No otherwise.
 
 ### Is the equipment a critical spare part or part of a critical system? (25)
-* **Is the equipment a critical spare part or part of a critical system?** (`property_equipment_reliability_survey_25`, `select_one`, Optional): Check whether the equipment is a critical spare part or part of a critical system. Select "True" if it is, "False" otherwise.
+* **Is the equipment a critical spare part or part of a critical system?** (`property_equipment_reliability_survey_25`, `select_one`, Optional): Check whether the equipment is a critical spare part or part of a critical system. Select Yes if it is, No otherwise.
 
 ## Tips
 * Always complete this form for each piece of property equipment to ensure accurate and comprehensive data.

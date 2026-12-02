@@ -20,4 +20,4 @@ To complete the survey, please follow these steps:
 * **Preferred tree species** (`preferred_species`, select_multiple, optional): Select up to three tree species you prefer. Options: "Shade trees", "Flowering trees", "Evergreen", or "Native species".
 * **Preferred locations for planting** (`preferred_location`, select_multiple, optional): Choose up to three locations for planting. Options: "Street verge", "Park", "School grounds", or "Private yard".
 * **Concerns about tree planting** (`concerns_about_trees`, text, optional): If you have any concerns about tree planting, please enter them here.
-* **Interest in volunteering** (`volunteer_interest`, select_one, optional): Indicate if you are interested in volunteering for tree planting. Choose "True" or "False".
+* **Interest in volunteering** (`volunteer_interest`, select_one, optional): Indicate if you are interested in volunteering for tree planting. Choose Yes or No.

@@ -25,4 +25,4 @@ To complete the form, follow these steps:
 * **Incident description** (incident_description, text, required): Give a detailed summary of what happened.
 * **People involved** (people_involved, text, optional): List the names or descriptions of anyone who was involved in the incident.
 * **Immediate actions taken** (immediate_actions_taken, text, optional): Describe any immediate actions you took or were taken by others during the incident.
-* **Follow up needed** (follow_up_needed, select_one, required): Indicate if further action is required. Choose one of the options: 'True' or 'False'.
+* **Follow up needed** (follow_up_needed, select_one, required): Indicate if further action is required. Choose one of the options: Yes or No.

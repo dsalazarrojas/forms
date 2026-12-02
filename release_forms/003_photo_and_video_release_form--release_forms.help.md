@@ -18,7 +18,7 @@ To complete this form, please follow these steps:
 * **Client Name** (`client_name`, text, required): Please enter your name as the client.
 * **Description** (`release_description`, text, optional): Provide a detailed description of the material you are releasing.
 * **Material Usage** (`material_usage`, text, optional): Specify how the material will be used, e.g., for marketing, educational, or promotional purposes.
-* **Client Permission** (`client_permission`, select_one, optional): Grant your permission for the use of the material. Please select 'True' to give your permission.
+* **Client Permission** (`client_permission`, select_one, optional): Grant your permission for the use of the material. Please select Yes to give your permission.
 * **Signed By** (`signed_by`, text, optional): Provide the name of the person signing this form.
 * **Date Signed** (`date_signed`, date, optional): The date you signed this form.
 * **Time Signed** (`time_signed`, time, optional): The time you signed this form.

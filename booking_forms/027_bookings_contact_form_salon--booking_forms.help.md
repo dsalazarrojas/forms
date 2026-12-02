@@ -48,7 +48,7 @@ To complete this form, follow the steps below:
   • 2.5 hours
   • 3 hours
 - **First Time Client** (`first_time_client`, select_one, required): Confirm if this is your first time visiting our salon.
-  • True
+  • Yes
   • False
   • Not sure
 - **Specific Requests or Notes** (`specific_requests`, text, optional): Enter any special requests or notes for your appointment here.

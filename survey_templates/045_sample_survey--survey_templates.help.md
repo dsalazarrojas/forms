@@ -8,7 +8,7 @@ The Sample Survey is designed to collect feedback from customers on their experi
 3. For question 3, rate your experience by typing in your answer (e.g. "positive", "negative", etc.).
 4. For question 4, select all that apply if you would like to be contacted again (True, False, never).
 5. For question 5, type in what you would like to see more of.
-6. For question 6, select one of the options (True, False, not applicable) regarding your website or online presence.
+6. For question 6, select one of the options (Yes, No, not applicable) regarding your website or online presence.
 
 ## Field-by-Field Explanation
 

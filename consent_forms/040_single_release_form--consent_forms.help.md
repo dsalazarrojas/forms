@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 * **Release Date** (`release_date`, date, required: false): Enter the date on which the release is being made.
 * **Contributor Name** (`contributor_name`, text, required: false): Enter the name of the contributor.
 * **Contact Number** (`contact_number`, text, required: false): Enter the contact number of the contributor.
-* **Contributor Permission** (`contributor_permission`, select_one, required: false): Select the contributor's permission status. Options are 'True', 'False', or 'Not Sure'.
+* **Contributor Permission** (`contributor_permission`, select_one, required: false): Select the contributor's permission status. Options are Yes, No, or 'Not Sure'.
 * **Contributor Signature** (`contributor_signature`, note, required: false): Add a note for the contributor's signature. 
 
 ## Tips

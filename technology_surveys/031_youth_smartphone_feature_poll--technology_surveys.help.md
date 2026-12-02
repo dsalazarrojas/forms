@@ -31,7 +31,7 @@ To complete this form, please follow these steps:
 * **Do you use social media on your smartphone?** (`social_media`, `select_one`, required: false)
 	+ Select if you use social media on your smartphone. Options are Facebook, Instagram, Twitter, TikTok, Snapchat, YouTube, and Reddit.
 * **Do you purchase phone warranties?** (`phone_warranty`, `select_one`, required: false)
-	+ Select if you purchase phone warranties. Options are True and False.
+	+ Select if you purchase phone warranties. Options are Yes and No.
 * **If yes, which type of warranty do you purchase?** (`phone_warranty_type`, `select_multiple`, required: false)
 	+ If you purchase phone warranties, select the type of warranty you buy. Options are Standard and Extended.
 * **Where did you hear about this survey?** (`survey_source`, `select_multiple`, required: false)

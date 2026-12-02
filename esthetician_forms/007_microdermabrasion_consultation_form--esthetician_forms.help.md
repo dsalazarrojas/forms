@@ -33,7 +33,7 @@ To complete this form, please follow these steps:
 	+ Every Four Weeks
 * **Skin Type** (Text): Describe your skin type (e.g., dry, oily, combination, sensitive).
 * **Microdermabrasion Practice Certification** (Select One):
-	+ True
+	+ Yes
 	+ False
 * **Eesthetician Certification** (Text): If you have any esthetician certification, please provide details.
 * **Date of Birth** (Date): Enter your date of birth in the format mm/dd/yyyy.
@@ -47,10 +47,10 @@ To complete this form, please follow these steps:
 * **Emergency Contact Email** (Email): Enter the email of your emergency contact.
 * **Medical History Notes** (Note): Provide any additional notes about your medical history.
 * **Medical History List** (Select Multiple):
-	+ True
+	+ Yes
 	+ False
 * **Microdermabrasion Practice Consent** (Select One):
-	+ True
+	+ Yes
 	+ False
 * **Microdermabrasion Practice Consent Date** (Date): If you select "True" for microdermabrasion practice consent, enter the date you gave your consent.
 * **Follow-up Visit** (Text): Enter any follow-up visit information.

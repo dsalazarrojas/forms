@@ -17,12 +17,12 @@ To complete this form accurately, please follow these steps:
 *   **Medical History**: Please list any relevant medical conditions, procedures, or treatments that may affect your treatment.
     (`id: 2`, `name: medical_history`, `label: Medical History`, `type: text`, `required: false`)
 *   **Consent**: Please answer the following consent questions:
-    *   `Have you consented to LED light therapy? (`id: 15`, `name: consent_1`, `label: Have you consented to LED light therapy?`, `type: select_one`, `options: [True, False]`, `required: false`)
-    *   `Are you 18 or older? (`id: 16`, `name: consent_2`, `label: Are you 18 or older?`, `type: select_one`, `options: [True, False]`, `required: false`)
-    *   `Are you pregnant? (`id: 17`, `name: consent_3`, `label: Are you pregnant?`, `type: select_one`, `options: [True, False]`, `required: false`)
-    *   `Have you been diagnosed with cancer? (`id: 18`, `name: consent_4`, `label: Have you been diagnosed with cancer?`, `type: select_one`, `options: [True, False]`, `required: false`)
-    *   `Do you have an implantable cardioverter-defibrillator? (`id: 19`, `name: consent_5`, `label: Do you have an implantable cardioverter-defibrillator?`, `type: select_one`, `options: [True, False]`, `required: false`)
-    *   `Are you taking any medications? (`id: 20`, `name: consent_6`, `label: Are you taking any medications?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    *   `Have you consented to LED light therapy? (`id: 15`, `name: consent_1`, `label: Have you consented to LED light therapy?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
+    *   `Are you 18 or older? (`id: 16`, `name: consent_2`, `label: Are you 18 or older?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
+    *   `Are you pregnant? (`id: 17`, `name: consent_3`, `label: Are you pregnant?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
+    *   `Have you been diagnosed with cancer? (`id: 18`, `name: consent_4`, `label: Have you been diagnosed with cancer?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
+    *   `Do you have an implantable cardioverter-defibrillator? (`id: 19`, `name: consent_5`, `label: Do you have an implantable cardioverter-defibrillator?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
+    *   `Are you taking any medications? (`id: 20`, `name: consent_6`, `label: Are you taking any medications?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Therapist Signature**: Please sign and date to confirm completion.
     (`id: 5`, `name: therapist_signature`, `label: Therapist Signature`, `type: text`, `options: []`, `required: false`)
 *   **Client Signature**: Please sign and date to confirm consent.
@@ -46,17 +46,17 @@ To complete this form accurately, please follow these steps:
 *   **Medical History Condition Other**: Please list any other medical conditions that may affect your treatment.
     (`id: 14`, `name: medical_history_medical_condition_other`, `label: Medical History Condition Other`, `type: note`, `options: []`, `required: false`)
 *   **Consent 1**: Please confirm consent.
-    (`id: 15`, `name: consent_1`, `label: Have you consented to LED light therapy?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 15`, `name: consent_1`, `label: Have you consented to LED light therapy?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Consent 2**: Please confirm consent.
-    (`id: 16`, `name: consent_2`, `label: Are you 18 or older?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 16`, `name: consent_2`, `label: Are you 18 or older?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Consent 3**: Please confirm consent.
-    (`id: 17`, `name: consent_3`, `label: Are you pregnant?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 17`, `name: consent_3`, `label: Are you pregnant?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Consent 4**: Please confirm consent.
-    (`id: 18`, `name: consent_4`, `label: Have you been diagnosed with cancer?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 18`, `name: consent_4`, `label: Have you been diagnosed with cancer?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Consent 5**: Please confirm consent.
-    (`id: 19`, `name: consent_5`, `label: Do you have an implantable cardioverter-defibrillator?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 19`, `name: consent_5`, `label: Do you have an implantable cardioverter-defibrillator?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Consent 6**: Please confirm consent.
-    (`id: 20`, `name: consent_6`, `label: Are you taking any medications?`, `type: select_one`, `options: [True, False]`, `required: false`)
+    (`id: 20`, `name: consent_6`, `label: Are you taking any medications?`, `type: select_one`, `options: [Yes, No]`, `required: false`)
 *   **Medical History Medication List**: Please list medications that may affect your treatment.
     (`id: 21`, `name: medical_history_medication_list`, `label: List of Medications`, `type: text`, `options: []`, `required: false`)
 *   **Medical History Medication List 2**: Please list additional medications that may affect your treatment.

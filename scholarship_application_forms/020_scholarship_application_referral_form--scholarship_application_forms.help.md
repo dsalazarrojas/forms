@@ -29,7 +29,7 @@ To complete this form, follow the instructions below:
 * **Referral Institution** (`referral_institution`, `text`, required: false): Please enter the institution where you are referring from.
 * **Referral Title** (`referral_title`, `text`, required: false): Please enter your title or position at the referral institution.
 * **Student Scholarship** (`student_scholarship`, `select_multiple`, required: false): Please indicate if the student or researcher has received or is in the process of receiving a scholarship:
-	+ True
+	+ Yes
 	+ False
 * **Research Experience** (`student_research_experience`, `select_multiple`, required: false): Please indicate the student or researcher's research experience:
 	+ Less than 1 year
@@ -42,7 +42,7 @@ To complete this form, follow the instructions below:
 * **Research Presentations** (`student_research_presentations`, `text`, required: false): Please list any presentations of the student or researcher.
 * **Referral Research Presentations** (`referral_research_presentations`, `text`, required: false): Please list any presentations of the referree at your institution.
 * **Student Scholarship Awards** (`student_scholarship_awards`, `select_multiple`, required: false): Please indicate if the student or researcher has received or is in the process of receiving an award:
-	+ True
+	+ Yes
 	+ False
 * **Referral Scholarship Awards** (`referral_scholarship_awards`, `text`, required: false): Please list any awards received by the referree at your institution.
 * **Student Scholarship Letters** (`student_scholarship_letters`, `text`, required: false): Please attach any scholarship letters received by the student or researcher.

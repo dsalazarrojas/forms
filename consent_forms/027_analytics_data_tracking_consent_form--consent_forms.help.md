@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 	+ Security Monitoring
 	+ Research
 * **Do you allow third-party tracking cookies?** (`Do you allow third-party tracking cookies?`, select_one, required): Choose whether you allow third-party tracking cookies. Options are:
-	+ True
+	+ Yes
 	+ False
 * **I consent to the collection and processing of my personal data?** (`I consent to the collection and processing of my personal data?`, select_one, required): Choose whether you consent to the collection and processing of your personal data. Options are:
 	+ I Consent

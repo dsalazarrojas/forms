@@ -11,10 +11,10 @@ The purpose of this form is to evaluate the effectiveness of a training course, 
 * **Training Effectiveness Evaluation Form 1** (`training_effectiveness_evaluation_form_1`, text, optional): This field is for the participant to provide any comments or feedback about the training course.
 * **Rating** (`training_effectiveness_evaluation_form_2`, select_one, optional): Select one of the four options to rate the overall training course: Very good, Good, Fair, or Bad.
 * **What were the key takeaways from the training course?** (`training_effectiveness_evaluation_form_3`, text, optional): Describe the most important things you learned from the training course.
-* **Do you think the training course was relevant to your job?** (`training_effectiveness_evaluation_form_4`, select_multiple, optional): If the training course was relevant, mark 'True.' If not, mark 'False.' You can also mark both options if the training course was somewhat relevant.
+* **Do you think the training course was relevant to your job?** (`training_effectiveness_evaluation_form_4`, select_multiple, optional): If the training course was relevant, mark 'Yes.' If not, mark 'No.' You can also mark both options if the training course was somewhat relevant.
 * **What would you do differently next time?** (`training_effectiveness_evaluation_form_5`, text, optional): Share any suggestions or changes you would make to improve the training course.
 * **Overall Satisfaction** (`training_effectiveness_evaluation_form_6`, select_one, optional): Select one of the four options to rate your overall satisfaction with the training course: Very High, High, Medium, or Low.
-* **Training Course** (`training_effectiveness_evaluation_form_7`, select_one, optional): Indicate whether the training course was helpful or not by marking 'True' or 'False.'
+* **Training Course** (`training_effectiveness_evaluation_form_7`, select_one, optional): Indicate whether the training course was helpful or not by marking Yes or 'No.'
 * **Training Department** (`training_effectiveness_evaluation_form_8`, select_one, optional): Select the department that offered the training course.
 * **Trainer Name** (`training_effectiveness_evaluation_form_9`, select_one, optional): Select the trainer's name.
 * **Training Date** (`training_effectiveness_evaluation_form_10`, date, optional): Enter the date of the training course.
@@ -27,8 +27,8 @@ The purpose of this form is to evaluate the effectiveness of a training course, 
 * **Training Resources** (`training_effectiveness_evaluation_form_17`, text, optional): List any resources provided during the training course.
 * **Training Evaluation** (`training_effectiveness_evaluation_form_18`, text, optional): Share any feedback or comments about the evaluation process.
 * **Overall Recommendation** (`training_effectiveness_evaluation_form_19`, select_one, optional): Select one of the two options to recommend the training course: True or False.
-* **Trainer Evaluation** (`training_effectiveness_evaluation_form_20`, select_one, optional): Indicate whether the trainer was helpful or not by marking 'True' or 'False.'
-* **Training Evaluation Form** (`training_effectiveness_evaluation_form_21`, select_one, optional): Indicate whether the training evaluation form was helpful or not by marking 'True' or 'False.'
+* **Trainer Evaluation** (`training_effectiveness_evaluation_form_20`, select_one, optional): Indicate whether the trainer was helpful or not by marking Yes or 'No.'
+* **Training Evaluation Form** (`training_effectiveness_evaluation_form_21`, select_one, optional): Indicate whether the training evaluation form was helpful or not by marking Yes or 'No.'
 * **Training Evaluation Method** (`training_effectiveness_evaluation_form_22`, text, optional): Describe the method used to evaluate the training course.
 * **Training Evaluation Content** (`training_effectiveness_evaluation_form_23`, text, optional): Describe the content covered during the evaluation process.
 * **Training Evaluation Resources** (`training_effectiveness_evaluation_form_24`, text, optional): List any resources used during the evaluation process.

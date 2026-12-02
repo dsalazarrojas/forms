@@ -67,7 +67,7 @@ To complete this form, please follow these steps:
 	+ Termination
 	+ Prefer Not to Say
 * **May We Follow Up** (`follow_up_permission`, select_one, required): Select if you agree to be contacted for clarification:
-	+ True
+	+ Yes
 	+ False
 * **Reference Signature** (`reference_signature`, text, required): Enter the reference's electronic signature.
 * **Signature Date** (`signature_date`, date, required): Enter the date the form was signed.

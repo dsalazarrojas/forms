@@ -15,7 +15,7 @@ To complete this form, simply answer each question to the best of your ability. 
 
 ### Do you have any dietary restrictions? <small>(Page 1)</small>
 * **Do you have any dietary restrictions?** (`dietary_restrictions`, select_multiple, optional): This question asks about any dietary restrictions you may have. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### What is your preferred eating schedule? <small>(Page 1)</small>
@@ -49,7 +49,7 @@ To complete this form, simply answer each question to the best of your ability. 
 
 ### Do you have any allergies? <small>(Page 3)</small>
 * **Do you have any allergies?** (`allergies`, select_multiple, optional): This question asks about any allergies you may have. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### How many meals do you eat per day? <small>(Page 4)</small>
@@ -68,7 +68,7 @@ To complete this form, simply answer each question to the best of your ability. 
 
 ### Do you eat any special diets? <small>(Page 5)</small>
 * **Do you eat any special diets such as vegan, gluten-free, etc.?** (`special_diets`, select_multiple, optional): This question asks about any special diets you may follow. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### How do you rate your hunger level after meals? <small>(Page 5)</small>
@@ -93,7 +93,7 @@ To complete this form, simply answer each question to the best of your ability. 
 
 ### Do you have any specific food dislikes? <small>(Page 7)</small>
 * **Do you have any specific food dislikes?** (`dislikes`, select_multiple, optional): This question asks about any food you dislike. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### How much money do you spend on food per week? <small>(Page 7)</small>
@@ -101,12 +101,12 @@ To complete this form, simply answer each question to the best of your ability. 
 
 ### Do you drink any supplements or vitamins? <small>(Page 8)</small>
 * **Do you drink any supplements or vitamins?** (`supplements`, select_multiple, optional): This question asks about any supplements or vitamins you consume. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### Do you drink any beverages with meals? <small>(Page 8)</small>
 * **Do you drink any beverages with meals?** (`meal_beverages`, select_multiple, optional): This question asks about any beverages you consume with meals. Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 
 ### How many meals do you eat per day (2)? <small>(Page 9)</small>

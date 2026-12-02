@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 * **Satisfaction Level** (`Satisfaction Level`, select_one, required/optional): This field asks you to rate your overall satisfaction level with digital media, from Not at All Satisfied to Extremely Satisfied.
 * **What Would You Like to See More of in Digital Media?** (`What Would You Like to See More of in Digital Media?`, select_multiple, required/optional): This field allows you to choose all the digital media types that you would like to see more of, such as Movies, Music, Podcasts, etc.
 * **Contact Info** (`Contact Info`, text, required): This field asks you to provide your contact information, which is required for us to contact you.
-* **Is There Interest in Future Workshops?** (`Is There Interest in Future Workshops?`, select_one, required/optional): This field asks you to indicate your interest in future workshops on digital media, with options True, False, or Undecided.
+* **Is There Interest in Future Workshops?** (`Is There Interest in Future Workshops?`, select_one, required/optional): This field asks you to indicate your interest in future workshops on digital media, with options Yes, No, or Undecided.
 
 ## Tips
 * Please be honest and thorough when completing this form.

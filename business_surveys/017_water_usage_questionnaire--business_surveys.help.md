@@ -39,7 +39,7 @@ To complete this form, follow these steps:
 	+ Weekly
 	+ Never
 - **Conservation Status** (`conservation_status`, select_one, optional): Indicate your household's conservation status:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 - **Comments** (`comments`, note, optional): Add any additional comments or notes about your household's water usage.

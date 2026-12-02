@@ -13,7 +13,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **Guest Information** (`holiday_gathering_schedule`, text, required: false): Enter a brief description of yourself and why you're coming to the gathering.
-* **Will you join us?** (`rsvp`, select_one, required: false): Select one of the options: True, False, Maybe. This determines if you're planning to attend or not.
+* **Will you join us?** (`rsvp`, select_one, required: false): Select one of the options: Yes, No, Maybe. This determines if you're planning to attend or not.
 * **What time can you attend?** (`availability`, time, required: false): Choose the earliest time you can attend from the provided options.
 * **What can you bring?** (`potluck_item`, select_multiple, required: false): Select all the options that apply for what you'd like to bring to the gathering, such as a Main course, Side dish, Dessert, Snack, or Beverage.
 * **Message** (`message`, note, required: false): Add any additional comments or messages you want to share with the host or other guests.

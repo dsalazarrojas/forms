@@ -29,7 +29,7 @@ This form is designed to collect user consent for ESG data collection. It is use
 	+ I agree to use the collected data for communications.
 * **Data Retention (real_estate_esg_data_consent_form_data_retention)** (`data_retention`, date, optional): Enter the date when you would like the data to be retained.
 * **Consent to Share (real_estate_esg_data_consent_form_consent_to_share)** (`consent_to_share`, select_one, required): Select whether you consent to share your data:
-	+ True
+	+ Yes
 	+ False
 * **Consent to Share With (real_estate_esg_data_consent_form_consent_to_share_with)** (`consent_to_share_with`, select_multiple, required): Check the boxes to indicate with whom you consent to share your data:
 	+ Real Estate ESG Data

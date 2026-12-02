@@ -18,7 +18,7 @@ To complete this form, please fill in all the required fields and follow the ins
 * **Date of Cancellation** (`date_of_cancellation`, `date`, required: false): Please select the date of cancellation.
 * **Time of Cancellation** (`time_of_cancellation`, `time`, required: false): Please select the time of cancellation.
 * **Confirm Cancellation** (`confirmation`, `select_one`, required: false): Please confirm that you want to cancel your subscription:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Notes** (`notes`, `note`, required: false): Please add any additional notes or comments about your subscription.
 * **Customer Signature** (`customer_signature`, `note`, required: false): Please sign this form to confirm your cancellation.

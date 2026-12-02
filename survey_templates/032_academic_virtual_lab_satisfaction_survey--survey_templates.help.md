@@ -92,7 +92,7 @@ To complete this form, follow these steps:
 		+ Yes - definitely
 		+ Yes - with some improvements
 		+ Neutral
-		+ False
+		+ No
 - **What improvements would make the virtual lab experience better?** (`improvement_suggestions`, optional)
 	* If you have any suggestions for improving the virtual lab, please enter them here.
 

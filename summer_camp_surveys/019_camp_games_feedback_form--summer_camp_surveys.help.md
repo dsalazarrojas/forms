@@ -8,10 +8,10 @@ This form is designed to collect feedback from camp participants about their exp
 3. Choose an answer for each question by selecting the corresponding option.
    *   **Enjoyment Level** (Required): Rate how much you enjoyed the game. You have 4 options: Loved It, Liked It, Neutral, or Did Not Like It.
    *   **Difficulty Rating** (Optional): Rate the difficulty level of the game. You have 3 options: Too Easy, Appropriate, or Too Hard.
-   *   **Fairness Rating** (Optional): Rate how fair the game was for all players. You have 3 options: True, Somewhat, or False.
+   *   **Fairness Rating** (Optional): Rate how fair the game was for all players. You have 3 options: Yes, Somewhat, or No.
    *   **Suitable Age Group** (Optional): Select the age group that this game is best suited for. You have 4 options: Under 8, 8-12, 13-17, or 18+.
    *   **Overall Comment** (Optional): Enter any final thoughts about the game.
-4. Choose whether you would play the game again by selecting one of the options: True, Maybe, or False.
+4. Choose whether you would play the game again by selecting one of the options: Yes, Maybe, or No.
 5. Finally, enter any safety concerns you noticed during play or suggestions for improvement for the game in the corresponding text fields.
 
 ## Field-by-Field Explanation

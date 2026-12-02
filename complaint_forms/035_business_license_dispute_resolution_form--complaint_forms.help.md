@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 - **Dispute summary** (dispute_summary, text, required): Describe the nature of the dispute in brief. Be as detailed as possible to help us resolve the issue efficiently.
 - **Date of issue** (date_of_issue, date, optional): Specify the date when the dispute arose.
 - **Desired outcome** (desired_outcome, text, required): Specify the resolution or remedy you are seeking.
-- **Supporting documents** (supporting_documents, select_one, optional): Check 'True' if you will provide supporting documents. If so, please indicate where we can find them.
+- **Supporting documents** (supporting_documents, select_one, optional): Check Yes if you will provide supporting documents. If so, please indicate where we can find them.
 - **Contact email** (contact_email, email, required): Enter your contact email for correspondence about the dispute.
 - **Contact phone** (contact_phone, text, optional): Enter your phone number for urgent follow-up (if needed).
 - **Additional notes** (additional_notes, text, optional): Enter any other relevant information that can help us resolve the dispute.

@@ -100,11 +100,11 @@ To complete this form, follow these steps:
 *  **Photos of Project**: Select your photo submission status:
     + Yes - attached
     + Yes - will provide
-    + False
+    + No
 *  **Video of Project or Process**: Select your video submission status:
     + Yes - attached
     + Yes - will provide
-    + False
+    + No
 *  **I Consent to Judging Evaluation**: Agree to the judging condition:
     + Yes - I agree
     + No - I do not agree

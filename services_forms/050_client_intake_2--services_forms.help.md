@@ -45,7 +45,7 @@ To complete the Client Intake 2 form, please follow these steps:
 	+ Below Average
 	+ Struggling
 * **Does Child Receive Special Education Services?** (<name> `special_education_services`, <type> `select_one`, required/optional: *): Please select if the child receives special education services. Options include:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Learning Disabilities or Challenges** (<name> `learning_disabilities`, <type> `text`, required/optional: *): Please enter any learning disabilities or challenges.

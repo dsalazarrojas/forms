@@ -20,7 +20,7 @@ The purpose of this form is to report COVID-19 test results and related informat
 * **Testing Location or Facility** (`testing_location`, `text`, `optional`): Enter the location where the test was performed, if applicable.
 * **-- Test Results --** (`result_section`, `note`, `required`): This section is for reporting the test results.
 * **Test Result** (`test_result`, `select_one`, `required`): Select the test result from the options provided.
-* **Has Result Been Confirmed by a Second Test** (`test_confirmation`, `select_one`, `optional`): Select "True" if the result has been confirmed by a second test, or select "False" otherwise.
+* **Has Result Been Confirmed by a Second Test** (`test_confirmation`, `select_one`, `optional`): Select Yes if the result has been confirmed by a second test, or select No otherwise.
 * **-- Symptoms and Exposure --** (`symptoms_section`, `note`, `required`): This section is for reporting symptoms and exposure information.
 * **Were You Experiencing Symptoms at Time of Test** (`symptoms_present`, `select_one`, `required`): Select "True" if the person was experiencing symptoms at the time of the test, or select "False" otherwise.
 * **Symptoms Experienced** (`symptoms_list`, `select_multiple`, `optional`): Select all symptoms that were experienced by the person at the time of the test.
@@ -31,4 +31,4 @@ The purpose of this form is to report COVID-19 test results and related informat
 * **Isolation or Quarantine Start Date** (`isolation_start_date`, `date`, `optional`): Enter the start date of isolation or quarantine, if applicable.
 * **Isolation or Quarantine End Date** (`isolation_end_date`, `date`, `optional`): Enter the end date of isolation or quarantine, if applicable.
 * **Workplace Has Been Notified** (`workplace_notification`, `select_one`, `required`): Select "True" if the workplace has been notified, or "False" otherwise.
-* **Result Reported to Public Health** (`public_health_reported`, `select_one`, `optional`): Select "True" if the result has been reported to public health, "False" otherwise, or "Not required" if not applicable.
+* **Result Reported to Public Health** (`public_health_reported`, `select_one`, `optional`): Select Yes if the result has been reported to public health, No otherwise, or "Not required" if not applicable.

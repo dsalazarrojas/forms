@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 * **Contact Person**: If you would like to be contacted by a specific person, enter their name here.
 * **Contact Relationship**: If you would like to be contacted by a specific person, choose their relationship with you (e.g., owner, tenant, other).
 * **Consent Given**: Indicate your consent to participate in the safety assessment by selecting one or more of the options. You can choose:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

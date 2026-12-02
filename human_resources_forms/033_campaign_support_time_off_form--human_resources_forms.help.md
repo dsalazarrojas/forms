@@ -81,7 +81,7 @@ To complete the form, follow these steps:
 * **Are You Attaching Supporting Documentation?** (`supporting_documentation`, select_one, optional): Select if you are attaching documentation:
 	+ Yes - attached
 	+ Yes - will provide
-	+ 'False'
+	+ No
 * **Have You Made Similar Requests Before?** (`previous_similar_requests`, select_one, optional): Select if this is not the first request:
 	+ Yes - approved
 	+ Yes - denied

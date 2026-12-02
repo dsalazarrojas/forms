@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
 	+ Heavy smoker (15 plus per day)
 	+ Former smoker (quit more than 1 year ago)
 * **Migraines with Aura** (`migraine_with_aura`, select_one, **required**): Do you experience migraines with visual aura? Choose:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Blood Clot History** (`blood_clot_history`, select_one, **required**): Do you have a personal or family history of blood clots? Choose:

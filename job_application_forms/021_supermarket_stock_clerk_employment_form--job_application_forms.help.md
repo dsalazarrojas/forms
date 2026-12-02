@@ -34,8 +34,8 @@ To complete this form, follow these steps:
 * **Employment Status** (`20`, `select_one`, optional): Select your employment status.
 * **Employment Status 2** (`21`, `select_one`, optional): Select your employment status 2.
 * **Availability 2** (`22`, `select_one`, required): Select 'True' or 'False'.
-* **Qualifications 2** (`23`, `select_one`, optional): Select 'True' or 'False'.
-* **Qualifications 3** (`24`, `select_one`, optional): Select 'True' or 'False'.
+* **Qualifications 2** (`23`, `select_one`, optional): Select Yes or No.
+* **Qualifications 3** (`24`, `select_one`, optional): Select Yes or No.
 * **Uploaded Files** (`25`, `text`, optional): This field is not used in this form.
 
 Note: Some fields may not be applicable based on the form configuration.

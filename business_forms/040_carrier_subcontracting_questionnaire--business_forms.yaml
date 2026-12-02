@@ -70,8 +70,8 @@ inputSchema:
       hint: for expedited shipments
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Limited
       required: true
     - id: 10
@@ -87,8 +87,8 @@ inputSchema:
       hint: re-brokering loads without consent
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: subcontracting_drivers
@@ -135,8 +135,8 @@ inputSchema:
       hint: check current COI
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Higher Limits
       required: true
     - id: 18

@@ -10,7 +10,7 @@ To complete this form, please follow these steps:
 2. **Name**: Enter your name to identify yourself for the survey purposes.
 3. **Role**: Select your role within the organization (e.g., Veterinarian, Technician, Manager, Student, or Other).
 4. **Department**: If applicable, enter your department (e.g., Animal Care, Finance, IT).
-5. **Data Protection Policy**: Indicate if your organization has a data protection policy and select the relevant options (True, False, Partially).
+5. **Data Protection Policy**: Indicate if your organization has a data protection policy and select the relevant options (Yes, No, Partially).
 6. **Data Collector**: Identify who in your organization is responsible for collecting and managing data (e.g., Data Protection Officer, IT Department, Management, Data Team).
 7. **Personal Data Protection**: Rate your confidence in your organization's ability to protect personal data (Very High, Somewhat, Not Very Much).
 8. **Data Breach**: Indicate if you've been involved in a data breach in the past (True, False, Partially).
@@ -37,14 +37,14 @@ To complete this form, please follow these steps:
 * **Name** (Text, Required): Enter your name to identify yourself for the survey purposes.
 * **Role** (Select One, Required): Select your role within the organization (e.g., Veterinarian, Technician, Manager, Student, Other).
 * **Department** (Text, Optional): If applicable, enter your department (e.g., Animal Care, Finance, IT).
-* **Data Protection Policy** (Select Multiple, Required): Indicate if your organization has a data protection policy and select the relevant options (True, False, Partially).
+* **Data Protection Policy** (Select Multiple, Required): Indicate if your organization has a data protection policy and select the relevant options (Yes, No, Partially).
 * **Data Collector** (Select Multiple, Required): Identify who in your organization is responsible for collecting and managing data (e.g., Data Protection Officer, IT Department, Management, Data Team).
 * **Personal Data Protection** (Select One, Required): Rate your confidence in your organization's ability to protect personal data (Very High, Somewhat, Not Very Much).
 * **Data Breach** (Select One, Required): Indicate if you've been involved in a data breach in the past (True, False, Partially).
 * **Data Breach Details** (Text, Optional): If you've experienced a data breach, describe the incident briefly.
 * **Reporting** (Select One, Required): Indicate how you report data breaches (Immediately, Within a Week, Within a Month, Within a Quarter, Never).
 * **Reporting To** (Select One, Required): Identify who you report data breaches to (e.g., IT Department, Management, Data Team, HR Department, Security Officer).
-* **Training** (Select One, Optional): Indicate if you've received training on data protection and privacy (True, False, Partially).
+* **Training** (Select One, Optional): Indicate if you've received training on data protection and privacy (Yes, No, Partially).
 * **Training Details** (Text, Optional): If you've received training, describe what you've learned briefly.
 * **Policy Documentation** (Select One, Required): Indicate if your organization maintains a policy documentation on data protection (True, False, Partially).
 * **Policy Documentation Details** (Text, Optional): If you maintain policy documentation, describe the process briefly.

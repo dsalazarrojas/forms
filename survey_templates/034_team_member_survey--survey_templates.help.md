@@ -15,7 +15,7 @@ To complete this form, please follow these steps:
 
 *   **What is your job title** (`question1`, `text`, required: false): This question asks you about your current job title. Please enter your actual job title as it appears in our HR system.
 *   **How often do you work on projects with your team** (`question2`, `select_one`, options: Team Lead, Project Lead, Other, None, Not Applicable, Never, required: false): This question helps us understand your level of involvement in team projects. Please select the option that best describes your experience.
-*   **Do you have any direct reports** (`question3`, `select_multiple`, options: True, False, required: false): This question is designed to know if you have direct reports or not.
+*   **Do you have any direct reports** (`question3`, `select_multiple`, options: Yes, No, required: false): This question is designed to know if you have direct reports or not.
 *   **How would you rate your job satisfaction** (`question4`, `number`, required: false): This question is about your overall job satisfaction. Please rate it based on your personal experience.
 *   **Do you feel empowered to make decisions** (`question5`, `select_one`, options: Strongly Agree, Somewhat Agree, Somewhat Disagree, Strongly Disagree, Not Applicable, required: false): This question is about your confidence in making decisions.
 *   **How often do you get recognition** (`question6`, `select_one`, options: Often, Occasionally, Rarely, Never, required: false): This question is about how often you receive recognition for your work.

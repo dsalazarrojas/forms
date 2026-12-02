@@ -33,7 +33,7 @@ Select one of the options: High, Medium, Low, that best describes your level of 
 * **How would you rate the level of feedback you receive from your manager?** (`feedback_manager`, `select_one`, **required**):
 Select one of the options: High, Medium, Low, None, that best describes the level of feedback you receive.
 * **Do you feel like your goals and expectations are clear?** (`clear_goals`, `select_one`, **required**):
-Choose one of the options: True, False, that best describes your feelings about your goals and expectations.
+Choose one of the options: Yes, No, that best describes your feelings about your goals and expectations.
 * **How would you rate your collaboration with colleagues?** (`collaboration`, `select_one`, **required**):
 Choose one of the options: Very Good, Good, Neutral, Bad, Very Bad, that best describes your collaboration with colleagues.
 * **Any other comments or suggestions about your work environment?** (`comments`, `text`, **required**):

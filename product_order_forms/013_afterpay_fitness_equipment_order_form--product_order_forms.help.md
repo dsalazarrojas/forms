@@ -14,7 +14,7 @@ The Afterpay Fitness Equipment Order Form is designed to collect necessary infor
 	* White glove
 	* Pickup
 7. If the equipment requires assembly, select 'True'. Otherwise, select 'False'.
-8. Indicate whether you would like to use Afterpay payment options by selecting 'True' or 'False'.
+8. Indicate whether you would like to use Afterpay payment options by selecting Yes or No.
 9. (Optional) Provide any installation notes for the crew in the "Installation notes" field.
 10. (Optional) Enter your daytime contact phone number for the installation crew.
 
@@ -29,6 +29,6 @@ The Afterpay Fitness Equipment Order Form is designed to collect necessary infor
 	+ White glove
 	+ Pickup
 * **Assembly required** (`Assembly required`, `select_one`, required): If the equipment requires assembly, select 'True'. Otherwise, select 'False'.
-* **Use Afterpay** (`Use Afterpay`, `select_one`, required): Indicate whether you would like to use Afterpay payment options by selecting 'True' or 'False'.
+* **Use Afterpay** (`Use Afterpay`, `select_one`, required): Indicate whether you would like to use Afterpay payment options by selecting Yes or No.
 * **Installation notes** (`Installation notes`, `text`, optional): (Optional) Provide any notes for the installation crew.
 * **Contact phone** (`Contact phone`, `text`, optional): (Optional) Enter your daytime contact phone number for the installation crew.

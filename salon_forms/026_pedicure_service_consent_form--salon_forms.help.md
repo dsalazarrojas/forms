@@ -36,7 +36,7 @@ To complete this form, follow these steps:
 	* Select the time of the service.
 * **Service Agreed** (9, select_one, required/optional):
 	* Indicate whether you have agreed to the service. Options are:
-		+ True
+		+ Yes
 		+ False
 * **Notes** (10, note, required/optional):
 	* Add any additional notes about the service.

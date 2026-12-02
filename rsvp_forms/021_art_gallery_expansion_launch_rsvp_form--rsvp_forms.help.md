@@ -41,12 +41,12 @@ The Art Gallery Expansion Launch RSVP Form is a simple, user-friendly form desig
 * **Dietary Details** (`dietary_details`, text, optional): Specify any additional dietary needs.
 * **Accessibility Needs** (`accessibility_needs`, select_one, required): Choose "True" if you need accessibility accommodations.
 * **Accessibility Details** (`accessibility_details`, text, optional): Describe your accessibility needs.
-* **Parking Needed** (`parking_needed`, select_one, optional): Choose "True" if you need parking assistance.
+* **Parking Needed** (`parking_needed`, select_one, optional): Choose Yes if you need parking assistance.
 * **Transportation Method** (`transportation_method`, select_one, optional): Select how you plan to arrive at the event: Personal Vehicle, Rideshare, Public Transit, Taxi, Walking.
-* **Hotel Accommodation** (`hotel_accommodation`, select_one, optional): Choose "True" if you need hotel recommendations.
+* **Hotel Accommodation** (`hotel_accommodation`, select_one, optional): Choose Yes if you need hotel recommendations.
 * **Interested In** (`interested_in`, select_multiple, optional): Select your areas of interest for the event: New Gallery Tours, Artist Meet and Greet, Wine and Cheese Reception, Live Music, Art Demonstrations, Silent Auction, Networking.
-* **Donation Interest** (`donation_interest`, select_one, optional): Choose "True" if you're interested in making a donation.
-* **Membership Interest** (`membership_interest`, select_one, optional): Choose "True" if you're interested in joining the gallery membership.
+* **Donation Interest** (`donation_interest`, select_one, optional): Choose Yes if you're interested in making a donation.
+* **Membership Interest** (`membership_interest`, select_one, optional): Choose Yes if you're interested in joining the gallery membership.
 * **How Heard** (`how_heard`, select_one, optional): Select how you heard about the event: Email Invitation, Social Media, Website, Friend or Colleague, Press or Media, Other.
 * **Additional Comments** (`additional_comments`, text, optional): Add any additional comments or special requests. 
 

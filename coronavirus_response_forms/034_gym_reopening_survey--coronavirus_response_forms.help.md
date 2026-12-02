@@ -35,10 +35,10 @@ This form is designed to gather information from our customers about their exper
 	+ Email
 	+ Phone
 * **11. Do you have any friends or family members that visit the gym?** (`friends_family_member`, select_one, required) - Indicate whether you have friends or family members visiting the gym.
-	+ True
+	+ Yes
 	+ False
 * **12. Are there any other gyms in your area?** (`gym_in_your_area`, select_one, required) - Confirm whether you have other gyms in your area.
-	+ True
+	+ Yes
 	+ False
 * **13. Other gyms** (`other_gyms`, text, non-mandatory) - If you know of other gyms in your area, please mention them here.
 * **14. Are you planning to visit the gym again?** (`visit_gym_again`, select_one, non-mandatory) - Indicate your plan to visit the gym again.

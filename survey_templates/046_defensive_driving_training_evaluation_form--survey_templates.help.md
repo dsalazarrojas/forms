@@ -23,7 +23,7 @@ To complete this form, please answer the questions honestly, using the options p
 	+ Fair
 	+ Poor
 * **Safety Information** (Select One, Optional): Did the safety information provided help you feel more confident about defensive driving?
-	+ True
+	+ Yes
 	+ False
 * **Comments** (Text, Optional): Please add any additional comments or feedback about the training program.
 * **Safety Programs** (Select Multiple, Optional): Please select which safety programs you participated in:

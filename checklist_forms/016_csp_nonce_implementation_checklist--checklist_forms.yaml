@@ -66,8 +66,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: script_src_policy
@@ -75,8 +75,8 @@ inputSchema:
       hint: include 'nonce-...' in the header
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: style_src_policy
@@ -84,8 +84,8 @@ inputSchema:
       hint: if nonces are used for styles
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: true
     - id: 11
@@ -144,6 +144,6 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Action required
       required: true

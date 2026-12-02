@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **Email** (`Email`, required): Enter the participant's email address.
 * **Program name** (`Program name`, required): Enter the name of the coaching program the participant is enrolling in.
 * **Consent to participate and release** (`Consent to participate and release`, required): Select "I consent" to indicate that the participant agrees to participate and be released from the program's terms of service.
-* **Photo and testimonial release** (`Photo and testimonial release`, optional): Choose whether or not to allow the use of images and testimonials by selecting "True" or "False".
+* **Photo and testimonial release** (`Photo and testimonial release`, optional): Choose whether or not to allow the use of images and testimonials by selecting Yes or No.
 * **Emergency contact** (`Emergency contact`, optional): If necessary, enter the emergency contact name and phone number for the participant.
 * **Program start date** (`Program start date`, optional): Enter the anticipated start date of the program.
 * **Signature printed name** (`Signature printed name`, required): Sign the form with your printed name to indicate that you have reviewed and agreed to the program's terms of service.

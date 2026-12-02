@@ -1,0 +1,1959 @@
+{
+ "files_scanned": 85603,
+ "files_changed": 9401,
+ "options_fixed": 37611,
+ "review_items": 38,
+ "text_field_hits": 27,
+ "errors": 323,
+ "dry_run": false,
+ "review": [
+  {
+   "file": "assessment_forms/027_construction_safety_training_quiz--assessment_forms.yaml",
+   "line": 218,
+   "path": "inputSchema/properties/pages/20/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Select true or false True or False - You Can Remove Guardrails If They Are in the Way question_15"
+  },
+  {
+   "file": "business_forms/032_label_design_approval_request_form--business_forms.yaml",
+   "line": 44,
+   "path": "inputSchema/properties/pages/3/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Sales",
+    "Marketing",
+    "Finance",
+    "Other"
+   ],
+   "context": "Department null department"
+  },
+  {
+   "file": "business_forms/032_label_design_approval_request_form--business_forms.yaml",
+   "line": 56,
+   "path": "inputSchema/properties/pages/4/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "CEO",
+    "Manager",
+    "Employee",
+    "Other"
+   ],
+   "context": "Role null role"
+  },
+  {
+   "file": "education_forms/006_bessel_functions_knowledge_quiz--education_forms.yaml",
+   "line": 118,
+   "path": "inputSchema/properties/pages/12/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "orthogonality_tf True or False - Bessel functions are orthogonal with respect to a weight function"
+  },
+  {
+   "file": "education_forms/041_additive_manufacturing_knowledge_quiz--education_forms.yaml",
+   "line": 56,
+   "path": "inputSchema/properties/pages/5/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "True or False - SLA technology uses a liquid resin that is cured by UV light question_3"
+  },
+  {
+   "file": "evaluation_forms/023_startup_mentorship_program_impact_evaluation_form--evaluation_forms.yaml",
+   "line": 62,
+   "path": "inputSchema/properties/pages/6/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Has the startup received support through the program? Please respond with True or False. startup_support"
+  },
+  {
+   "file": "evaluation_forms/023_startup_mentorship_program_impact_evaluation_form--evaluation_forms.yaml",
+   "line": 78,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Has the program's support impacted the startup's mission? Please respond with True or False. startup_evaluation_support"
+  },
+  {
+   "file": "exam_forms/009_comparative_and_superlative_quiz--exam_forms.yaml",
+   "line": 127,
+   "path": "inputSchema/properties/pages/13/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "True or False rules_q7 We use (more) for adjectives with three or more syllables."
+  },
+  {
+   "file": "healthcare_assessment_forms/004_cardiovascular_knowledge_assessment--healthcare_assessment_forms.yaml",
+   "line": 169,
+   "path": "inputSchema/properties/pages/14/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Select one True or False - Stress can contribute to heart disease question_8"
+  },
+  {
+   "file": "healthcare_assessment_forms/017_health_data_capture_assessment--healthcare_assessment_forms.yaml",
+   "line": 49,
+   "path": "inputSchema/properties/pages/5/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Yes",
+    "No"
+   ],
+   "context": "consent Consent null"
+  },
+  {
+   "file": "healthcare_assessment_forms/017_health_data_capture_assessment--healthcare_assessment_forms.yaml",
+   "line": 59,
+   "path": "inputSchema/properties/pages/6/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Primary",
+    "Secondary"
+   ],
+   "context": "clinics Clinics"
+  },
+  {
+   "file": "healthcare_assessment_forms/017_health_data_capture_assessment--healthcare_assessment_forms.yaml",
+   "line": 69,
+   "path": "inputSchema/properties/pages/7/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Primary",
+    "Secondary"
+   ],
+   "context": "wellness_providers Wellness providers"
+  },
+  {
+   "file": "healthcare_assessment_forms/017_health_data_capture_assessment--healthcare_assessment_forms.yaml",
+   "line": 79,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Primary",
+    "Secondary"
+   ],
+   "context": "care_teams Care teams"
+  },
+  {
+   "file": "healthcare_surveys/024_cataract_awareness_quiz--healthcare_surveys.yaml",
+   "line": 53,
+   "path": "inputSchema/properties/pages/5/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "what_is_cataract True or False - A cataract is a clouding of the normally clear lens of the eye"
+  },
+  {
+   "file": "inquiry_forms/016_garden_center_customer_inquiry_form--inquiry_forms.yaml",
+   "line": 40,
+   "path": "inputSchema/properties/pages/4/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Yes",
+    "No"
+   ],
+   "context": "follow_up Follow Up null"
+  },
+  {
+   "file": "intake_forms/025_postpartum_health_evaluation_form--intake_forms.yaml",
+   "line": 65,
+   "path": "inputSchema/properties/pages/6/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "allergy",
+    "food",
+    "medication",
+    "other"
+   ],
+   "context": "postpartum_allergies Postpartum Allergies"
+  },
+  {
+   "file": "intake_forms/025_postpartum_health_evaluation_form--intake_forms.yaml",
+   "line": 77,
+   "path": "inputSchema/properties/pages/7/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "allergy",
+    "chemical",
+    "medication",
+    "other"
+   ],
+   "context": "postpartum_hypersensitivities Postpartum Hypersensitivities"
+  },
+  {
+   "file": "intake_forms/025_postpartum_health_evaluation_form--intake_forms.yaml",
+   "line": 105,
+   "path": "inputSchema/properties/pages/10/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "positive",
+    "negative",
+    "pending"
+   ],
+   "context": "postpartum_test_results Postpartum Test Results"
+  },
+  {
+   "file": "medical_surveys_questionnaires/032_spa_consultation_form--medical_surveys_questionnaires.yaml",
+   "line": 68,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Peanut Allergy",
+    "Latex Allergy",
+    "Other (specify)"
+   ],
+   "context": "allergies Allergies"
+  },
+  {
+   "file": "quizzes/006_accounting_information_systems_quiz--quizzes.yaml",
+   "line": 99,
+   "path": "inputSchema/properties/pages/11/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "True or False - Real-time processing means transactions are processed immediately as they occur Select True or False que"
+  },
+  {
+   "file": "quizzes/008_caregiver_training_quiz--quizzes.yaml",
+   "line": 99,
+   "path": "inputSchema/properties/pages/10/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Over-the-counter drugs quiz_q5 True or False - Caregivers can administer non-prescribed OTC medication without approval?"
+  },
+  {
+   "file": "quizzes/020_carl_rogers_theory_quiz--quizzes.yaml",
+   "line": 113,
+   "path": "inputSchema/properties/pages/11/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "True or False - Rogers believed that unconditional positive regard means the therapist must agree with everything the cl"
+  },
+  {
+   "file": "quizzes/025_construction_safety_quiz--quizzes.yaml",
+   "line": 164,
+   "path": "inputSchema/properties/pages/16/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Select true or false question_11 True or False - Safety Glasses Are Only Needed When Using Power Tools"
+  },
+  {
+   "file": "quizzes/032_wind_energy_quiz--quizzes.yaml",
+   "line": 59,
+   "path": "inputSchema/properties/pages/5/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Consider whether wind is an energy source that can be used again. renewable True or False: Wind energy is a renewable en"
+  },
+  {
+   "file": "quizzes/044_atm_networking_basics_quiz--quizzes.yaml",
+   "line": 148,
+   "path": "inputSchema/properties/pages/14/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "question_10 True or False - ATM guarantees quality of service for different traffic types Select whether this statement "
+  },
+  {
+   "file": "school_surveys/student_demographics_survey_template.yaml",
+   "line": 50,
+   "path": "questions/6/options",
+   "reason": "replacement would duplicate an option",
+   "options": [
+    "true",
+    "full-time",
+    "true",
+    "part-time",
+    "false"
+   ],
+   "context": "Do you currently work while studying?"
+  },
+  {
+   "file": "school_surveys/student_demographics_survey_template_3.yaml",
+   "line": 50,
+   "path": "questions/6/options",
+   "reason": "replacement would duplicate an option",
+   "options": [
+    "true",
+    "full-time",
+    "true",
+    "part-time",
+    "false"
+   ],
+   "context": "Do you currently work while studying?"
+  },
+  {
+   "file": "sports_forms/022_virtual_horse_show_entry_form--sports_forms.yaml",
+   "line": 68,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Hunter",
+    "Jumpers",
+    "Trail",
+    "Barrel"
+   ],
+   "context": "competition_category null Competition Category"
+  },
+  {
+   "file": "sports_forms/022_virtual_horse_show_entry_form--sports_forms.yaml",
+   "line": 80,
+   "path": "inputSchema/properties/pages/9/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Show",
+    "Hunter",
+    "Jumpers",
+    "Trail",
+    "Barrel"
+   ],
+   "context": "competition_type null Competition Type"
+  },
+  {
+   "file": "sports_forms/022_virtual_horse_show_entry_form--sports_forms.yaml",
+   "line": 93,
+   "path": "inputSchema/properties/pages/10/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Amateur",
+    "Amateur-Owner",
+    "Open",
+    "Junior"
+   ],
+   "context": "entry_class null Class"
+  },
+  {
+   "file": "student_assessment_forms/009_cubic_functions_assessment--student_assessment_forms.yaml",
+   "line": 19,
+   "path": "inputSchema/properties/pages/1/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Mixed Numerical and True/False mixed_numerical_and_true_false"
+  },
+  {
+   "file": "student_assessment_forms/009_cubic_functions_assessment--student_assessment_forms.yaml",
+   "line": 76,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Mixed True/False mixed_true_false"
+  },
+  {
+   "file": "survey_templates/016_diabetes_exercise_myths_survey--survey_templates.yaml",
+   "line": 89,
+   "path": "inputSchema/properties/pages/6/options",
+   "reason": "question text says true/false",
+   "options": [
+    "true",
+    "false",
+    "not sure"
+   ],
+   "context": "Do you believe this statement is true or false? (This is an awareness question, not medical advice.) exercise_blood_suga"
+  },
+  {
+   "file": "survey_templates/016_diabetes_exercise_myths_survey--survey_templates.yaml",
+   "line": 99,
+   "path": "inputSchema/properties/pages/7/options",
+   "reason": "question text says true/false",
+   "options": [
+    "true",
+    "false",
+    "not sure"
+   ],
+   "context": "Do you believe this statement is true or false? (This is an awareness question, not medical advice.) exercise_diabetes_m"
+  },
+  {
+   "file": "survey_templates/016_diabetes_exercise_myths_survey--survey_templates.yaml",
+   "line": 109,
+   "path": "inputSchema/properties/pages/8/options",
+   "reason": "question text says true/false",
+   "options": [
+    "true",
+    "false",
+    "not sure"
+   ],
+   "context": "Do you believe this statement is true or false? (This is an awareness question, not medical advice.) insulin_exercise_in"
+  },
+  {
+   "file": "survey_templates/016_diabetes_exercise_myths_survey--survey_templates.yaml",
+   "line": 119,
+   "path": "inputSchema/properties/pages/9/options",
+   "reason": "question text says true/false",
+   "options": [
+    "true",
+    "false",
+    "not sure"
+   ],
+   "context": "Do you believe this statement is true or false? (This is an awareness question, not medical advice.) low_blood_sugar_awa"
+  },
+  {
+   "file": "survey_templates/030_animal_classification_quiz--survey_templates.yaml",
+   "line": 184,
+   "path": "inputSchema/properties/pages/17/options",
+   "reason": "question text says true/false",
+   "options": [
+    "True",
+    "False"
+   ],
+   "context": "Select true or false Birds are warm-blooded question_14"
+  },
+  {
+   "file": "technology_surveys/009_isp_sampling_survey--technology_surveys.yaml",
+   "line": 19,
+   "path": "inputSchema/properties/pages/1/options",
+   "reason": "null / 'null' option",
+   "options": [
+    "null",
+    "Very Satisfied",
+    "Somewhat Satisfied",
+    "Neutral",
+    "Somewhat Dissatisfied",
+    "Very Dissatisfied"
+   ],
+   "context": "Satisfaction Levels Select one or more options page_2"
+  }
+ ],
+ "text_fields": [
+  {
+   "file": "animal_rescue_application_forms/013_volunteer_animal_rescue_application_form--animal_rescue_application_forms.yaml",
+   "line": 180,
+   "path": "inputSchema/properties/pages/22/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "animal_rescue_application_forms/013_volunteer_animal_rescue_application_form--animal_rescue_application_forms.yaml",
+   "line": 189,
+   "path": "inputSchema/properties/pages/23/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "employee_information_forms/047_daily_huddle--employee_information_forms.yaml",
+   "line": 85,
+   "path": "inputSchema/properties/pages/10/hint",
+   "value": "true",
+   "tag": "bool"
+  },
+  {
+   "file": "engagement_survey_forms/003_job_flexibility_perception_survey--engagement_survey_forms.yaml",
+   "line": 106,
+   "path": "inputSchema/properties/pages/11/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "entertainment_forms/024_fictional_pets_quiz_template--entertainment_forms.yaml",
+   "line": 129,
+   "path": "inputSchema/properties/pages/17/name",
+   "value": "true",
+   "tag": "str"
+  },
+  {
+   "file": "entertainment_forms/024_fictional_pets_quiz_template--entertainment_forms.yaml",
+   "line": 130,
+   "path": "inputSchema/properties/pages/17/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "entertainment_forms/024_fictional_pets_quiz_template--entertainment_forms.yaml",
+   "line": 139,
+   "path": "inputSchema/properties/pages/18/name",
+   "value": "false",
+   "tag": "str"
+  },
+  {
+   "file": "entertainment_forms/024_fictional_pets_quiz_template--entertainment_forms.yaml",
+   "line": 140,
+   "path": "inputSchema/properties/pages/18/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "event_registration_forms/019_youth_track_meet_registration_form--event_registration_forms.yaml",
+   "line": 65,
+   "path": "inputSchema/properties/pages/7/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "event_registration_forms/019_youth_track_meet_registration_form--event_registration_forms.yaml",
+   "line": 74,
+   "path": "inputSchema/properties/pages/8/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "marketing_forms/015_promotional_email_consent_form--marketing_forms.yaml",
+   "line": 95,
+   "path": "inputSchema/properties/pages/11/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "marketing_forms/015_promotional_email_consent_form--marketing_forms.yaml",
+   "line": 102,
+   "path": "inputSchema/properties/pages/12/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/035_medical_data_security_program_evaluation_form--medical_surveys_questionnaires.yaml",
+   "line": 65,
+   "path": "inputSchema/properties/pages/7/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/035_medical_data_security_program_evaluation_form--medical_surveys_questionnaires.yaml",
+   "line": 74,
+   "path": "inputSchema/properties/pages/8/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/041_coronavirus_intake_form_for_massage_therapists--medical_surveys_questionnaires.yaml",
+   "line": 32,
+   "path": "inputSchema/properties/pages/2/name",
+   "value": "true",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/041_coronavirus_intake_form_for_massage_therapists--medical_surveys_questionnaires.yaml",
+   "line": 33,
+   "path": "inputSchema/properties/pages/2/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/041_coronavirus_intake_form_for_massage_therapists--medical_surveys_questionnaires.yaml",
+   "line": 39,
+   "path": "inputSchema/properties/pages/3/name",
+   "value": "false",
+   "tag": "str"
+  },
+  {
+   "file": "medical_surveys_questionnaires/041_coronavirus_intake_form_for_massage_therapists--medical_surveys_questionnaires.yaml",
+   "line": 40,
+   "path": "inputSchema/properties/pages/3/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "real_estate_agent_forms/004_house_rental_application_form--real_estate_agent_forms.yaml",
+   "line": 44,
+   "path": "inputSchema/properties/pages/5/hint",
+   "value": "false",
+   "tag": "bool"
+  },
+  {
+   "file": "registration_forms/036_vision_board_workshop_registration--registration_forms.yaml",
+   "line": 88,
+   "path": "inputSchema/properties/pages/10/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "registration_forms/036_vision_board_workshop_registration--registration_forms.yaml",
+   "line": 97,
+   "path": "inputSchema/properties/pages/11/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "registration_forms/042_school_supply_giveaway_registration_form--registration_forms.yaml",
+   "line": 48,
+   "path": "inputSchema/properties/pages/5/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "skills/gic-forms/examples/gic-contact-request.yaml",
+   "line": 69,
+   "path": "pages/7/options/0/name",
+   "value": "yes",
+   "tag": "bool"
+  },
+  {
+   "file": "sports_forms/005_marathon_registration_form--sports_forms.yaml",
+   "line": 122,
+   "path": "inputSchema/properties/pages/14/label",
+   "value": "True",
+   "tag": "str"
+  },
+  {
+   "file": "sports_forms/005_marathon_registration_form--sports_forms.yaml",
+   "line": 131,
+   "path": "inputSchema/properties/pages/15/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "sports_forms/005_marathon_registration_form--sports_forms.yaml",
+   "line": 194,
+   "path": "inputSchema/properties/pages/22/label",
+   "value": "False",
+   "tag": "str"
+  },
+  {
+   "file": "wedding_forms/031_wedding_survey_form_responsive--wedding_forms.yaml",
+   "line": 15,
+   "path": "inputSchema/properties/pages/1/label",
+   "value": "True",
+   "tag": "str"
+  }
+ ],
+ "error_files": [
+  {
+   "file": "business_forms/a_r_cleanup_quote_request--business_forms.yaml",
+   "error": "parse: while scanning a block scalar"
+  },
+  {
+   "file": "business_surveys/001_business_surveys_product_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/001_business_surveys_product_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/002_business_surveys_branding_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/002_business_surveys_branding_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/003_business_surveys_employee_engagement_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/003_business_surveys_employee_engagement_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/004_business_surveys_beta_product_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/004_business_surveys_beta_product_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/005_business_surveys_customer_success_story_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "business_surveys/005_business_surveys_customer_success_story_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/007_concept_testing_surveys_brand_perception_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/008_concept_testing_surveys_concept_testing_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/008_concept_testing_surveys_concept_testing_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/009_concept_testing_surveys_focus_group_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/009_concept_testing_surveys_focus_group_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/010_concept_testing_surveys_consumer_preference_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/010_concept_testing_surveys_consumer_preference_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/011_concept_testing_surveys_competitor_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/011_concept_testing_surveys_competitor_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/012_concept_testing_surveys_market_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/012_concept_testing_surveys_market_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/013_concept_testing_surveys_product_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/013_concept_testing_surveys_product_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/006_concept_testing_surveys_price_sensitivity_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/006_concept_testing_surveys_price_sensitivity_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "concept_testing_surveys/007_concept_testing_surveys_brand_perception_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/014_customer_satisfaction_surveys_student_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/014_customer_satisfaction_surveys_student_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/015_customer_satisfaction_surveys_customer_onboarding_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/015_customer_satisfaction_surveys_customer_onboarding_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/016_customer_satisfaction_surveys_communication_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/016_customer_satisfaction_surveys_communication_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/017_customer_satisfaction_surveys_website_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/017_customer_satisfaction_surveys_website_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/018_customer_satisfaction_surveys_client_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/018_customer_satisfaction_surveys_client_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/019_customer_satisfaction_surveys_net_promoter_score_nps_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/019_customer_satisfaction_surveys_net_promoter_score_nps_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/020_customer_satisfaction_surveys_customer_service_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/020_customer_satisfaction_surveys_customer_service_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/021_customer_satisfaction_surveys_vendor_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/021_customer_satisfaction_surveys_vendor_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/022_customer_satisfaction_surveys_gym_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/022_customer_satisfaction_surveys_gym_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/023_customer_satisfaction_surveys_user_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/023_customer_satisfaction_surveys_user_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/024_customer_satisfaction_surveys_resident_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/024_customer_satisfaction_surveys_resident_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/025_customer_satisfaction_surveys_member_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/025_customer_satisfaction_surveys_member_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/026_customer_satisfaction_surveys_salon_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/026_customer_satisfaction_surveys_salon_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/027_customer_satisfaction_surveys_restaurant_customer_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/027_customer_satisfaction_surveys_restaurant_customer_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/028_customer_satisfaction_surveys_new_member_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/028_customer_satisfaction_surveys_new_member_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/029_customer_satisfaction_surveys_event_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/029_customer_satisfaction_surveys_event_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/030_customer_satisfaction_surveys_sponsorship_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/030_customer_satisfaction_surveys_sponsorship_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/031_customer_satisfaction_surveys_reader_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/031_customer_satisfaction_surveys_reader_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/032_customer_satisfaction_surveys_ces_customer_effort_score_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/032_customer_satisfaction_surveys_ces_customer_effort_score_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/033_customer_satisfaction_surveys_customer_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/033_customer_satisfaction_surveys_customer_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/034_customer_satisfaction_surveys_customer_feedback_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "customer_satisfaction_surveys/034_customer_satisfaction_surveys_customer_feedback_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/035_employee_engagement_surveys_job_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/035_employee_engagement_surveys_job_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/036_employee_engagement_surveys_employee_motivation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/036_employee_engagement_surveys_employee_motivation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/037_employee_engagement_surveys_employee_of_the_month_voting_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/037_employee_engagement_surveys_employee_of_the_month_voting_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/038_employee_engagement_surveys_organizational_culture_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/038_employee_engagement_surveys_organizational_culture_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/039_employee_engagement_surveys_professional_development_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/039_employee_engagement_surveys_professional_development_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/040_employee_engagement_surveys_employee_recognition_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/040_employee_engagement_surveys_employee_recognition_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/041_employee_engagement_surveys_salary_and_compensation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/041_employee_engagement_surveys_salary_and_compensation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/042_employee_engagement_surveys_work_environment_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/042_employee_engagement_surveys_work_environment_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/043_employee_engagement_surveys_career_development_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/043_employee_engagement_surveys_career_development_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/044_employee_engagement_surveys_workplace_bullying_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/044_employee_engagement_surveys_workplace_bullying_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/045_employee_engagement_surveys_employee_wellness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/045_employee_engagement_surveys_employee_wellness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/046_employee_engagement_surveys_employee_empowerment_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/046_employee_engagement_surveys_employee_empowerment_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/047_employee_engagement_surveys_employee_morale_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/047_employee_engagement_surveys_employee_morale_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/048_employee_engagement_surveys_company_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/048_employee_engagement_surveys_company_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/049_employee_engagement_surveys_employee_engagement_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_engagement_surveys/049_employee_engagement_surveys_employee_engagement_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/050_employee_satisfaction_surveys_employee_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/050_employee_satisfaction_surveys_employee_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/051_employee_satisfaction_surveys_job_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/051_employee_satisfaction_surveys_job_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/052_employee_satisfaction_surveys_candidate_experience_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/052_employee_satisfaction_surveys_candidate_experience_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/053_employee_satisfaction_surveys_employee_benefits_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/053_employee_satisfaction_surveys_employee_benefits_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/054_employee_satisfaction_surveys_employee_motivation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/054_employee_satisfaction_surveys_employee_motivation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/055_employee_satisfaction_surveys_communication_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/055_employee_satisfaction_surveys_communication_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/056_employee_satisfaction_surveys_employee_on_boarding_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/056_employee_satisfaction_surveys_employee_on_boarding_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/057_employee_satisfaction_surveys_company_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/057_employee_satisfaction_surveys_company_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/058_employee_satisfaction_surveys_it_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/058_employee_satisfaction_surveys_it_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/059_employee_satisfaction_surveys_manager_effectiveness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/059_employee_satisfaction_surveys_manager_effectiveness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/060_employee_satisfaction_surveys_professional_development_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/060_employee_satisfaction_surveys_professional_development_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/061_employee_satisfaction_surveys_employee_engagement_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "employee_satisfaction_surveys/061_employee_satisfaction_surveys_employee_engagement_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/062_evaluation_surveys_conference_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/062_evaluation_surveys_conference_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/063_evaluation_surveys_training_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/063_evaluation_surveys_training_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/064_evaluation_surveys_service_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/064_evaluation_surveys_service_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/065_evaluation_surveys_performance_appraisal_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/065_evaluation_surveys_performance_appraisal_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/066_evaluation_surveys_supervisor_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/066_evaluation_surveys_supervisor_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/067_evaluation_surveys_salon_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/067_evaluation_surveys_salon_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/068_evaluation_surveys_personality_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/068_evaluation_surveys_personality_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/069_evaluation_surveys_mobile_app_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/069_evaluation_surveys_mobile_app_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/070_evaluation_surveys_event_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/070_evaluation_surveys_event_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/071_evaluation_surveys_manager_effectiveness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/071_evaluation_surveys_manager_effectiveness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/072_evaluation_surveys_course_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "evaluation_surveys/072_evaluation_surveys_course_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/073_event_surveys_course_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/073_event_surveys_course_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/074_event_surveys_event_planning_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/074_event_surveys_event_planning_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/075_event_surveys_pre_event_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/075_event_surveys_pre_event_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/076_event_surveys_event_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/076_event_surveys_event_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/077_event_surveys_event_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/077_event_surveys_event_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/078_event_surveys_event_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/078_event_surveys_event_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/079_event_surveys_post_event_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/079_event_surveys_post_event_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/080_event_surveys_event_feedback_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "event_surveys/080_event_surveys_event_feedback_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/084_feedback_surveys_post_training_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/085_feedback_surveys_training_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/085_feedback_surveys_training_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/086_feedback_surveys_mobile_app_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/086_feedback_surveys_mobile_app_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/087_feedback_surveys_email_design_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/087_feedback_surveys_email_design_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/088_feedback_surveys_cancellation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/088_feedback_surveys_cancellation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/089_feedback_surveys_professional_development_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/089_feedback_surveys_professional_development_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/090_feedback_surveys_volunteer_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/090_feedback_surveys_volunteer_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/091_feedback_surveys_office_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/091_feedback_surveys_office_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/092_feedback_surveys_subscription_box_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/092_feedback_surveys_subscription_box_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/093_feedback_surveys_lead_generation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/093_feedback_surveys_lead_generation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/094_feedback_surveys_product_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/094_feedback_surveys_product_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/095_feedback_surveys_branding_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/095_feedback_surveys_branding_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/096_feedback_surveys_beta_product_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/096_feedback_surveys_beta_product_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/097_feedback_surveys_post_event_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/097_feedback_surveys_post_event_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/098_feedback_surveys_voice_of_the_customer_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/098_feedback_surveys_voice_of_the_customer_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/099_feedback_surveys_customer_success_story_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/099_feedback_surveys_customer_success_story_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/081_feedback_surveys_process_improvement_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/081_feedback_surveys_process_improvement_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/082_feedback_surveys_tenant_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/082_feedback_surveys_tenant_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/083_feedback_surveys_help_desk_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/083_feedback_surveys_help_desk_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "feedback_surveys/084_feedback_surveys_post_training_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "job_application_forms/045_barista_job_application_form_template--job_application_forms.yaml",
+   "error": "parse: while parsing a block mapping"
+  },
+  {
+   "file": "market_research_surveys/100_market_research_surveys_product_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "market_research_surveys/100_market_research_surveys_product_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/101_nonprofit_surveys_exit_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/101_nonprofit_surveys_exit_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/102_nonprofit_surveys_demographic_survey_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/102_nonprofit_surveys_demographic_survey_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/103_nonprofit_surveys_online_community_needs_assessment_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/103_nonprofit_surveys_online_community_needs_assessment_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/104_nonprofit_surveys_event_planning_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/104_nonprofit_surveys_event_planning_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/105_nonprofit_surveys_volunteer_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/105_nonprofit_surveys_volunteer_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/106_nonprofit_surveys_sponsorship_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/106_nonprofit_surveys_sponsorship_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/107_nonprofit_surveys_market_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "nonprofit_surveys/107_nonprofit_surveys_market_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/108_other_brand_awareness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/108_other_brand_awareness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/109_other_political_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/109_other_political_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/110_other_demographic_survey_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/110_other_demographic_survey_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/111_other_skin_care_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/111_other_skin_care_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/112_other_relationship_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/112_other_relationship_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/113_other_happiness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/113_other_happiness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/114_other_market_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/114_other_market_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/115_other_product_research_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/115_other_product_research_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/116_other_user_persona_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/116_other_user_persona_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/117_other_customer_success_story_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "other/117_other_customer_success_story_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/118_performance_review_surveys_self_evaluation_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/118_performance_review_surveys_self_evaluation_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/119_performance_review_surveys_employee_motivation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/119_performance_review_surveys_employee_motivation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/120_performance_review_surveys_management_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/120_performance_review_surveys_management_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/121_performance_review_surveys_performance_management_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/121_performance_review_surveys_performance_management_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/122_performance_review_surveys_performance_appraisal_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/122_performance_review_surveys_performance_appraisal_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/123_performance_review_surveys_employee_performance_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/123_performance_review_surveys_employee_performance_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/124_performance_review_surveys_360_degree_feedback_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "performance_review_surveys/124_performance_review_surveys_360_degree_feedback_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "registration_forms/008_ai_and_law_conference_registration--registration_forms.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "registration_forms/011_ai_driven_diagnostics_workshop_registration_form--registration_forms.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "registration_forms/029_ai_powered_marketing_training_registration_form--registration_forms.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/125_school_surveys_student_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/125_school_surveys_student_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/126_school_surveys_course_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/126_school_surveys_course_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/127_school_surveys_art_submission_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/127_school_surveys_art_submission_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/128_school_surveys_post_graduation_career_outcome_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/128_school_surveys_post_graduation_career_outcome_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/129_school_surveys_student_demographics_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/129_school_surveys_student_demographics_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/130_school_surveys_student_mental_health_check_in_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/130_school_surveys_student_mental_health_check_in_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/131_school_surveys_resident_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/131_school_surveys_resident_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/132_school_surveys_school_climate_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "school_surveys/132_school_surveys_school_climate_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/133_social_surveys_demographic_survey_questionnaire_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/133_social_surveys_demographic_survey_questionnaire_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/134_social_surveys_online_community_needs_assessment_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/134_social_surveys_online_community_needs_assessment_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/135_social_surveys_social_media_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/135_social_surveys_social_media_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/136_social_surveys_corporate_social_responsibility_csr_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/136_social_surveys_corporate_social_responsibility_csr_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/137_social_surveys_work_life_balance_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/137_social_surveys_work_life_balance_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/138_social_surveys_commuting_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/138_social_surveys_commuting_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/139_social_surveys_member_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/139_social_surveys_member_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/140_social_surveys_happiness_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "social_surveys/140_social_surveys_happiness_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/141_technology_surveys_software_evaluation_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/141_technology_surveys_software_evaluation_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/142_technology_surveys_system_usability_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/142_technology_surveys_system_usability_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/143_technology_surveys_software_update_feedback_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/143_technology_surveys_software_update_feedback_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/144_technology_surveys_software_customer_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/144_technology_surveys_software_customer_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/145_technology_surveys_phone_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/145_technology_surveys_phone_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/146_technology_surveys_technology_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/146_technology_surveys_technology_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/147_technology_surveys_mobile_app_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/147_technology_surveys_mobile_app_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/148_technology_surveys_software_development_request_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/148_technology_surveys_software_development_request_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/149_technology_surveys_media_usage_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "technology_surveys/149_technology_surveys_media_usage_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/150_training_and_onboarding_surveys_online_course_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/150_training_and_onboarding_surveys_online_course_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/151_training_and_onboarding_surveys_customer_onboarding_feedback_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/151_training_and_onboarding_surveys_customer_onboarding_feedback_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/152_training_and_onboarding_surveys_saas_onboarding_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/152_training_and_onboarding_surveys_saas_onboarding_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/153_training_and_onboarding_surveys_training_needs_assessment_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/153_training_and_onboarding_surveys_training_needs_assessment_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/154_training_and_onboarding_surveys_training_evaluation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/154_training_and_onboarding_surveys_training_evaluation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/155_training_and_onboarding_surveys_product_onboarding_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/155_training_and_onboarding_surveys_product_onboarding_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/156_training_and_onboarding_surveys_post_training_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/156_training_and_onboarding_surveys_post_training_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/157_training_and_onboarding_surveys_training_satisfaction_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/157_training_and_onboarding_surveys_training_satisfaction_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/158_training_and_onboarding_surveys_staff_induction_form_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/158_training_and_onboarding_surveys_staff_induction_form_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/159_training_and_onboarding_surveys_employee_orientation_survey_result.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  },
+  {
+   "file": "training_and_onboarding_surveys/159_training_and_onboarding_surveys_employee_orientation_survey_result_5.yaml",
+   "error": "parse: mapping values are not allowed in this context"
+  }
+ ]
+}

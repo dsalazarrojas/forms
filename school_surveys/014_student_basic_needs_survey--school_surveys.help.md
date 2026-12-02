@@ -42,7 +42,7 @@ This form is designed to gather information about students' basic needs, demogra
 	+ I don’t like them very much
 	+ I’m neutral
 * **Do you feel safe when boarding or offboarding a school bus?** (`10`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Student Social Status** (`11`, `select_multiple`, not required): Please select all that apply:
 	+ Low income
@@ -94,19 +94,19 @@ This form is designed to gather information about students' basic needs, demogra
 	+ Advanced
 	+ Proficient
 * **Do you need help with homework?** (`20`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Food Insecurity** (`21`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Physical activity participation** (`22`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Mental health support** (`23`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Emotional support** (`24`, `select_one`, not required): Please select your response:
-	+ True
+	+ Yes
 	+ False
 * **Belonging** (`25`, `select_one`, not required): Please select your feeling of belonging:
 	+ Very much

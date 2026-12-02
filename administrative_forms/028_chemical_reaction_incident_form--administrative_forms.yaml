@@ -114,8 +114,8 @@ inputSchema:
       hint: Did anyone get hurt
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: injury_details
@@ -161,8 +161,8 @@ inputSchema:
       hint: Did anyone need to evacuate
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: emergency_response
@@ -216,7 +216,7 @@ inputSchema:
       - Yes, immediately
       - Yes, within 1 hour
       - Yes, delayed
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: safety_officer_notified
@@ -227,7 +227,7 @@ inputSchema:
       - Yes, immediately
       - Yes, within 1 hour
       - Yes, delayed
-      - 'False'
+      - 'No'
       required: true
     - id: 26
       name: incident_severity
@@ -247,7 +247,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I confirm
-      - 'False'
+      - 'No'
       required: true
     - id: 28
       name: report_date

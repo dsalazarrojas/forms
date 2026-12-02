@@ -17,11 +17,11 @@ To complete this form, follow these steps:
 * **How clear were you about the case review process?** (`communication_clear`, Select One, optional): This question asks you how clear the case review process was for you. Choose "Clear", "Mostly Clear", or "Not Clear" based on your understanding.
 * **How clear were your provider's communications during the case review?** (`provider_communication`, Select One, optional): This question asks you how clear your healthcare provider's communications were during the case review. Choose "Clear", "Mostly Clear", or "Not Clear" based on your understanding.
 * **How long did the case review take?** (`case_review_timeframe`, Select One, optional): This question asks you how long the case review process took. Choose "Less than 1 day", "1-2 days", "3-4 days", or "More than 4 days" based on your experience.
-* **Was your provider present during the review?** (`provider_attendance`, Select One, optional): This question asks if your healthcare provider was present during the case review. Choose "True" if they were present.
-* **Was feedback requested?** (`feedback_requested`, Select One, optional): This question asks if feedback was requested from you during the case review. Choose "True" if feedback was requested.
-* **Was the case review conducted?** (`case_review_conducted`, Select One, optional): This question asks if the case review was actually conducted. Choose "True" if it was conducted.
-* **Were you understood?** (`patient_understanding`, Select One, optional): This question asks if you were understood by your healthcare provider during the case review. Choose "True" if you were understood.
-* **Has your case been closed?** (`case_closed`, Select One, optional): This question asks if your case has been closed. Choose "True" if it has been closed.
+* **Was your provider present during the review?** (`provider_attendance`, Select One, optional): This question asks if your healthcare provider was present during the case review. Choose Yes if they were present.
+* **Was feedback requested?** (`feedback_requested`, Select One, optional): This question asks if feedback was requested from you during the case review. Choose Yes if feedback was requested.
+* **Was the case review conducted?** (`case_review_conducted`, Select One, optional): This question asks if the case review was actually conducted. Choose Yes if it was conducted.
+* **Were you understood?** (`patient_understanding`, Select One, optional): This question asks if you were understood by your healthcare provider during the case review. Choose Yes if you were understood.
+* **Has your case been closed?** (`case_closed`, Select One, optional): This question asks if your case has been closed. Choose Yes if it has been closed.
 * **What status of your case?** (`case_status`, Select Multiple, optional): This question asks for the current status of your case. Choose all that apply: "Active", "Closed", or "Discharged".
 * **What priority of your case?** (`case_priority`, Select Multiple, optional): This question asks for the priority of your case. Choose all that apply: "High", "Low", or "Medium".
 * **What type of case?** (`case_type`, Select Multiple, optional): This question asks for the type of your case. Choose all that apply: "New" or "Old".
@@ -35,7 +35,7 @@ To complete this form, follow these steps:
 * **What is your last visit diagnosis?** (`patient_last_visit_diagnosis`, Text, optional): This question asks for your last visit diagnosis. Enter a brief description of your diagnosis.
 * **What are case review goals?** (`case_review_goals`, Text, optional): This question asks for the goals of the case review process. Enter a brief description of your goals.
 * **Provider comment?** (`provider_comment`, Text, optional): This question asks for any comments from your healthcare provider. Enter a brief description of their comments.
-* **Case review acknowledgement?** (`case_review_acknowledgement`, Select One, optional): This question asks if you acknowledge that the case review was conducted. Choose "True" if you acknowledge.
+* **Case review acknowledgement?** (`case_review_acknowledgement`, Select One, optional): This question asks if you acknowledge that the case review was conducted. Choose Yes if you acknowledge.
 
 ## Tips
 * Please answer all questions honestly and thoroughly.

@@ -30,8 +30,8 @@ inputSchema:
       hint: Verify that safety guards are installed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: emergency_stop
@@ -59,8 +59,8 @@ inputSchema:
       hint: Are operators trained and certified
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: recommendations

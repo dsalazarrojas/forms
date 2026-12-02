@@ -6,7 +6,7 @@ The survey_participation_permission_form is used to collect users' consent for p
 
 1. **Introduction** (`introduction`, text, optional): This is a brief introduction to the survey participation form. Please provide a short description of your participation in surveys.
 2. **Survey Name** (`survey_name`, text, optional): If you're participating in a specific survey, please provide its name.
-3. **Survey Participation** (`survey_participation`, select_one, optional): Indicate your current survey participation status. You can choose between 'True' and 'False'.
+3. **Survey Participation** (`survey_participation`, select_one, optional): Indicate your current survey participation status. You can choose between Yes and No.
 4. **Contact Information** (`contact_info`, select_multiple, optional): Select the contact methods you'd like to be contacted through. You can choose multiple options.
 	* Phone
 	* Email

@@ -22,5 +22,5 @@ To complete this form, follow these steps:
 * **Phone Number**: (`phone_number`, text, required/optional) Enter the customer's phone number.
 * **Stock Info**: (`stock_info`, text, required/optional) Provide details about the stock being ordered.
 * **Color Request**: (`color_request`, select_one, required/optional) Select the desired color for the order from the options: Red, Blue, Green, or Yellow.
-* **Host Party**: (`host_party`, select_multiple, required/optional) Indicate if you want to host a party for the customer by selecting "True", "False", or "maybe".
+* **Host Party**: (`host_party`, select_multiple, required/optional) Indicate if you want to host a party for the customer by selecting Yes, No, or "maybe".
 * **More Info**: (`more_info`, text, required/optional) Enter any additional information you think is relevant to the order.

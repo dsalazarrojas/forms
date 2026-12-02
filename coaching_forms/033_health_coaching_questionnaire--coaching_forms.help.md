@@ -23,7 +23,7 @@ To complete this form, please answer each question to the best of your ability. 
 	+ Environmental
 * **What medications do you take?** (`medications`, `text`, `false`): List the medications you are currently taking.
 * **Are there any dietary restrictions?** (`diet_restrictions`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **How often do you exercise?** (`exercise_frequency`, `select_one`, `true`): Select one of the following options:
 	+ Daily
@@ -39,23 +39,23 @@ To complete this form, please answer each question to the best of your ability. 
 	+ Friends
 	+ Neighbors
 * **Are you experiencing stress?** (`stress`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Mental health** (`mental_health`, `select_multiple`, `false`): Select all that apply:
 	+ Anxiety
 	+ Depression
 	+ Other
 * **Physical activity** (`physical_activity`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Do you smoke?** (`smoking`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Do you use alcohol?** (`alcohol_use`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Do you have substance abuse?** (`substance_abuse`, `select_one`, `false`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Do you have any medical conditions?** (`medical_conditions`, `text`, `false`): List any medical conditions you have.
 * **Do you experience any side effects from your medication?** (`medications_side_effects`, `text`, `false`): List any side effects from your medication.

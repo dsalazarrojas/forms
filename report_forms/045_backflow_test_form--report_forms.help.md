@@ -24,6 +24,6 @@ To complete this form, please follow the steps below:
 * **Assembly identification** (`assembly_id`, text, required): Enter the device serial number or tag, or any other unique identifier for the assembly.
 * **Test results summary** (`test_results`, select_one, required): Choose between 'Pass' or 'Fail' to summarize the test results.
 * **Observed issues and recommendations** (`observed_issues`, text, optional): Describe any faults or issues observed during the test, and provide any recommendations for improvement.
-* **Remediation required** (`remediation_required`, select_one, optional): Select 'True' if remediation is needed, 'False' otherwise.
+* **Remediation required** (`remediation_required`, select_one, optional): Select Yes if remediation is needed, No otherwise.
 * **Suggested follow up date** (`follow_up_date`, date, optional): If remediation is required, suggest a date for further testing.
 * **Tester signature name** (`tester_signature`, text, required): Enter your name as the tester, certifying the test results.

@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 * **What is your name?** (`name`, `text`, required/optional): This field is where you enter your name. This is a required field.
 * **Contact info** (`contact_info`, `note`, optional): This field is where you can provide any relevant contact information you'd like to share with us.
 * **What's your first lighting control needs?** (`lighting_control_needs`, `text`, optional): This field is where you express your initial lighting control needs.
-* **Do you have any other lighting control needs?** (`other_needs`, `select_one`, optional): Choose "True" if you have any other lighting control needs or "False" if you do not.
+* **Do you have any other lighting control needs?** (`other_needs`, `select_one`, optional): Choose Yes if you have any other lighting control needs or No if you do not.
 * **Do you prefer automation in your lighting control?** (`automation_preferences`, `select_one`, optional): Select "Yes" if you prefer automation or "No" if you do not.
 * **What automation method do you prefer?** (`automation_method`, `select_multiple`, optional): Choose "Yes" if you prefer the selected method, "No" for no preference, or type "Other" if you have a different method in mind.
 * **Do you have a priority level for your lighting control needs?** (`priority`, `select_one`, optional): Choose "Yes" if you have a priority level or "No" if you do not.

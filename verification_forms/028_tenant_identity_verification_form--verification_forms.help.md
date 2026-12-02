@@ -9,7 +9,7 @@ The purpose of this form is to verify a tenant's identity, which is crucial for 
 4. For **Nationality** (Field 5), select your country of origin from the available options (American, British, Australian, Canadian).
 5. If you are not one of the listed nationalities, use **Other (please specify)** (Field 6) to provide your nationality.
 6. In **ID Type** (Field 7), select the type of identification document you possess (Driver License, Passport, ID Card, Other).
-7. Enter your **ID Number** (Field 8) and select the relevant **Nationality Verified** option for your ID (True, False).
+7. Enter your **ID Number** (Field 8) and select the relevant **Nationality Verified** option for your ID (Yes, No).
 8. Complete **Address** (Field 9) with your full address, including unit number, building, street, city, state, and zip.
 9. Enter your unit number in **Unit Number** (Field 10) if applicable.
 10. Provide the **Building** (Field 11) name.

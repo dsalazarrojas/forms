@@ -40,7 +40,7 @@ To complete this form, follow these steps:
 	+ Yes (Attached to ticket)
 	+ No (Available on request)
 * **Video Clip Evidence Available?** (`video_clip_available`, `select_one`, required): Select whether video clips were available:
-	+ True
+	+ Yes
 	+ False
 	+ N/A
 * **Session Summary and Observations** (`session_summary`, `text`, required): Describe the flow of the alarm session, including any relevant observations.

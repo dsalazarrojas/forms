@@ -17,7 +17,7 @@ This form is used to collect information for mask requests due to the coronaviru
 ## Field-by-Field Explanation
 
 * **Mask Request**: <mask_request_form> (Text, Optional) - Enter a brief description of your mask request.
-* **First Responder**: <first_responder> (Yes/No, Optional) - Check "True" if you are a first responder. This will help us prioritize your request.
+* **First Responder**: <first_responder> (Yes/No, Optional) - Check Yes if you are a first responder. This will help us prioritize your request.
 * **Healthcare Organizations**: <healthcare_organizations> (Select Multiple, Optional) - Choose the type of healthcare organization you belong to (Physicians, Nurses, Hospitals, First Responders).
 * **Mask Type**: <mask_type> (Select One, Optional) - Select the type of mask you need (N95, N99, N100).
 * **Quantity**: <quantity> (Number, Optional) - Enter the quantity of masks you require.

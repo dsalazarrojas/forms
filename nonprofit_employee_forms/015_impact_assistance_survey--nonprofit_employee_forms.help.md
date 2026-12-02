@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 - **Overall Satisfaction**: Rate your overall satisfaction with the program or aid.
   (Type: Select One, Options: High, Low, Required: False)
 - **Participant Recommendation**: Recommend the program or aid to others.
-  (Type: Select Multiple, Options: True, False, Required: False)
+  (Type: Select Multiple, Options: Yes, No, Required: False)
 - **Participant Comments**: Any additional comments about the program or aid.
   (Type: Text, Required: False)
 - **Aid Outcome Rating**: Rate the outcome of the aid.

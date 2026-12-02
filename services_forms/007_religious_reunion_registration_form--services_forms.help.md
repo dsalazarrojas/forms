@@ -14,7 +14,7 @@ The Religious Reunion Registration Form is designed to collect information from 
 * **Last Name** (`last_name`, text, required/optional): Fill out your last name in this field.
 * **Email** (`email`, email, required/optional): Enter a valid email address to enable communication from the organizers.
 * **Phone** (`phone`, text, required/optional): If you have a phone number, provide it to stay in touch with fellow attendees.
-* **RSVP** (`rsvp`, select_one, required/optional): Choose "True" if you can attend, "False" if you cannot, or "Maybe" if unsure.
+* **RSVP** (`rsvp`, select_one, required/optional): Choose Yes if you can attend, No if you cannot, or "Maybe" if unsure.
 * **Date** (`date`, date, required/optional): Select a date for the reunion, if it's not already specified.
 * **Time** (`time`, time, required/optional): Choose a time slot if you're able to attend during a specific time frame.
 

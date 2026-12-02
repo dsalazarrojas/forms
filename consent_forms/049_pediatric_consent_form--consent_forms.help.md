@@ -21,7 +21,7 @@ To complete this form, please follow these steps:
 * **Consent Time** (`consent_time`, time, optional): Enter the time on which the consent was given.
 * **Patient Name** (`patient_name`, text, optional): Enter the name of the child.
 * **Parent Name** (`parent_name`, text, optional): Enter the name of the parent or guardian.
-* **Signature** (`signature`, select_one, optional): Select 'True' to confirm that the parent or guardian has given consent.
+* **Signature** (`signature`, select_one, optional): Select Yes to confirm that the parent or guardian has given consent.
 * **Consent Reason** (`consent_reason`, text, optional): Enter a brief description of the medical treatment or procedure.
 * **Contact Number** (`contact_number`, text, optional): Enter the phone number of the parent or guardian.
 * **Email** (`email`, email, optional): Enter the email address of the parent or guardian.

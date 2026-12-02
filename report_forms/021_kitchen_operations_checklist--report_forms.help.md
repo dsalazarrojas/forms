@@ -29,7 +29,7 @@ To complete this form, simply navigate through the pages and select the correspo
 * **Equipment Count** (`id: 22`, `type: number`, `options: []`): Report the number of equipment available or required.
 * **Tool Type** (`id: 23`, `type: text`, `options: []`): Report the type of tool.
 * **Tool Condition** (`id: 24`, `type: select_one`, `options: Good, Fair, Poor`): Report the condition of the tool.
-* **Tool Maintenance Required** (`id: 25`, `type: select_one`, `options: 'True', 'False'`): Report whether the tool requires maintenance.
+* **Tool Maintenance Required** (`id: 25`, `type: select_one`, `options: Yes, No`): Report whether the tool requires maintenance.
 ## Tips
 
 * Make sure to fill out each field accurately to ensure efficient tracking and reporting.

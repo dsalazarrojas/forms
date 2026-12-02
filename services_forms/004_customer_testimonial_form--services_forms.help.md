@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 	+ Good
 	+ Excellent
 * **Recommend** (`recommend`, select_multiple, required: false): Indicate if you would recommend our company to others:
-	+ False
+	+ No
 	+ Maybe
 	+ True
 * **Client Email** (`client_email`, email, required: false): Enter your email address.

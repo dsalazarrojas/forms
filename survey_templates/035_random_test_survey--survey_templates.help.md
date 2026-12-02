@@ -36,7 +36,7 @@ To complete this form, simply follow these steps:
     * Leave any notes or comments in this field.
 * **Question 8** (9, select_one, optional)
     * Select one of the following options:
-        - True
+        - Yes
         - False
         - Maybe
 * **Question 9** (10, text, optional)

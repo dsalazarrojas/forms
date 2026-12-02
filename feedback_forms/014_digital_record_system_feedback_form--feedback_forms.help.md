@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 	+ Bad
 * **What is your phone number?** (`phone`, `text`, required): Enter your phone number so we can contact you if needed.
 * **Have you used the Digital Record System in the past?** (`select`, `select_multiple`, required): Check the boxes that apply:
-	+ True
+	+ Yes
 	+ False
 * **What is your preferred date of use for the Digital Record System?** (`date`, `date`, required): Choose a date using the standard date format (MM/DD/YYYY).
 * **Do you have any additional comments or notes about your experience with the Digital Record System?** (`note`, `note`, required): Share any additional thoughts or comments you have.

@@ -36,7 +36,7 @@ This guide is designed to walk you through the Athletic Fitness Membership Form,
 * **Current Standing Height - cm** (`current_height`, `number`, required): Enter your current height in centimeters.
 * **Estimated Body Fat Percentage - %** (`body_fat_percentage`, `number`, required): Enter your estimated body fat percentage, if known.
 * **Do you currently smoke or use tobacco products?** (`smoking_status`, `select_one`, required): Select one of the provided options:
-  - True
+  - Yes
   - False
 * **Average Hours of Sleep per Night** (`average_sleep`, `number`, required): Enter your average hours of sleep per night.
 * **Primary Dietary Preference** (`dietary_preference`, `select_one`, required): Select one of the provided options:

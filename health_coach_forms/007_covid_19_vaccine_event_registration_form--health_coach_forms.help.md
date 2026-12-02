@@ -93,14 +93,14 @@ To complete this form, follow these steps:
   - None
 * **Known Allergies** (Text, Optional): Report any known allergies.
 * **Currently experiencing fever or illness** (Select One, Required):
-  - True
+  - Yes
   - False
 * **Recent COVID-19 infection** (Select One, Optional):
-  - True
+  - Yes
   - False
   - Unknown
 * **Transportation assistance needed** (Select One, Optional):
-  - True
+  - Yes
   - False
 * **Language Preference** (Select One, Optional):
   - English

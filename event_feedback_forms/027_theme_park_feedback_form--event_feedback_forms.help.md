@@ -20,7 +20,7 @@ When filling out this form, please follow these steps:
 * **Email**: Enter your email address for contact purposes, in case we need to follow up with you.
 * **Feedback Date**: Enter the date of your visit to the theme park.
 * **Feedback Time**: Enter the time of your visit to the theme park.
-* **Would you visit again?**: Indicate whether you would visit the theme park again, with options to choose from "True" or "False".
+* **Would you visit again?**: Indicate whether you would visit the theme park again, with options to choose from Yes or No.
 * **Visit Details**: Enter any additional details about your visit, such as any challenges or difficulties you faced.
 * **How long did you stay in the park?**: Enter the duration of your visit, including hours or any other relevant information.
 * **Assigned User**: Enter the name of the user who assigned this form to you.
@@ -39,7 +39,7 @@ When filling out this form, please follow these steps:
 * **Email** (`5`, `email`, required): Enter your email address for contact purposes, in case we need to follow up with you.
 * **Feedback Date** (`6`, `date`, required): Enter the date of your visit to the theme park.
 * **Feedback Time** (`7`, `time`, required): Enter the time of your visit to the theme park.
-* **Would you visit again?** (`8`, `select_one`, required): Indicate whether you would visit the theme park again, with options to choose from "True" or "False".
+* **Would you visit again?** (`8`, `select_one`, required): Indicate whether you would visit the theme park again, with options to choose from Yes or No.
 * **Visit Details** (`9`, `text`, optional): Enter any additional details about your visit, such as any challenges or difficulties you faced.
 * **How long did you stay in the park?** (`10`, `text`, required): Enter the duration of your visit, including hours or any other relevant information.
 * **Assigned User** (`11`, `text`, required): Enter the name of the user who assigned this form to you.

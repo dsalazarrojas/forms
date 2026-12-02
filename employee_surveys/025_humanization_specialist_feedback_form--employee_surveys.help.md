@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 * **Overall Rating (9)**: A rating of the employee's performance.
 	+ Rate the performance out of 5.
 * **Would you recommend this employee? (10)**: Indicate whether you would recommend this employee.
-	+ Choose from the options: True, False, or Maybe.
+	+ Choose from the options: Yes, No, or Maybe.
 * **Comments (11)**: Any additional comments about the employee.
 	+ Enter any comments about the employee.
 * **Rating Comments (12)**: Comments about the rating given.

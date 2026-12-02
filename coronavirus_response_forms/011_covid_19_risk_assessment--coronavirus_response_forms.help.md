@@ -38,7 +38,7 @@ The COVID-19 Risk Assessment form is designed to help you evaluate your risk lev
 * **High-Risk Population Contact** (`high_risk_population_contact`, select_one, required): Select the option that best describes your regular contact with high-risk populations:
 	+ Yes regularly
 	+ Yes occasionally
-	+ 'False'
+	+ No
 	+ Not sure
 * **Household Members** (`household_members`, number, required): Enter the number of people living in your household, including yourself.
 * **High-Risk Household Members** (`household_high_risk`, select_multiple, required): Select all conditions that apply to any household members:
@@ -116,10 +116,10 @@ The COVID-19 Risk Assessment form is designed to help you evaluate your risk lev
 	+ Not vaccinated but planning to
 	+ Not vaccinated and not planning to
 * **Recent Symptoms** (`recent_symptoms`, select_one, required): Select the option that best describes if you have experienced any COVID-19 symptoms in the past 14 days:
-	+ 'False'
+	+ No
 	+ 'True'
 * **Recent Exposure** (`recent_exposure`, select_one, required): Select the option that best describes if you have been exposed to anyone with COVID-19 in the past 14 days:
-	+ 'False'
+	+ No
 	+ 'True'
 	+ Not sure
 * **Overall Risk Level** (`overall_risk_level`, select_one, required): Select the option that best describes your self-assessment of your overall COVID-19 risk level:

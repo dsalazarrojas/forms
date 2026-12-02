@@ -22,7 +22,7 @@
 * **Software/tools used in course** (`software_used`, `text`, optional): List the software and tools used during the course, e.g., "Toon Boom, TVPaint, After Effects".
 * **Quality of project assignments** (`project_quality_rating`, `integer`, required): Rate the quality of project assignments on a scale of 1-10, with 10 being industry-ready quality.
 * **Pace and workload suitability** (`pace_and_workload`, `select_one`, required): Rate the pace and workload of the course, using the options: Too fast, Well-paced, Too slow, or Inconsistent.
-* **Would you recommend this course?** (`would_recommend`, `select_one`, required): Select your willingness to recommend the course using the options: Definitely, Probably, Not sure, or False.
+* **Would you recommend this course?** (`would_recommend`, `select_one`, required): Select your willingness to recommend the course using the options: Definitely, Probably, Not sure, or No.
 * **Most useful topic or lesson** (`most_useful_topic`, `text`, optional): Describe the most useful topic or lesson you learned during the course.
 * **Suggestions for improvement** (`improvements_suggestions`, `text`, optional): Provide specific suggestions for improving the course.
 * **Additional comments** (`additional_comments`, `text`, optional): Enter any other comments or feedback you have about the course or instructor.

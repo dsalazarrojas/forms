@@ -43,10 +43,10 @@ This Insomnia Questionnaire is a tool used to collect data about patients' sleep
 	+ Fair
 	+ Poor
 * **Do you believe that stress has disrupted your sleep? (select multiple)**: Check if you believe that stress has affected your sleep:
-	+ True
+	+ Yes
 	+ False
 * **Are you taking any prescription medications? (select multiple)**: Indicate if you're currently taking prescription medications:
-	+ True
+	+ Yes
 	+ False
 * **Sleep Quality Score (number)**: Please enter your sleep quality score as per the provided scale.
 * **Do you have any sleep disorder diagnoses? (select multiple)**: Check if you have any sleep disorder diagnoses:
@@ -56,12 +56,12 @@ This Insomnia Questionnaire is a tool used to collect data about patients' sleep
 	+ Other
 * **If you have another sleep disorder, what is it? (text)**: If you have another sleep disorder, please specify its type.
 * **Have you ever been diagnosed with insomnia? (select multiple)**: Check if you've ever been diagnosed with insomnia:
-	+ True
+	+ Yes
 	+ False
 * **Have you ever received sleep treatment? (select multiple)**: Indicate if you've received any sleep treatment:
-	+ True
+	+ Yes
 	+ False
 * **If you have received sleep treatment, what was it? (text)**: If you've received treatment, describe the type.
 * **Has sleep deprivation caused problems in your life? (select multiple)**: Check if you believe sleep deprivation has caused problems:
-	+ True
+	+ Yes
 	+ False

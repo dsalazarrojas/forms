@@ -19,7 +19,7 @@ This form is designed to gather information from restaurant owners about their c
 4. **What time does your restaurant close?** - Enter the closing time in 12h or 24h format (e.g., 22:00 or 22:00h).
 5. **How many people do you allow in?** - Enter a number to indicate the maximum number of customers allowed at once.
 6. **Social distancing measures in place?** - Select the status from the dropdown menu:
-	* True
+	* Yes
 	* False
 7. **Safety measures in place?** - Choose all applicable measures from the list:
 	* Temperature checks

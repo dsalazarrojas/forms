@@ -25,7 +25,7 @@ To complete this form, please follow these steps:
 	+ 3-4 times a week
 	+ Daily
 * **Do you use social media for marketing?** (`social_media`): This field asks you to indicate whether you use social media for marketing purposes. Please select one option.
-	+ True
+	+ Yes
 	+ False
 * **What is your age range?** (`age_range`): This field asks you to select one age range category.
 	+ 20-29
@@ -34,14 +34,14 @@ To complete this form, please follow these steps:
 	+ 50-59
 	+ 60 or older
 * **Do you prefer online advertising?** (`online_advertising`): This field asks you to indicate whether you prefer online advertising. Please select one option.
-	+ True
+	+ Yes
 	+ False
 * **How many years of experience do you have in the veterinary field?** (`experience`): This field asks you to select a number of years.
 * **Do you prefer to receive information through email or print media?** (`media_preference`): This field asks you to select one option.
 	+ Email
 	+ Print Media
 * **How often do you visit trade shows?** (`trade_shows`): This field asks you to select one or multiple options.
-	+ True
+	+ Yes
 	+ False
 * **What is your current role in the veterinary industry?** (`role`): This field asks you to select one option.
 	+ Veterinarian

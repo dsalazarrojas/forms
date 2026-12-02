@@ -56,7 +56,7 @@ This form is used to refer an applicant to a driving licensing agency. It captur
 * A text input field for the referral request.
 ### Submitted (19)
 * A select-one input field to indicate if the form has been submitted.
-* Options: True, False.
+* Options: Yes, No.
 ### Submitted Date (20)
 * A date input field for the submitted date.
 ### Submitted Time (21)

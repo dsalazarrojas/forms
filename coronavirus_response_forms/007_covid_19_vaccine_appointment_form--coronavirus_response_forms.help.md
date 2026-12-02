@@ -26,7 +26,7 @@ To complete this form, please follow these steps:
 * **Preferred Vaccination Location** (`vaccination_location`, `select_one`, **required**): Select a clinic location for your appointment.
 * **Vaccine Preference** (`vaccine_preference`, `select_one`, **optional**): If available, choose your preferred vaccine type.
 * **Accessibility Needs** (`accessibility_needs`, `select_multiple`, **optional**): Select all the accessibility needs you require, such as Wheelchair Accessible Entrance or Sign Language Interpreter.
-* **Transportation Needed** (`transportation_needed`, `select_one`, **optional**): If you need transportation assistance, select True.
+* **Transportation Needed** (`transportation_needed`, `select_one`, **optional**): If you need transportation assistance, select Yes.
 * **Emergency Contact Name** (`emergency_contact_name`, `text`, **optional**): Enter the name of the person to contact in an emergency.
 * **Emergency Contact Phone Number** (`emergency_contact_phone`, `text`, **optional**): Enter the phone number of the emergency contact.
 * **Insurance Provider** (`insurance_provider`, `text`, **optional**): Enter your health insurance provider or indicate that you are uninsured.

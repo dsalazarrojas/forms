@@ -34,7 +34,7 @@ This form is designed to assess knowledge about sexual cells, their functions, a
 	+ Both
 	+ None of the above
 * **Sexual Cells Are Eukaryotic Cells** (`sexual_cells_knowledge_quiz_6`, select_one, optional): This question asks about the type of cell.
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 	+ None of the above

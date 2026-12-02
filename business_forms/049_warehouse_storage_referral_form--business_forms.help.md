@@ -52,7 +52,7 @@ To complete this form accurately and efficiently, follow these steps:
 	+ Paid Parking
 	+ No Parking
 * **Facility Elevator (id: 18)**: Select the elevator availability of the facility from the list:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Facility Forklift (id: 19)**: Select the fork lift availability of the facility from the list:
@@ -64,7 +64,7 @@ To complete this form accurately and efficiently, follow these steps:
 	+ Not Available
 	+ Not Applicable
 * **Facility Rail Capable (id: 21)**: Select the rail capable facility status from the list:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Facility Liftgate (id: 22)**: Select the lift gate status from the list:
@@ -72,7 +72,7 @@ To complete this form accurately and efficiently, follow these steps:
 	+ Not Available
 	+ Not Applicable
 * **Facility Handicap (id: 23)**: Select the handicap accessibility of the facility from the list:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Facility Wifi (id: 24)**: Select the wifi availability of the facility from the list:

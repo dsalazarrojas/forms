@@ -63,7 +63,7 @@ To complete this form, please follow these steps:
 
 ### Yearly (Page 2)
 * **Yearly (Page 2)**: This select option is used to determine whether you want to make an annual donation. Please select one of the following options:
-    + True
+    + Yes
     + False
 
 ### Donation Type (Page 2)

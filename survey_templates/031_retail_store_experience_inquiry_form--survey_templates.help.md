@@ -60,17 +60,17 @@ To complete this form, follow these steps:
 
 ### 9. Visited Before
 * **Visited Before**: Have you visited this store before? (Select one of the following options)
-	+ True
+	+ Yes
 	+ False
 
 ### 10. Visited Other Locations
 * **Visited Other Locations**: Have you visited other stores of this brand? (Select one of the following options)
-	+ True
+	+ Yes
 	+ False
 
 ### 11. First Time Customer
 * **First Time Customer**: Are you a first-time customer? (Select one of the following options)
-	+ True
+	+ Yes
 	+ False
 
 ### 12. Referred By

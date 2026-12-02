@@ -38,7 +38,7 @@ To complete this form, simply follow these steps:
     *   cancelled
 *   **Feedback** (`Feedback`, `text`, required/optional): Share any additional feedback or comments about the event.
 *   **Followup** (`Followup`, `select_one`, required/optional): Select whether you want to be followed up on:
-    *   True
+    *   Yes
     *   False
 *   **Event Notes** (`Event Notes`, `text`, required/optional): Enter any additional notes about the event.
 *   **Followup Notes** (`Followup Notes`, `text`, required/optional): Enter any follow-up notes for the event.

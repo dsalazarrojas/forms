@@ -13,13 +13,13 @@ To complete this form, follow these steps:
 *   **Introduction**:
     *   **Introduction** (`<name>:`, `<type>:` note, `required/optional`: false): This is the first page of the survey, which provides a general introduction to the survey and its purpose.
 *   **Duty of Care**:
-    *   **Duty of Care** (`<name>:`, `type: select_one`, `required/optional`: false): This question asks whether your organization has a duty of care in place. Select "True" if you do, and "False" otherwise. If you are unsure, select "Not Sure".
+    *   **Duty of Care** (`<name>:`, `type: select_one`, `required/optional`: false): This question asks whether your organization has a duty of care in place. Select Yes if you do, and No otherwise. If you are unsure, select "Not Sure".
 *   **Breach of Duty**:
-    *   **Breach of Duty** (`<name>:`, `type: select_multiple`, `required/optional`: false): This question asks whether your organization has breached the duty of care. Select all that apply if you have. If none apply, select "False". If you are unsure, select "Not Sure".
+    *   **Breach of Duty** (`<name>:`, `type: select_multiple`, `required/optional`: false): This question asks whether your organization has breached the duty of care. Select all that apply if you have. If none apply, select No. If you are unsure, select "Not Sure".
 *   **Causation**:
-    *   **Causation** (`<name>:`, `type: select_one`, `required/optional`: false): This question asks whether the breach of duty caused harm. Select "True" if it did, and "False" otherwise. If you are unsure, select "Not Sure".
+    *   **Causation** (`<name>:`, `type: select_one`, `required/optional`: false): This question asks whether the breach of duty caused harm. Select Yes if it did, and No otherwise. If you are unsure, select "Not Sure".
 *   **Harm Done**:
-    *   **Harm Done** (`<name>:`, `type: select_multiple`, `required/optional`: false): This question asks whether harm was done as a result of the breach of duty. Select all that apply if it was. If none apply, select "False". If you are unsure, select "Not Sure".
+    *   **Harm Done** (`<name>:`, `type: select_multiple`, `required/optional`: false): This question asks whether harm was done as a result of the breach of duty. Select all that apply if it was. If none apply, select No. If you are unsure, select "Not Sure".
 *   **Duty of Care Who**:
     *   **Duty of Care Who** (`<name>:`, `type: text`, `required/optional`: false): This question asks about the individuals or parties that your organization has a duty of care for. Please provide a specific response.
 *   **Duty of Care Who Else**:

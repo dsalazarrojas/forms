@@ -29,7 +29,7 @@ This form is designed to gather information about the water heater inspection, i
 * **Water Heater Model** (`water_heater_model`, text, optional): This field is for entering the specific model of the water heater.
 * **Inspection Date** (`inspection_date`, date, required): This field is for entering the date of the inspection in the format YYYY-MM-DD.
 * **Inspection Time** (`inspection_time`, time, optional): This field is for entering the time of the inspection, but it is not required.
-* **Issue Found** (`issue_found`, select_one, required): This field is used to indicate if any issues were found during the inspection, with options 'False' or 'True'.
+* **Issue Found** (`issue_found`, select_one, required): This field is used to indicate if any issues were found during the inspection, with options No or Yes.
 * **Description Of Issue** (`description_of_issue`, text, required): This field is for providing a detailed description of the issue found.
 * **Repair/Replace** (`repair_replacement`, select_one, required): This field is for indicating the recommended course of action, with options 'Repair' or 'Replace'.
 * **Maintenance Suggestions** (`maintenance_suggestions`, text, optional): This field is for providing additional advice on how to maintain the water heater.

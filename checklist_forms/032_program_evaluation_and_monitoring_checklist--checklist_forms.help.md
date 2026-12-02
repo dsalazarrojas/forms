@@ -18,7 +18,7 @@ The Program Evaluation And Monitoring Checklist is a form used to track and eval
 12. Select the "Project Outcome Status" field to choose the status of project outcomes from the options "In Progress", "Not Yet Started", and "Completed".
 13. Enter the "Program Evaluated By" field to record the person who evaluated the project.
 14. Enter the "Project Follow Up" field to record any follow-up information.
-15. Select the "Follow Up Status" field to choose whether follow-up was done from the options "True" and "False".
+15. Select the "Follow Up Status" field to choose whether follow-up was done from the options Yes and No.
 16. Enter the "Project Outcome Frequency 2" field to record the frequency of project outcomes 2.
 17. Select the "Project Outcome Status 2" field to choose the status of project outcomes 2 from the options "In Progress", "Not Yet Started", and "Completed".
 18. Select the "Project Outcome 2" field to choose the outcome of project 2 from the options "Successful", "Partially successful", and "Unsuccessful".
@@ -46,7 +46,7 @@ The Program Evaluation And Monitoring Checklist is a form used to track and eval
 * **Project Outcome Status** (`Project Outcome Status`, select_one, optional): Choose the status of project outcomes from the options "In Progress", "Not Yet Started", and "Completed".
 * **Program Evaluated By** (`Program Evaluated By`, text, optional): Record the person who evaluated the project.
 * **Project Follow Up** (`Project Follow Up`, note, optional): Record any follow-up information.
-* **Follow Up Status** (`Follow Up Status`, select_one, optional): Choose whether follow-up was done from the options "True" and "False".
+* **Follow Up Status** (`Follow Up Status`, select_one, optional): Choose whether follow-up was done from the options Yes and No.
 * **Project Outcome Frequency 2** (`Project Outcome Frequency 2`, number, optional): Record the frequency of project outcomes 2.
 * **Project Outcome Status 2** (`Project Outcome Status 2`, select_one, optional): Choose the status of project outcomes 2 from the options "In Progress", "Not Yet Started", and "Completed".
 * **Project Outcome 2** (`Project Outcome 2`, select_one, optional): Choose the outcome of project 2 from the options "Successful", "Partially successful", and "Unsuccessful".

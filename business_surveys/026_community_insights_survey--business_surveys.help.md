@@ -47,5 +47,5 @@ To complete this form, please follow these steps:
 * **Suggestions for improvement** (`suggestions_for_improvement`, Text, optional): Provide any suggestions you think would benefit the community.
 * **Contact email for follow up** (`contact_for_follow_up`, Email, optional): If you prefer to be contacted for follow-up, please provide your email address.
 * **Consent to share anonymized responses** (`consent_to_share`, Select One, required): Agree to allow the use of your anonymized responses for reporting purposes:
-	+ True
+	+ Yes
 	+ False

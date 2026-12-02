@@ -42,7 +42,7 @@ The School Lunch Survey aims to gather feedback and opinions from parents and sc
 * **School Response Time** (`school_response_time`, time, **Optional**): Please enter the time of the school's response.
 * **Parent Satisfaction** (`parent_satisfaction`, number, **Required**): Please rate your level of satisfaction with the school's lunch program (e.g., 1-5).
 * **School Satisfaction** (`school_satisfaction`, number, **Required**): Please rate the school's satisfaction with the lunch program (e.g., 1-5).
-* **Parent Recommend** (`parent_recommend`, select_multiple, **Optional**): Indicate whether you recommend the school's lunch program (True, False, Unsure).
+* **Parent Recommend** (`parent_recommend`, select_multiple, **Optional**): Indicate whether you recommend the school's lunch program (Yes, No, Unsure).
 * **School Response Date** (`school_response_date`, date, **Optional**): Please enter the date of the school's response.
 
 ## Tips

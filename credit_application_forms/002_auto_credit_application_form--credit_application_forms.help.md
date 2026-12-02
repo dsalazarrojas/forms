@@ -40,7 +40,7 @@ To complete this form, please follow these steps:
 	+ **Vehicle Make**: Manufacturer of the vehicle.
 	+ **Vehicle Model**: Model of the vehicle.
 	+ **Vehicle Price**: Purchase price of the vehicle.
-* **Do You Have a Trade-In**: Are you trading in a vehicle? Select from the list of options (True, False).
+* **Do You Have a Trade-In**: Are you trading in a vehicle? Select from the list of options (Yes, No).
 * **Down Payment Amount**: Amount you plan to put down.
 * **Employment Information (Employer Name)**: Current employer.
 * **Job Title**: Your current position.

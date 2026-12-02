@@ -20,6 +20,6 @@ To complete this form, follow these steps:
 * **Skin sensitivities (Skin sensitivities, text, optional)**: A note about any skin sensitivities or reactions the client may have. This helps the technician provide a safe and comfortable experience.
 * **Consent confirmation (Select one, required)**: Confirm that the client is aware of and agrees to the service terms.
 * **Aftercare notes (Note, optional)**: Read and acknowledge the aftercare instructions provided.
-* **Photo release (Select one, optional)**: Select "True" if you wish to use a photo of the client for promotional purposes.
+* **Photo release (Select one, optional)**: Select Yes if you wish to use a photo of the client for promotional purposes.
 * **Technician initials (Technician initials, text, required)**: Sign your initials for service record keeping.
 * **Additional comments (Text, optional)**: Any other notes or comments about the service you'd like to add.

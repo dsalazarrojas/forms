@@ -19,7 +19,7 @@ This form is used to notify the board of directors about your absence or confirm
 
 * **Meeting Date (1)** (`meeting_date`, required/optional): Enter the date of the meeting that you are either absent from or attending.
 * **Full Name (2)** (`full_name`, required/optional): Enter your full name as it appears on your identification or official documents.
-* **Attendance (3)** (`attendance`, required/optional): Select 'True' if you are attending the meeting, and 'False' if you are not.
+* **Attendance (3)** (`attendance`, required/optional): Select Yes if you are attending the meeting, and No if you are not.
 * **Reason For Not Attending (4)** (`reason_for_not_attending`, required/optional): If you are not attending, provide a brief reason for your absence.
 * **Reason (5)** (`reason`, required/optional): You may provide any additional comments or information related to the meeting.
 * **Comments (6)** (`comments`, required/optional): Enter any comments or information related to the meeting.

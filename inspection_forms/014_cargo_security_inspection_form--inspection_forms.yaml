@@ -86,8 +86,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A
       required: true
     - id: 13
@@ -103,8 +103,8 @@ inputSchema:
       hint: check for holes or structural damage
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Needs Maintenance
       required: true
     - id: 15
@@ -113,8 +113,8 @@ inputSchema:
       hint: check for irregular structures
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: lock_security
@@ -122,8 +122,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: section_cargo_security
@@ -138,8 +138,8 @@ inputSchema:
       hint: ensure no movement during transit
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A
       required: true
     - id: 19
@@ -148,8 +148,8 @@ inputSchema:
       hint: based on manifest comparison
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: package_tampering
@@ -157,8 +157,8 @@ inputSchema:
       hint: check for open boxes or re-taped items
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: hazardous_materials
@@ -166,8 +166,8 @@ inputSchema:
       hint: according to shipping regulations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A
       required: true
     - id: 22

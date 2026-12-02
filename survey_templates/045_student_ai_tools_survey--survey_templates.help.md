@@ -14,7 +14,7 @@ To complete this form, simply follow these steps:
 * **student_aitools** (Page 1, required: false): This field is the title of the survey.
 * **student_aitools_used** (Page 1, required: true): Select the AI tools you have used for your academic work. Options: google app, microsoft office, other.
 * **student_aitool_satisfaction** (Page 1, required: true): Rate your satisfaction with the AI tools you have used, on a scale of 1 to 10.
-* **student_aitool_future_interest** (Page 1, required: true): Indicate whether you are interested in using more AI tools in the future. Options: True, False, not sure.
+* **student_aitool_future_interest** (Page 1, required: true): Indicate whether you are interested in using more AI tools in the future. Options: Yes, No, not sure.
 * **student_aitool_note** (Page 1, required: false): Provide any additional comments about AI tools.
 * **student_email** (Page 1, required: false): Enter your student email address.
 * **student_phone** (Page 1, required: false): Enter your student phone number.
@@ -29,7 +29,7 @@ To complete this form, simply follow these steps:
 * **student_aitool_other_info** (Page 1, required: false): If you have used other AI tools, provide more information about them.
 * **student_interest** (Page 1, required: false): Indicate your interest in using more AI tools.
 * **student_aitool_other_interest** (Page 1, required: false): If you have used other AI tools, indicate your interest in using more of them.
-* **student_aidiscovery** (Page 1, required: true): Indicate whether you have discovered AI tools through the current school's tools. Options: True, False.
+* **student_aidiscovery** (Page 1, required: true): Indicate whether you have discovered AI tools through the current school's tools. Options: Yes, No.
 * **student_aidiscovery_other** (Page 1, required: false): If you have discovered AI tools through the current school's tools, provide more information.
 * **assigned_tool** (Page 1, required: true): Select the AI tool assigned to you. Options: chatjimmy, chatbot, other.
 * **student_date_created** (Page 1, required: false): Enter the date you created the AI tool.

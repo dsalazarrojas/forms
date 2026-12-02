@@ -47,11 +47,11 @@ To complete this form, follow these steps:
   * Not at this time
 
 - **Interest in Local Food Distribution** (`food_assistance_interest`): Select if you're interested in local food distribution programs for your household:
-  * True
+  * Yes
   * False
 
 - **Interest in Mental Health Resources** (`mental_health_interest`): Select if you're interested in youth mental health resources:
-  * True
+  * Yes
   * False
 
 - **Preferred Resource Pickup Time** (`pickup_time_pref`): Select a preferred time for resource pickup or delivery:

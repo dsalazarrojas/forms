@@ -50,7 +50,7 @@ The Makeup Consultation Form is a guide to help clients fill out the form correc
 	+ Lipstick
 *   **Note**: Add any additional comments or questions. (`note`, note, optional)
 *   **Confirm Appointment**: Confirm that you have an appointment scheduled. (`confirm-appointment`, select_multiple, optional)
-	+ True
+	+ Yes
 	+ False
 *   **Appointment Date**: Enter the date of your appointment. (`appointment-date`, date, optional)
 *   **Appointment Time**: Enter the time of your appointment. (`appointment-time`, time, optional)

@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 		+ True (often)
 - **Follow-up Appointments** (`id: 6`):
 	* Select if you plan to schedule follow-up appointments for your skin:
-		+ True
+		+ Yes
 		+ False
 		+ Maybe
 - **Skin Type Awareness** (`id: 7`):

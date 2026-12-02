@@ -89,7 +89,7 @@ To complete this form, follow these steps:
     * Required: true
 
 ### 20. **Do You Have a Faculty Advisor?** (`faculty_advisor`)
-    * A select-one field with options: True, False, Looking for one.
+    * A select-one field with options: Yes, No, Looking for one.
     * Required: true
 
 ### 21. **Faculty Advisor Name** (`advisor_name`)

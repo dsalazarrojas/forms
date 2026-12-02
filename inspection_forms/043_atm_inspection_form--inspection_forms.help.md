@@ -19,7 +19,7 @@ The ATM Inspection Form is used to assess the condition of an ATM unit, ensuring
 14. For **Adequacy of Lighting Around ATM**, select the lighting conditions using the options (Adequate, Insufficient, Needs improvement, Good).
 15. In **Condition of Signage**, select the condition using the options (Good, Missing, Damaged, Needs updating).
 16. For **Cleanliness of Surrounding Area**, select the condition using the options (Clean, Litter present, Graffiti present, Needs cleaning).
-17. Select **Are There Any Suspicious Devices Attached** using the options ('True', 'False', Uncertain).
+17. Select **Are There Any Suspicious Devices Attached** using the options (Yes, No, Uncertain).
 18. In **Maintenance Required**, select all applicable maintenance types (Cleaning, Part replacement, Software update, Security upgrade, Cash refill, No maintenance needed).
 19. In **Additional Inspection Notes**, record any observations or concerns not covered in other fields.
 20. If applicable, enter the **Next Scheduled Inspection Date**.

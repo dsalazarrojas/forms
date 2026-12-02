@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 6. Enter the total **inventory** managed by the partner for the month.
 7. Add any comments about the partner in the **partner_comments** field (optional).
 8. Select the **assigned_tool** used by the partner for the month from the options provided (options: chatjimmy, other).
-9. Indicate if the form has been completed (options: True, False).
+9. Indicate if the form has been completed (options: Yes, No).
 
 ## Field-by-Field Explanation
 
@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **inventory**: Enter the total inventory managed by the partner for the month. This will help in reviewing stock levels and supply chain management.
 * **partner_comments**: Add any comments about the partner, such as performance issues or concerns.
 * **assigned_tool**: Select the tool assigned to the partner from the provided options: chatjimmy or other. If unsure, select "other" and report back to the partner.
-* **form_completed**: Indicate if the form has been completed (options: True, False). If left blank, it will be assumed as "False".
+* **form_completed**: Indicate if the form has been completed (options: Yes, No). If left blank, it will be assumed as No.
 
 ## Tips
 * Review the form carefully before submitting it to ensure all required fields are filled.

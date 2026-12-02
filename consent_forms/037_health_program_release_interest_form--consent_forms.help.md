@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 	+ Fitness
 	+ Health
 * **Participation Consent** (`participant_consent`, select_multiple, optional): Confirm your consent to be contacted:
-	+ False
+	+ No
 	+ True
 * **Follow-up Contact** (`follow_up`, select_one, optional): Choose how you would like to be contacted:
 	+ Phone

@@ -33,7 +33,7 @@ To complete this form, simply follow the instructions on each page. Each questio
   Please select one of the six options: Children/Youth, Missions/Outreach, Facilities/Property, Small Groups/Discipleship, Staffing, or Media/Technology.
 * **Do you feel we have adequate staff for our current size?** (`staffing_needs_perception`, select_one)
   This question helps us gauge our staffing needs.
-  Please select one of three options: True, Needs more staff, or Needs different focus.
+  Please select one of three options: Yes, Needs more staff, or Needs different focus.
 * **Is our facility ready for 20% growth?** (`facility_growth_readiness`, select_one)
   This question helps us evaluate our facility's ability to support future growth.
   Please select one of three options: True, No - Needs renovation, or No - Needs new location.
@@ -42,7 +42,7 @@ To complete this form, simply follow the instructions on each page. Each questio
   Please select one of three options: Yes - Leadership, Yes - Service Role, or False.
 * **Would you like to serve more if the right opportunity arose?** (`desire_to_serve_more`, select_one)
   This question helps us gauge your willingness to serve.
-  Please select one of three options: True, Already at capacity, or False.
+  Please select one of three options: Yes, Already at capacity, or No.
 * **Any other insights on how we can grow healthily?** (`additional_growth_insights`, text)
   This question is for any additional thoughts or ideas you may have on how we can grow and improve.
   Please enter your answers in free-text format.

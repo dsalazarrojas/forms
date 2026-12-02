@@ -86,11 +86,11 @@ To complete this form, follow these steps:
 		- Not working
 * **Fan Cleaning** (`fan_cleaning`, select_one, required: false):
 	+ Select whether the fan has been cleaned recently:
-		- True
+		- Yes
 		- False
 * **Coil Cleaning** (`coil_cleaning`, select_one, required: false):
 	+ Select whether the coil has been cleaned recently:
-		- True
+		- Yes
 		- False
 * **Coil Wash** (`coil_wash`, text, required: false):
 	+ Provide information about any recent coil wash:
@@ -98,7 +98,7 @@ To complete this form, follow these steps:
 	+ Provide information about any recent conductor wash:
 * **Motor Cleaning** (`motor_cleaning`, select_one, required: false):
 	+ Select whether the motor has been cleaned recently:
-		- True
+		- Yes
 		- False
 * **Pump Status** (`pump_status`, select_one, required: false):
 	+ Select the current status of the pump:

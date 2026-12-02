@@ -36,7 +36,7 @@ This form is designed to help us evaluate the effectiveness of adult programs an
   Describe any metrics or KPIs that you've seen improvement in.
 * **Would you recommend this program** (Would you recommend this program, select_one, required): 
   Select "True" if you believe the program has a high return on investment:
-  • True
+  • Yes
   • False
 * **Additional comments** (Additional comments, text, optional): 
   Provide any additional comments or suggestions for improving ROI.

@@ -11,7 +11,7 @@ To complete this form, follow these steps:
 4. Provide the employee's work address in the required format.
 
 ## Field-by-Field Explanation
-* **Employee Details** (`employee_details`, `select_one`, required: false): This field asks you to confirm whether the employee is employed or not. Please select the correct option from 'True' or 'False' to indicate the employee's employment status.
+* **Employee Details** (`employee_details`, `select_one`, required: false): This field asks you to confirm whether the employee is employed or not. Please select the correct option from Yes or No to indicate the employee's employment status.
 * **Job Title** (`job_title`, `text`, required: false): Enter the employee's job title as it appears on their business card or in the company's directory.
 * **Job Description** (`job_description`, `text`, required: false): Provide a brief description of the employee's job role, including their key responsibilities and duties.
 * **Work Address** (`work_address`, `text`, required: false): Enter the employee's work address in the format 'Street Address, City, State, Zip'.

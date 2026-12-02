@@ -44,7 +44,7 @@ This form is used to collect information about representative compensation surve
 * **Other Purpose** (`other_purpose_specify`, `text`, Optional): Enter any other purpose of the survey.
 * **Manager Surveyed Comments** (`manager_surveyed_comments`, `text`, Optional): Enter any comments about the survey.
 * **Surveyors Surveyed** (`surveyors_surveyed`, `select_one`, Optional): Choose if the surveyor was surveyed:
-	+ True
+	+ Yes
 	+ False
 * **Surveyors Surveyed Comments** (`surveyors_surveyed_comments`, `text`, Optional): Enter any comments about the surveyor surveying.
 * **How frequently do surveyors conduct surveys?** (`surveyors_surveyed_frequency`, `select_one`, Optional): Choose how frequently surveyors conduct surveys:

@@ -32,7 +32,7 @@ This survey is designed to gather information about the usage and preferences of
 * **Automation use cases** (Automation use cases, select_multiple, optional): Indicate the areas where automation is used. Options are Invoicing, Bank reconciliation, Payroll, and Reporting.
 * **Data Security Concerns** (Data security concerns, text, optional): Enter your main concerns about data security.
 * **Budget for technology** (Budget for technology, number, optional): Enter your annual budget for accounting technology.
-* **Training Provisions** (Training provisions, select_one, optional): Indicate if your organization provides formal training for new tools. Options are True and False.
+* **Training Provisions** (Training provisions, select_one, optional): Indicate if your organization provides formal training for new tools. Options are Yes and No.
 * **Top Priorities** (Top priorities, text, optional): Select up to three priorities for the next year.
 * **Additional comments** (Additional comments, text, optional): Add any other feedback or comments about accounting technology.
 

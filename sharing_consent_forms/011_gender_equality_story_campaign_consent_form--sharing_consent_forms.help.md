@@ -26,9 +26,9 @@ To complete this form, follow these steps:
 * **Story Details** (`Story Details`, `note`, *): Briefly describe your story in this space.
 * **Submission Tracking** (Text, Optional): If you wish to track your submission, please enter a unique identifier.
 * **Sharing Agreement** (`Sharing Agreement`, `select_one`, *): Agree or disagree to share your story:
-	+ True
+	+ Yes
 	+ False
 * **Consent** (`Consent`, `select_one`, *): Give your consent to share your story:
-	+ True
+	+ Yes
 	+ False
 * **Contact Us** (Text, Optional): If you have any further questions or need assistance, feel free to contact us with your comments.

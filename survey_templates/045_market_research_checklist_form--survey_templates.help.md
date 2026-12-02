@@ -28,7 +28,7 @@ To complete this form, simply fill in the required fields as you see fit. Each f
 * **Sample Size Basis** (`19`, `select_one`, optional): Choose one of the following: Population, Sample, List, Other. This field indicates the basis of the sample size.
 * **Sample Duration** (`20`, `date`, optional): Enter the duration of the sample collection.
 * **Sample Frequency** (`21`, `select_one`, optional): Choose one of the following: Fixed Interval, Random Interval, Occasional, Continuous. This field indicates the frequency of the sample collection.
-* **Data Quality Control** (`22`, `select_one`, optional): Choose one of the following: True, False. This field indicates whether data quality control is applied.
+* **Data Quality Control** (`22`, `select_one`, optional): Choose one of the following: Yes, No. This field indicates whether data quality control is applied.
 * **Data Storage** (`23`, `select_one`, optional): Choose one of the following: Cloud Storage, Local Storage, Hybrid. This field indicates the data storage method.
 * **Data Security** (`24`, `select_one`, optional): Choose one of the following: High, Medium, Low. This field indicates the data security level.
 * **Data Retention** (`25`, `number`, optional): Enter the data retention period.

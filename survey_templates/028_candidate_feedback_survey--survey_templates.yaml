@@ -63,9 +63,9 @@ inputSchema:
       hint: Based on the interview details
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Somewhat
-      - 'False'
+      - 'No'
       required: true
     - id: 9
       name: interviewer_prep_rating
@@ -85,8 +85,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Neutral
       required: true
     - id: 11
@@ -164,8 +164,8 @@ inputSchema:
       hint: Based on your experience as a candidate
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: submission_date_val

@@ -15,7 +15,7 @@ To complete this form, please follow these steps:
 
 - **first_name** (`first_name`, text, required): Fill in your first name.
 - **last_name** (`last_name`, text, required): Fill in your last name.
-- **consent_given** (`consent_given`, select_multiple, required): Indicate your consent for data collection, processing, or storage by selecting all applicable options. You may select one or more of the options: True, False, or Maybe.
+- **consent_given** (`consent_given`, select_multiple, required): Indicate your consent for data collection, processing, or storage by selecting all applicable options. You may select one or more of the options: Yes, No, or Maybe.
   - True: I consent to the collection, processing, and storage of my data.
   - False: I do not consent to the collection, processing, or storage of my data.
   - Maybe: I have some reservations or concerns about data collection, processing, or storage.
@@ -23,7 +23,7 @@ To complete this form, please follow these steps:
   - Explicitly: My data will be processed with a clear and transparent method.
   - Implicitly: My data will be processed without a clear and transparent method.
   - Both: My data will be processed with both clear and transparent, and without clear and transparent methods.
-- **data_storage** (`data_storage`, select_multiple, required): Indicate where your data will be stored by selecting all applicable options. You may select one or more of the options: True, False.
+- **data_storage** (`data_storage`, select_multiple, required): Indicate where your data will be stored by selecting all applicable options. You may select one or more of the options: Yes, No.
   - True: My data will be stored on a specific server or location.
   - False: My data will not be stored on a specific server or location.
 

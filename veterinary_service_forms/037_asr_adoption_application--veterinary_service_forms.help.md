@@ -34,13 +34,13 @@ To complete this form, please follow these steps:
 * **Describe your typical daily schedule** (15, text, \*): Outline your daily routine, including how much time you will spend with your new pet.
 * **Emergency Plan** (16, text, \*): Describe your arrangements for pet care when you're unavailable.
 * **Veterinary Care Plan** (17, select_one, \*): Select one of the following options:
-	+ True
+	+ Yes
 	+ I have a vet selected
 	+ I will find a vet
 	+ False
 	+ but I will arrange care
 * **Adoption Fee Agreement** (18, select_one, \*): Select one of the following options:
-	+ True
+	+ Yes
 	+ I understand and agree
 	+ False
 	+ I need more information

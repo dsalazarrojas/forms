@@ -27,7 +27,7 @@ This form is designed to document and report incidents of cargo ship overloading
 * **Primary Cause of Overloading**: A selection of the primary reason for the overloading incident, from Calculation Error, Incorrect Cargo Weight, Unauthorized Cargo, Water Ingress, Improper Ballasting, or Other.
 * **Provide details on the cause**: A text description of how the overloading discrepancy occurred.
 * **Impact on Vessel Stability**: An assessment of the incident's impact on the vessel's stability, with options Negligible, Minimal, Significant, or Dangerous.
-* **Observed Risk of Structural Damage**: A selection of whether there's a risk of structural damage, with options True, False, or Possible.
+* **Observed Risk of Structural Damage**: A selection of whether there's a risk of structural damage, with options Yes, No, or Possible.
 * **Immediate Actions Taken**: A description of the actions taken to address the overloading incident.
 * **Port Authority Notified**: A selection of whether the local port authority was notified, with options True or False.
 * **I confirm this incident report is accurate**: A digital signature confirming the report's accuracy.

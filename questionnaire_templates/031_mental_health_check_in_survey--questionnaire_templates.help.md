@@ -18,14 +18,14 @@ To complete the survey, follow these steps:
 * **Overall Feeling** (`question3`, `number`, optional): Describe your overall feelings on a scale of 1 to 5, where 1 is "Not at all" and 5 is "Very much."
 * **Mental Health Concerns** (`question4`, `text`, optional): Share any mental health concerns or issues you're currently facing.
 * **How Do You Feel?** (`question5`, `text`, optional): Briefly describe how you're feeling at the moment.
-* **Have You Considered Self-Harm?** (`question6`, `select_one`, optional): Indicate if you've considered self-harm, with options "True," "False," or "Sometimes."
-* **Have You Talked to Someone?** (`question7`, `select_multiple`, optional): Choose all the people you've talked to about your mental health concerns, with options "True," "False," and "Prefer not to say."
+* **Have You Considered Self-Harm?** (`question6`, `select_one`, optional): Indicate if you've considered self-harm, with options "Yes," "No," or "Sometimes."
+* **Have You Talked to Someone?** (`question7`, `select_multiple`, optional): Choose all the people you've talked to about your mental health concerns, with options "Yes," "No," and "Prefer not to say."
 * **Support Level** (`question8`, `select_one`, optional): Rate how much support you have, with options "Very much," "Somewhat," and "Not at all."
 * **Support Type** (`question9`, `select_one`, optional): Choose the type of support you have, with options "Family/Friends," "Professional," and "Other."
 * **Other Support** (`question10`, `text`, optional): If you've received support from someone or something else, describe it here.
 * **Additional Information** (`question11`, `text`, optional): Provide any additional context or comments related to your mental health.
 * **Follow-up** (`question13`, `time`, optional): Choose a follow-up time for your next mental health check-in.
-* **Scheduled Check-in** (`question14`, `select_multiple`, optional): Indicate if you've scheduled a mental health check-in, with options "True," "False," and "Prefer not to say."
+* **Scheduled Check-in** (`question14`, `select_multiple`, optional): Indicate if you've scheduled a mental health check-in, with options "Yes," "No," and "Prefer not to say."
 * **Next Check-in Date** (`question15`, `date`, optional): Select a date for your next check-in, using the format MM/DD/YYYY.
 * **Next Check-in Time** (`question16`, `time`, optional): Choose a time for your next check-in.
 * **Follow-up Time** (`question17`, `time`, optional): Indicate a time for your follow-up.

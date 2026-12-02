@@ -114,8 +114,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Charges dismissed
       - Plea deal
       required: true
@@ -148,7 +148,7 @@ inputSchema:
       options:
       - Yes, sealed
       - Yes, expunged
-      - 'False'
+      - 'No'
       - Pending
       required: true
     - id: 21
@@ -164,8 +164,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       - Unknown
       required: true
     - id: 23
@@ -182,7 +182,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I certify
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: signature_date

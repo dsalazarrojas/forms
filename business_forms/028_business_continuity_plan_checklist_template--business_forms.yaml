@@ -44,8 +44,8 @@ inputSchema:
       hint: Is BC vision documented
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Progress
       required: true
     - id: 7
@@ -54,8 +54,8 @@ inputSchema:
       hint: Are goals clearly defined
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Progress
       required: true
     - id: 8
@@ -64,8 +64,8 @@ inputSchema:
       hint: Is scope documented
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Needs Revision
       required: true
     - id: 9
@@ -81,8 +81,8 @@ inputSchema:
       hint: Identified key risks
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Partial
       required: true
     - id: 11
@@ -91,8 +91,8 @@ inputSchema:
       hint: Analyzed impact of disruptions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Progress
       required: true
     - id: 12
@@ -101,8 +101,8 @@ inputSchema:
       hint: Identified critical operations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Partial
       required: true
     - id: 13
@@ -118,8 +118,8 @@ inputSchema:
       hint: Team appointed and trained
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Formation
       required: true
     - id: 15
@@ -130,7 +130,7 @@ inputSchema:
       options:
       - Yes, detailed
       - Yes, basic
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: contact_tree
@@ -140,7 +140,7 @@ inputSchema:
       options:
       - Yes, current
       - Yes, outdated
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: recovery_strategies
@@ -155,8 +155,8 @@ inputSchema:
       hint: RTO and RPO defined
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Partial
       required: true
     - id: 19
@@ -165,8 +165,8 @@ inputSchema:
       hint: Alternate work sites identified
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Planned
       required: true
     - id: 20
@@ -177,7 +177,7 @@ inputSchema:
       options:
       - Yes, comprehensive
       - Yes, partial
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: testing
@@ -194,7 +194,7 @@ inputSchema:
       options:
       - Yes, recently
       - Yes, over 1 year ago
-      - 'False'
+      - 'No'
       required: true
     - id: 23
       name: test_results_documented
@@ -202,8 +202,8 @@ inputSchema:
       hint: Findings recorded
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Partial
       required: true
     - id: 24
@@ -214,7 +214,7 @@ inputSchema:
       options:
       - Yes, comprehensive
       - Yes, basic
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: overall_status

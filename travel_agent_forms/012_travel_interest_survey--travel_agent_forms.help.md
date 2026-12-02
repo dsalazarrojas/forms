@@ -83,7 +83,7 @@ The Travel Interest Survey is designed to collect information about your travel 
 * **Most Recent Trip Location (15)** (`label`, `text`, required: false): Enter the location of your most recent trip.
 * **Most Recent Trip Type (16)** (`label`, `text`, required: false): Enter the type of your most recent trip.
 * **Have Travelled Abroad (17)** (`label`, `select_one`, required: false): Select if you've traveled abroad:
-	+ True
+	+ Yes
 	+ False
 * **Average Cost per Trip (18)** (`label`, `number`, required: false): Enter the average cost per trip.
 * **Average Length of Trip Hours (19)** (`label`, `number`, required: false): Enter the average length of trip hours.

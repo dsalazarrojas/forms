@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 - **expiration_date** (`date`, required/optional): Enter the date of the license expiration, in the format MM/DD/YY.
 - **renewal_eligibility** (`select_one`, required/optional): Select the option that indicates the applicant's eligibility for license renewal.
   * Option 1
-  * True
+  * Yes
   * False
 - **applicant_name** (`text`, required/optional): Enter the applicant's name. 
 

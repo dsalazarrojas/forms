@@ -16,8 +16,8 @@ inputSchema:
       hint: Within the last 14 days
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 3
       name: antigen_test_result
@@ -36,8 +36,8 @@ inputSchema:
       hint: Ever tested for antibodies
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: antibody_test_result

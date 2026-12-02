@@ -17,7 +17,7 @@ The purpose of this form is to gather feedback and data from internet service pr
 	+ somewhat dissatisfied
 	+ very dissatisfied
 * **Interest in Sampling** (`interest_in_sampling`, select_multiple, optional): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Trial Period Days** (`trial_period_days`, number, optional): Enter the number of days you have been participating in our sampling methods.

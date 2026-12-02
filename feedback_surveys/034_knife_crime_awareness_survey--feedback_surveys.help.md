@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 	+ Knife crime is a minor problem
 	+ Knife crime is not a problem
 * **Do you know what a knife crime is?** (`3. awareness`, `select_one`, Required): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **What are some effective prevention efforts?** (`4. prevention_efforts`, `text`, Required): Share your thoughts on effective prevention efforts related to knife crime.
@@ -29,11 +29,11 @@ To complete this form, please follow these steps:
 	+ Community engagement
 	+ Other
 * **Have you or someone you know reported a knife crime incident?** (`6. reporting`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Have you or someone you know been injured from a knife?** (`7. knife_crime_injuries`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **What can we do to make the community safer?** (`8. community_safety`, `text`, Optional): Share your thoughts on how to make the community safer.
@@ -46,7 +46,7 @@ To complete this form, please follow these steps:
 	+ Not effective
 	+ Not sure
 * **Would you like follow-up from us?** (`13. knife_crime_solutions_follow_up`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **Is there anything else about knife crime you'd like to share with us?** (`14. knife_crime_concerns_other`, `text`, Optional): Share any other concerns or thoughts about knife crime.
 * **Do you have any other concerns or solutions to knife crime?** (`15. knife_crime_solutions_other`, `text`, Optional): Share any other concerns or solutions you may have.
@@ -56,17 +56,17 @@ To complete this form, please follow these steps:
 	+ Not effective
 	+ Not sure
 * **Would you like to discuss those other solutions with us?** (`17. knife_crime_solutions_other_follow_up`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **Do you have any other concerns about knife crime?** (`18. knife_crime_other_concerns`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **If so, what are your other concerns?** (`19. knife_crime_other_concerns_other`, `text`, Optional): Share any other concerns you may have.
 * **Would you like to discuss those other concerns with us?** (`20. knife_crime_other_concerns_follow_up`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **Do you have any other solutions to knife crime?** (`21. knife_crime_other_solutions`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **If so, what are those other solutions?** (`22. knife_crime_other_solutions_other`, `text`, Optional): Share any other solutions you may have.
 * **How would you rate those other solutions?** (`23. knife_crime_other_solutions_improvement`, `select_multiple`, Optional): Please rate the effectiveness of the other solutions.
@@ -75,7 +75,7 @@ To complete this form, please follow these steps:
 	+ Not effective
 	+ Not sure
 * **Would you like to discuss those other solutions with us?** (`24. knife_crime_other_solutions_follow_up`, `select_one`, Optional): Please select the option that best answers this question.
-	+ True
+	+ Yes
 	+ False
 * **Do you have any other comments or suggestions?** (`25. knife_crime_other_comments`, `text`, Optional): Share any other comments or suggestions you may have.
 

@@ -131,7 +131,7 @@ inputSchema:
       options:
       - Yes, Complete
       - Yes, Partial
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: accessories_included
@@ -141,7 +141,7 @@ inputSchema:
       options:
       - Yes, All Included
       - Some Missing
-      - 'False'
+      - 'No'
       required: false
     - id: 18
       name: warranty_valid
@@ -149,8 +149,8 @@ inputSchema:
       hint: Still under warranty
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: false
     - id: 19
@@ -194,8 +194,8 @@ inputSchema:
       hint: Photos, receipts attached
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 24
       name: expected_refund

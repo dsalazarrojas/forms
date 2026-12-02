@@ -25,7 +25,7 @@ This form is designed to verify employment income for an individual, allowing fi
 16. **Certification Issuer** (`certification_issuer`): Enter the name of the certification issuer if applicable.
 17. **Verification Note** (`verification_note`): Enter any additional notes or comments about the verification process.
 18. **Employer Confirmation** (`employer_confirmation`): Select one of the following:
-	* True
+	* Yes
 	* False
 19. **Employee Confirmation** (`employee_confirmation`): Select one of the following:
 	* None
@@ -69,7 +69,7 @@ This form is designed to verify employment income for an individual, allowing fi
 * **Certification Issuer** (`certification_issuer`, required/optional): Enter the name of the certification issuer if applicable.
 * **Verification Note** (`verification_note`, required/optional): Enter any additional notes or comments about the verification process.
 * **Employer Confirmation** (`employer_confirmation`, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Employee Confirmation** (`employee_confirmation`, optional): Select one of the following:
 	+ None

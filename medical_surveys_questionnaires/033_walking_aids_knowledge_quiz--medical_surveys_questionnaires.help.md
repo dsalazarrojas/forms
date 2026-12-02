@@ -74,5 +74,5 @@ To complete this form, please follow these steps:
 	+ 100
 * **Staff Comments** (`16`, text, optional): Provide any additional comments or suggestions for improving staff knowledge and confidence in providing care for walking aids.
 * **Follow-up** (`17`, select multiple, optional): Select all the follow-up methods that you would use:
-	+ True
+	+ Yes
 	+ False

@@ -70,7 +70,7 @@ To complete this form, follow these steps:
   • This field is required.
 - **May we use photos/videos of the training for social media?**
   • Select one of the options:
-    + True
+    + Yes
     + False
   • This field is optional.
 - **Date**

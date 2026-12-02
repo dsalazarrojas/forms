@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Services Description** (Required, Text): Briefly describe the counseling services being offered to the client.
 * **Confidentiality Explanation** (Optional, Note): Summarize the limits of confidentiality for the client's information.
 * **Consent for Service** (Required, Select One): Select "I consent" to indicate that the client agrees to counseling.
-* **Consent for Recording** (Optional, Select One): Choose "True" or "False" to indicate whether the client consents to recording sessions.
+* **Consent for Recording** (Optional, Select One): Choose Yes or No to indicate whether the client consents to recording sessions.
 * **Emergency Contact** (Optional, Text): Enter the name and phone number of an emergency contact, if applicable.
 * **Signature Printed Name** (Required, Text): Type the client's printed name as their signature.
 * **Date Signed** (Required, Date): Enter the date of the consent.

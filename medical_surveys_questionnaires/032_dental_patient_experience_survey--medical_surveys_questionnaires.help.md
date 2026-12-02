@@ -40,7 +40,7 @@ This form is designed to collect feedback from patients on their experience with
 	+ Fair
 	+ Poor
 * **Would Recommend** (`would_recommend`, select multiple, optional): Would you recommend this practice?
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Additional Comments** (`additional_comments`, text, optional): If you have any additional comments or suggestions, please enter them here.

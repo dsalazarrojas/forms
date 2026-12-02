@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 	+ Housing support
 	+ Childcare
 ### Income Loss 
-* **Income loss due to pandemic** (`income_loss`, select_one, required/optional): Select "True" if your household has experienced income loss.
+* **Income loss due to pandemic** (`income_loss`, select_one, required/optional): Select Yes if your household has experienced income loss.
 ### Urgent Needs Description 
 * **Urgent needs description** (`urgent_needs_description`, text, required/optional): Describe any priority needs your household has.
 ### Referral Needed 

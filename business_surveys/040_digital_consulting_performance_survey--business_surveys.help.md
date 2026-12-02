@@ -24,18 +24,18 @@ This form is designed to gather feedback from clients on the digital consulting 
 	+ Other
 * **Overall, how would you rate this agency?** (Page 5): Please provide a numerical rating from 1 to 5, where 1 is the lowest and 5 is the highest.
 * **Did you find our services valuable?** (Page 6): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Do you have any further comments about our services?** (Page 7): Please provide any additional comments or suggestions.
 * **What was your favorite part about our services?** (Page 8): Please provide any information about your favorite part of our services.
 * **Section 9** (Page 9): Please provide a numerical rating from 1 to 5, where 1 is the lowest and 5 is the highest.
 * **Were our services responsive?** (Page 10): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Did you feel heard and understood?** (Page 11): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Do you have any suggestions for us?** (Page 12): Please provide any suggestions or comments about how we can improve our services.

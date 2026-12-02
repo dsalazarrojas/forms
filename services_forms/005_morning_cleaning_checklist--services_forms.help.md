@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **morning_tasks** (`morning_tasks`, text, required/optional): Enter a brief description of the task to be performed in the morning.
-* **daily_tasks** (`daily_tasks`, select_multiple, required/optional): Select "True" if the task is performed daily, and "False" if it is not.
+* **daily_tasks** (`daily_tasks`, select_multiple, required/optional): Select Yes if the task is performed daily, and No if it is not.
 * **assigned_to** (`assigned_to`, select_one, required/optional): Select the person or team assigned to perform this task.
 * **start_time** (`start_time`, time, required/optional): Enter the start time for the task.
 * **end_time** (`end_time`, time, required/optional): Enter the end time for the task.

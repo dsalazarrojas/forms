@@ -22,10 +22,10 @@ To complete this form, follow these steps:
 * **How do you find out about new games?** (question 6, select one, **Required):** Choose how you usually learn about new games from the provided options (Social media, Online, Friend, Family, Other).
 * **What is your level of engagement?** (question 7, time, **Required):** Choose a time range that best represents your level of engagement with games (e.g., 1-2 hours, 2-4 hours, etc.).
 * **How do you rate your experience with game cinematics?** (question 8, select one, **Required):** Rate your experience with game cinematics on a scale from 1 to 5.
-* **Do you want to provide further feedback?** (question 9, select one, **Optional):** If you want to provide more detailed feedback, select "True".
+* **Do you want to provide further feedback?** (question 9, select one, **Optional):** If you want to provide more detailed feedback, select Yes.
 * **How did you feel about the cutscene?** (question 10, note, **Optional):** Share any thoughts or feelings about the cutscene.
 * **How do you rate your experience with the form?** (question 11, select one, **Optional):** Rate your experience with the form on a scale from 1 to 5.
-* **Do you want to participate in further research?** (question 12, select one, **Optional):** If you want to participate in further research, select "True".
+* **Do you want to participate in further research?** (question 12, select one, **Optional):** If you want to participate in further research, select Yes.
 * **Can you tell us a story?** (question 13, text, **Optional):** Share a story about your experience with games.
 * **Is there any additional feedback?** (question 14, text, **Optional):** If you have any additional feedback or comments, use this field.
 * **Do you want to share your email?** (question 15, email, **Optional):** If you want to share your email for further communication, enter it here.

@@ -18,7 +18,7 @@ This form is used to document the discharge process of a child from a daycare pr
 *   **Reason For Discharge** (2, text, optional): Please explain why the child is being discharged.
 *   **Caregiver Contact Information** (3, note, optional): Enter the contact information for the person responsible for the child after discharge. This can include their name, email, and phone number.
 *   **Comments** (4, note, optional): Add any additional comments or notes about the child's discharge.
-*   **Discharge Signature** (5, select_one, optional): Indicate whether the child has been discharged completely (True) or not (False).
+*   **Discharge Signature** (5, select_one, optional): Indicate whether the child has been discharged completely (Yes) or not (No).
 *   **Child Name** (6, text, optional): Enter the name of the child being discharged.
 *   **Child Date of Birth** (7, date, optional): Enter the date of birth of the child being discharged.
 *   **Child Gender** (8, select_multiple, optional): Choose the gender of the child being discharged.

@@ -24,14 +24,14 @@ To complete this form, follow the steps below:
 	+ Afternoon
 	+ Evening
 * **Do you use albumin?** (`id: 6`): This field asks if you use albumin. Please select only one option:
-	+ True
+	+ Yes
 	+ False
 * **How often do you use albumin?** (`id: 7`): This field asks about how often you use albumin. Please select all that apply from the options provided:
 	+ Daily
 	+ Occasionally
 	+ Rarely
 * **Have you received education on albumin use?** (`id: 8`): This field asks about your education on albumin use. Please select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **What source did you learn about albumin use?** (`id: 9`): This field asks about where you learned about albumin use. Please select only one option:
 	+ Online

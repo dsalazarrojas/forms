@@ -16,14 +16,14 @@ To complete this form, please answer each question thoroughly and accurately. If
 * **What is your employment status?** (`employment_status`, `select_multiple`, optional): Select all that apply from the options: "Employed", "Self-employed", "Unemployed", "Retired", "Disabled".
 * **What is your source of income?** (`income_source_1`, `select_one`, optional): Select from the options: "Salary", "Self-employment", "Alimony", "Pension", "Other".
 * **What is your spouse's source of income?** (`income_source_2`, `select_one`, optional): Select from the options: "Salary", "Self-employment", "Alimony", "Pension", "Other".
-* **Do you have any assets?** (`assets`, `select_one`, optional): Answer 'True' if you have assets.
+* **Do you have any assets?** (`assets`, `select_one`, optional): Answer Yes if you have assets.
 * **What is your asset description 1?** (`asset_1`, `text`, optional): Enter a description of your first asset.
 * **What is the value of your asset 1?** (`asset_1_value`, `number`, optional): Enter the value of your first asset.
 * **What is your asset description 2?** (`asset_2`, `text`, optional): Enter a description of your second asset.
 * **What is the value of your asset 2?** (`asset_2_value`, `number`, optional): Enter the value of your second asset.
 * **Do you have any liabilities?** (`liabilities`, `select_one`, required): Answer 'True' if you have liabilities.
 * **What is your liability description 1?** (`liability_1`, `text`, optional): Enter a description of your first liability.
-* **Have you spoken with any loan providers?** (`loan_provider`, `select_one`, optional): Answer 'True' if you have spoken with a loan provider.
+* **Have you spoken with any loan providers?** (`loan_provider`, `select_one`, optional): Answer Yes if you have spoken with a loan provider.
 * **If yes, what is the name of the loan provider?** (`loan_provider_name`, `text`, optional): Enter the name of the loan provider.
 * **If yes, what is the contact person's name?** (`contact_person`, `text`, optional): Enter the contact person's name.
 * **If yes, what is the contact number?** (`contact_number`, `text`, optional): Enter the contact number.

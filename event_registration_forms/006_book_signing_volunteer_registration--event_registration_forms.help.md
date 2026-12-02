@@ -21,12 +21,12 @@ To complete this form, follow these steps:
 * **Last Name**: A text field for your last name.
 * **Email Address**: A text field for your email address; we will send event details to this email.
 * **Phone Number**: A text field for your phone number; contact number for the event.
-* **Do you have previous volunteer experience**: Select one of the options (True, False, or Some experience) to indicate your volunteer experience.
+* **Do you have previous volunteer experience**: Select one of the options (Yes, No, or Some experience) to indicate your volunteer experience.
 * **Availability for the Event**: Select multiple options (Morning Session, Afternoon Session, Evening Session, or Full Day) to indicate your availability.
 * **Preferred Volunteer Role**: Select one of the options (Registration Desk, Book Sales, Author Support, Setup and Cleanup, Crowd Management, Photography, or Flexible - Any Role) to choose your volunteer role.
 * **Languages You Speak**: Select multiple options (English, Spanish, French, German, Mandarin, or Other) to indicate your language proficiency.
 * **Any Physical Limitations**: A text field for any physical limitations you have that we should be aware of.
-* **Transportation**: Select one of the options (True, False, or Maybe) to indicate if you need transportation to the event.
+* **Transportation**: Select one of the options (Yes, No, or Maybe) to indicate if you need transportation to the event.
 * **Emergency Contact Name**: A text field for the emergency contact's name.
 * **Emergency Contact Phone**: A text field for the emergency contact's phone number.
 * **I agree to the volunteer waiver**: A text field where you must type "I agree to the volunteer agreement" to accept the terms.

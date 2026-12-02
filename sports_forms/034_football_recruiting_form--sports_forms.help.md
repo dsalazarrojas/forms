@@ -35,8 +35,8 @@ To fill out this form, follow these steps:
 ### Additional Information
 * **football_recruiting_process** (`football_recruiting_process`, text, required/optional): Enter the current football recruiting process for the player or coach.
 * **player_commitment_level** (`player_commitment_level`, select_one, required/optional): Select 'football', 'basketball', 'baseball', or 'soccer' as the player's commitment level.
-* **football_college_recruited** (`football_college_recruited`, select_one, required/optional): Select 'True' if the player has been recruited by a college, 'False' otherwise.
-* **football_high_school_recruited** (`football_high_school_recruited`, select_one, required/optional): Select 'True' if the player has been recruited by a high school, 'False' otherwise.
+* **football_college_recruited** (`football_college_recruited`, select_one, required/optional): Select Yes if the player has been recruited by a college, No otherwise.
+* **football_high_school_recruited** (`football_high_school_recruited`, select_one, required/optional): Select Yes if the player has been recruited by a high school, No otherwise.
 * **high_school_recruited_info** (`high_school_recruited_info`, text, required/optional): Enter any additional information about high school recruitment.
 * **college_recruited_info** (`college_recruited_info`, text, required/optional): Enter any additional information about college recruitment.
 * **other_recruited_info** (`other_recruited_info`, text, required/optional): Enter any additional information about other recruitment activities.
@@ -47,8 +47,8 @@ To fill out this form, follow these steps:
 * **additional_recruitment_info** (`additional_recruitment_info`, text, required/optional): Enter any further information about the coach's recruiting activities.
 * **football_recruiter_info** (`football_recruiter_info`, text, required/optional): Enter any further information about the coach's recruiting activities.
 * **player_recruitment_status** (`player_recruitment_status`, select_one, required/optional): Select 'committed', 'not committed', or 'pending' to indicate the player's recruitment status.
-* **football_college_recruited** (`football_college_recruited`, select_one, required/optional): Select 'True' if the player has been recruited by a college, 'False' otherwise.
-* **football_high_school_recruited** (`football_high_school_recruited`, select_one, required/optional): Select 'True' if the player has been recruited by a high school, 'False' otherwise.
+* **football_college_recruited** (`football_college_recruited`, select_one, required/optional): Select Yes if the player has been recruited by a college, No otherwise.
+* **football_high_school_recruited** (`football_high_school_recruited`, select_one, required/optional): Select Yes if the player has been recruited by a high school, No otherwise.
 * **recruitment_status** (`recruitment_status`, select_one, required/optional): Select 'committed', 'not committed', or 'pending' to indicate the player's recruitment status.
 
 ## Tips

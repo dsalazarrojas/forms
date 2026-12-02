@@ -25,7 +25,7 @@ To complete this form, please follow these steps:
 	+ Semi-professional
 	+ Professional
 * **Prior Exhibition Experience** (`prior_exhibitions`, `select_one`, **required**): Indicate if you have prior exhibition experience:
-	+ False
+	+ No
 	+ Yes - local
 	+ Yes - regional
 	+ Yes - national
@@ -38,7 +38,7 @@ To complete this form, please follow these steps:
 * **Artwork Description** (`artwork_description`, `text`, **required**): Describe your artwork, including its inspiration, technique, and meaning.
 * **Artwork Price or Value** (`artwork_price`, `number`, **optional**): Enter the price or value of your artwork.
 * **Is the artwork for sale** (`artwork_for_sale`, `select_one`, **optional**): Select if your artwork is for sale:
-	+ True
+	+ Yes
 	+ False
 	+ Open to offers
 * **Submission Date** (`submission_date`, `date`, **required**): Enter the date you are submitting your artwork.
@@ -50,10 +50,10 @@ To complete this form, please follow these steps:
 	+ Mixed media
 	+ Other
 * **Permission to Display Artwork** (`permission_display`, `select_one`, **required**): Indicate if you grant permission to display your artwork:
-	+ True
+	+ Yes
 	+ False
 * **Permission to Photograph for Promotion** (`permission_photograph`, `select_one`, **required**): Indicate if you grant permission to photograph your artwork for promotion:
-	+ True
+	+ Yes
 	+ False
 * **Artwork Insurance Value** (`artwork_insurance`, `number`, **optional**): Enter the insurance value of your artwork (if applicable).
 * **Special Handling or Display Requirements** (`special_handling`, `text`, **optional**): Enter any special handling or display requirements for your artwork.

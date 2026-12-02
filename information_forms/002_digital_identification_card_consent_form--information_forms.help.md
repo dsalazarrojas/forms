@@ -12,7 +12,7 @@ To complete this form, simply follow the instructions below:
 
 ## Field-by-Field Explanation
 * **User Information** (`user_info`, text, optional): This section is where you can provide additional information about yourself. Please fill in any relevant details that will help us process your identification card.
-* **Consent** (`consent`, select_one, optional): Please select 'True' to indicate that you agree to share your information with us.
+* **Consent** (`consent`, select_one, optional): Please select Yes to indicate that you agree to share your information with us.
 * **Photos** (`photos`, text, optional): Please upload any additional photos that are relevant to your identification card, if required.
 * **Details** (`details`, text, optional): This section is where you can provide any additional information about your identification card, if required.
 * **Signature** (`signature`, text, optional): Please add a digital signature to confirm your identity. This is usually your handwritten signature.

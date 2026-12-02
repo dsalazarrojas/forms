@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 * **Resume** (`resume`, note, optional): Attach your up-to-date resume as a PDF or Word document.
 * **Job Title** (`job_title`, text, required): Enter your current or desired job title.
 * **Years of Experience** (`years_of_experience`, number, optional): Enter the number of years you've worked as a Validation Engineer.
-* **Available to Move** (`available_to_move`, select_multiple, optional): Select True, False, or Maybe, depending on your availability to move for the job location.
+* **Available to Move** (`available_to_move`, select_multiple, optional): Select Yes, No, or Maybe, depending on your availability to move for the job location.
 * **Desired Salary** (`desired_salary`, number, optional): Enter your desired salary range (e.g., $60,000 - $80,000).
 * **Available Start Date** (`available_start_date`, date, optional): Select the date you are available to start work.
 * **Notice Period** (`notice_period`, number, optional): Enter the number of days or weeks you are required to give notice to your current employer.

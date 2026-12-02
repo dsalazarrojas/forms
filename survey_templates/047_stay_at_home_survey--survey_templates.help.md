@@ -24,20 +24,20 @@ This survey is designed to collect information about stay-at-home parents' exper
 	+ Traveling
 	+ Watching TV
 * **Work From Home** (`work_from_home`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Work From Home Factors** (`work_from_home_factors`, `select_multiple`, optional): If you work from home, please select all the factors that have an impact on your experience:
 	+ Flexibility
 	+ Autonomy
 	+ Flexibility to choose when to start and finish work
 * **Communication with Spouses** (`communication_with_spouses`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Communication with Children** (`communication_with_children`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Communication with Friends** (`communication_with_friends`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Work From Home Impact** (`work_from_home_impact`, `select_multiple`, required): If you work from home, please select all the positive impacts on your life:
 	+ Increased productivity
@@ -69,25 +69,25 @@ This survey is designed to collect information about stay-at-home parents' exper
 	+ Playing video games
 	+ Reading
 * **Home Structure** (`home_structure`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Household Help** (`household_help`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Home Safety** (`home_safety`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Home Organization** (`home_organization`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Home Entertainment** (`home_entertainment`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Home Financial** (`home_financial`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Social Connections** (`social_connections`, `select_one`, optional): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Stay At Home Moments Statement** (`stay_at_home_moments_statement`, `text`, optional): Please describe your experience of staying at home in a few sentences.
 * **Stay At Home Survey Conclusion** (`stay_at_home_survey_conclusion`, `text`, optional): Please share any final thoughts or conclusions you have after completing this survey.

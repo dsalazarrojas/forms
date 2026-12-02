@@ -76,5 +76,5 @@ The CAHPS Health Plan Survey for Child Medicaid 5.0 is a tool for gathering feed
 	+ Very Likely
 * **Please share any specific praise or concerns regarding the child's health plan** (14, text, optional): If you have any specific praise or concerns about the plan, please share them here.
 * **I consent to my feedback being used for plan improvement** (15, select_one, required): Check the box to indicate that you consent to your feedback being used for plan improvement as:
-	+ True
+	+ Yes
 	+ False

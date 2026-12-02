@@ -25,10 +25,10 @@ To complete this form, please follow these steps:
 	+ Heart Conditions
 	+ Other (please specify)
 * **Medication Use** (`medication_use`, select_multiple, optional): Indicate whether you use any medications. Options:
-	+ True
+	+ Yes
 	+ False
 * **Allergies** (`allergies`, select_multiple, optional): Check any allergies you have. Options:
-	+ True
+	+ Yes
 	+ False
 * **Preferred Time** (`preferred_time`, time, optional): Select your preferred appointment time.
 * **Medical Provider** (`medical_provider`, text, optional): Enter your medical provider's name and contact information.

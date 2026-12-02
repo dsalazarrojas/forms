@@ -29,25 +29,25 @@ To complete this form, please follow these steps:
 * **Time of Workshop** (time_workshop, time, required/optional): This field is used to gather the time of the workshop. Please enter the time of the workshop.
 
 ### 7. Consent (consent)
-* **Consent** (consent, select_one, required/optional): This field is used to confirm your consent to participate in the workshop. Please select "True" to confirm your consent.
+* **Consent** (consent, select_one, required/optional): This field is used to confirm your consent to participate in the workshop. Please select Yes to confirm your consent.
 
 ### 8. Additional Notes (notes)
 * **Additional Notes** (notes, note, required/optional): This field is used to gather any additional information you would like to share with the workshop organizers. Please enter any additional notes or comments.
 
 ### 9. Confirm Consent (consent_confirmation)
-* **Confirm Consent** (consent_confirmation, select_one, required/optional): This field is used to confirm your consent to participate in the workshop. Please select "True" to confirm your consent.
+* **Confirm Consent** (consent_confirmation, select_one, required/optional): This field is used to confirm your consent to participate in the workshop. Please select Yes to confirm your consent.
 
 ### 10. Confirm Email (email_confirmation)
-* **Confirm Email** (email_confirmation, select_one, required/optional): This field is used to confirm your email address. Please select "True" to confirm your email address.
+* **Confirm Email** (email_confirmation, select_one, required/optional): This field is used to confirm your email address. Please select Yes to confirm your email address.
 
 ### 11. Confirm Phone (phone_confirmation)
-* **Confirm Phone** (phone_confirmation, select_one, required/optional): This field is used to confirm your phone number. Please select "True" to confirm your phone number.
+* **Confirm Phone** (phone_confirmation, select_one, required/optional): This field is used to confirm your phone number. Please select Yes to confirm your phone number.
 
 ### 12. Confirm Workshop Date (date_confirmation)
-* **Confirm Workshop Date** (date_confirmation, select_one, required/optional): This field is used to confirm the workshop date. Please select "True" to confirm the workshop date.
+* **Confirm Workshop Date** (date_confirmation, select_one, required/optional): This field is used to confirm the workshop date. Please select Yes to confirm the workshop date.
 
 ### 13. Confirm Workshop Time (time_confirmation)
-* **Confirm Workshop Time** (time_confirmation, select_one, required/optional): This field is used to confirm the workshop time. Please select "True" to confirm the workshop time.
+* **Confirm Workshop Time** (time_confirmation, select_one, required/optional): This field is used to confirm the workshop time. Please select Yes to confirm the workshop time.
 
 ### 14. Email Address (email_address)
 * **Email Address** (email_address, text, required/optional): This field is used to gather your email address. Please enter your correct email address.

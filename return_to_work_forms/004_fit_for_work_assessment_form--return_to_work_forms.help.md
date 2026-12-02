@@ -25,7 +25,7 @@ To complete this form, please follow these steps:
 - **Medical Report**: Please describe your medical condition and any related details.
   (Text input, required)
 - **Do you feel ready to return to work?**: Indicate whether you feel ready to return to work or not.
-  (Radio input, options: True, False, required)
+  (Radio input, options: Yes, No, required)
 - **Contact Information**: Please provide your contact information for follow-up purposes.
   (Email input, required)
 - **When do you plan to return to work?**: Enter the date you plan to return to work.

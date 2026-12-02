@@ -74,7 +74,7 @@ To complete this form, please answer each section carefully and thoroughly. If y
 * **Medical Procedures** (`medical_procedures`, text, optional): List any medical procedures the student may have undergone.
 ### Page 19: Consent Signed
 * **Consent Signed** (`consent_signed`, select multiple, optional): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Partially Signed
 

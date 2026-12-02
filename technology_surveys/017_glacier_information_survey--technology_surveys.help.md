@@ -27,6 +27,6 @@ To complete this form, follow these steps:
 * **Slope** (`glacial_slope`, select_one, required: false): Select the slope of the glacier from the available options: 5, 10, 20, 25, 30, 40, or 50.
 * **Orientation** (`glacial_orientation`, select_multiple, required: false): Select the orientation of the glacier from the available options: North, South, East, West, or Flat.
 * **Color** (`glacial_color`, select_one, required: false): Select the color of the glacier from the available options: Blue, White, Brown, Black, or Green.
-* **Terminus** (`glacial_terminus`, select_one, required: false): Select whether the glacier has a terminus or not from the available options: True, False, Unknown, or None.
+* **Terminus** (`glacial_terminus`, select_one, required: false): Select whether the glacier has a terminus or not from the available options: Yes, No, Unknown, or None.
 * **Comments** (`glacial_comments`, text, required: false): Enter any additional comments or notes about the glacier.
 * **Researcher Information** (`researcher_information`, note, required: false): Enter any information about the researcher who collected this data or their affiliation.

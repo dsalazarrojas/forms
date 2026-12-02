@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Feedback on Performance** (`feedback_on_performance`, text, required/optional): Provide specific feedback on the coordinator's performance, including strengths and weaknesses.
 * **Feedback on Communication** (`feedback_on_communication`, text, required/optional): Comment on the coordinator's communication skills, including their ability to communicate clearly and effectively.
 * **Feedback on Professionalism** (`feedback_on_professionalism`, text, required/optional): Evaluate the coordinator's professionalism, including their ability to maintain confidentiality and follow procedures.
-* **Continuous Improvement** (`continuous_improvement`, select multiple, required/optional): Indicate areas where the coordinator needs to improve, with options for "True," "False," and "Unsure."
+* **Continuous Improvement** (`continuous_improvement`, select multiple, required/optional): Indicate areas where the coordinator needs to improve, with options for "Yes," "No," and "Unsure."
 * **Coordinator Suggestions** (`coordinator_suggestions`, text, required/optional): Provide additional feedback or suggestions for the coordinator's growth and improvement.
 * **Feedback To** (`feedback_to`, text, required/optional): Direct your feedback to the coordinator, manager, or supervisor, as appropriate.
 * **Manager Suggestions** (`manager_suggestions`, text, required/optional): Provide feedback or suggestions for the manager's growth and improvement.

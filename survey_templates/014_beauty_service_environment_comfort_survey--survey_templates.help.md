@@ -34,7 +34,7 @@ To complete this form, simply answer each question honestly, selecting the best 
 	+ Poor
 	+ Did not use
 * **Did you observe proper tool sanitization practices?** (tool_sanitization_perception): Select the option that best describes your experience with the tool sanitization:
-	+ True
+	+ Yes
 	+ I believe so
 	+ False
 	+ I did not notice
@@ -51,7 +51,7 @@ To complete this form, simply answer each question honestly, selecting the best 
 	+ N/A
 * **How friendly was the staff during your visit?** (staff_friendliness): Rate your experience with the staff friendliness, using the 1-5 scale.
 * **Did the staff present a professional appearance?** (professional_appearance): Select the option that best describes your experience with the staff appearance:
-	+ True
+	+ Yes
 	+ Somewhat
 	+ False
 * **Any suggestions to make our environment more comfortable?** (suggestion_for_environment): Share any suggestions or comments you have to improve our environment.

@@ -17,7 +17,7 @@ The scale assessment survey is designed to gather data on customer satisfaction,
   - Poor
 * **Recommendation** (`2`, `select_multiple`, optional): 
   Indicate if you would recommend this product or service to others. Select from: 
-  - 'True' 
+  - Yes
   - 'False'
 * **Quality Rating** (`3`, `number`, optional): 
   Rate the quality of our product or service on a scale of 1-10.

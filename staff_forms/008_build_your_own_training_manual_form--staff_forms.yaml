@@ -119,8 +119,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: index_included
@@ -128,8 +128,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: glossary_included
@@ -137,8 +137,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: formatting_preferences
@@ -178,7 +178,7 @@ inputSchema:
       - Yes, many
       - Yes, some
       - Minimal
-      - 'False'
+      - 'No'
       required: false
     - id: 21
       name: deadline
@@ -203,7 +203,7 @@ inputSchema:
       - Yes, by manager
       - Yes, by compliance
       - Yes, by legal
-      - 'False'
+      - 'No'
       required: false
     - id: 24
       name: distribution_method

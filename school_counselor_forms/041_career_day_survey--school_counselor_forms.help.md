@@ -16,6 +16,6 @@ The Career Day Survey is a form designed to gather feedback from students who pa
 * **Usefulness rating** (Usefulness rating, select_one, required): Choose one of the options (Very useful, Somewhat useful, Neutral, Not useful) that best describes your experience with the Career Day event.
 * **Topics of interest** (Topics of interest, select_multiple, optional): Select all the career areas that interested you the most after the event. You can choose more than one option.
 * **Suggest improvements** (Suggest improvements, text, optional): If you have any suggestions for improving future Career Day events, please mention them here.
-* **Would attend again** (Would attend again, select_one, optional): Choose one of the options (True, False, Maybe) that indicates your intent to participate in similar events in the future.
-* **Interest in follow up** (Interest in follow up, select_one, optional): Choose one of the options (True, False) that indicates your interest in receiving guidance from the school counselors.
+* **Would attend again** (Would attend again, select_one, optional): Choose one of the options (Yes, No, Maybe) that indicates your intent to participate in similar events in the future.
+* **Interest in follow up** (Interest in follow up, select_one, optional): Choose one of the options (Yes, No) that indicates your interest in receiving guidance from the school counselors.
 * **Additional comments** (Additional comments, text, optional): If you have any further comments or suggestions, please mention them here.

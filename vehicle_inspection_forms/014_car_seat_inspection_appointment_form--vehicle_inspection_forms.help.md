@@ -30,7 +30,7 @@ The Car Seat Inspection Appointment Form is designed to gather information from 
 * **Appointment Location Preference** (`appointment_location`, select_one, required): Choose a preferred location for the appointment (Our Facility, Your Home, Your Vehicle Location, Mobile Service, or Online Consultation).
 * **Appointment Address (if applicable)** (`appointment_address`, text, optional): Enter the address where the appointment will take place (if it's not at our facility).
 * **Specific Concerns or Questions** (`concerns_questions`, text, optional): Enter any specific concerns or questions you may have.
-* **Has this Car Seat Been Inspected Before?** (`previous_inspection`, select_one, optional): If the car seat has been inspected before, choose 'True'. Otherwise, choose 'False' or 'Not Sure'.
+* **Has this Car Seat Been Inspected Before?** (`previous_inspection`, select_one, optional): If the car seat has been inspected before, choose Yes. Otherwise, choose No or 'Not Sure'.
 * **Any Current Issues with the Car Seat?** (`seat_issues`, text, optional): Enter any current issues with the car seat.
 * **Assistance Needed** (`assistance_needed`, select_multiple, optional): Select all that apply for assistance needed (Installation Help, Correct Harness Adjustment, Recline Angle Check, Seat Positioning, Replacement Recommendations, Vehicle Safety Assessment).
 * **Parent Availability** (`parent_availability`, text, optional): Enter the days and times you are available for the appointment.

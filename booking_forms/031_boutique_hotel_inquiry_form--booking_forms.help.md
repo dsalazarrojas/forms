@@ -26,5 +26,5 @@ To complete the form, follow these steps:
 * **Services you are interested in** (`services_interest`, select_multiple, optional): Select all that apply from the list of services.
 * **How would you prefer us to contact you?** (`contact_pref`, select_one, required): Choose how you would like us to contact you (email, phone call, or WhatsApp).
 * **Services you are interested in** (`services_interest`, select_multiple, optional): Select all that apply from the list of services.
-* **Would you like to receive our exclusive travel updates?** (`signup_confirm`, select_one, optional): Select "True" if you want to receive our newsletter updates.
+* **Would you like to receive our exclusive travel updates?** (`signup_confirm`, select_one, optional): Select Yes if you want to receive our newsletter updates.
 * **Date of Inquiry** (`inquiry_dt`, date, required): This field is automatically populated and cannot be edited.

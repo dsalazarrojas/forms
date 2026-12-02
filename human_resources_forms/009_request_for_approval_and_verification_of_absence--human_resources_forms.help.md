@@ -20,7 +20,7 @@ This form is for submitting a request for approval and verification of an employ
 * **Manager Approval** (`manager_approval`, select_one, required): Choose between "Approval" or "Deny" to indicate the manager's decision.
 * **Comments** (`comments`, text, optional): Provide additional comments or context for the manager's decision.
 * **Approval Date** (`approval_date`, date, optional): This field is not typically required, but if you want to specify the date the approval was given, you can fill it out.
-* **Employee Confirmation** (`employee_confirmation`, select_one, optional): Mark as "True" if the employee has confirmed their absence, or "False" if they haven't.
+* **Employee Confirmation** (`employee_confirmation`, select_one, optional): Mark as Yes if the employee has confirmed their absence, or No if they haven't.
 * **Manager Comments** (`manager_comments`, text, optional): If the manager has additional comments, they can be provided here.
 
 ## Tips

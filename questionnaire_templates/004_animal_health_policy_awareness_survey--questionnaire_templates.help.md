@@ -14,7 +14,7 @@ To complete this form accurately, please review each question and choose the app
 * **Familiarity level**: Rate your familiarity with existing animal health policies. This will help us understand your level of understanding and experience.
 	+ Options: Very familiar, Somewhat familiar, Not very familiar, Not familiar at all
 * **Have you received formal training on policies?**: Indicate if you have received formal training on animal health policies.
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Policy clarity rating**: Rate how clear the written policies are. This will help us understand your experience with policy clarity.
 	+ Options: Very clear, Clear, Somewhat unclear, Very unclear
 * **Examples of policy applicability challenges**: Describe any situations where the policy applicability was unclear to you. This is optional and will help us understand where policies may need improvement.
@@ -24,4 +24,4 @@ To complete this form accurately, please review each question and choose the app
 * **Contact for follow-up**: If you are willing to be contacted for further discussion or clarification, please provide your email address. This is optional.
 	+ Type: email
 * **Consent to share responses**: Allow us to share your aggregated and anonymized responses with other stakeholders. This will help us improve the policies and training materials.
-	+ Options: 'True', 'False'
+	+ Options: Yes, No

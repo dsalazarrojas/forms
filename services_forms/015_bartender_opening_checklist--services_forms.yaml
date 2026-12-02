@@ -42,8 +42,8 @@ inputSchema:
       hint: Security alarm turned off
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 6
@@ -52,8 +52,8 @@ inputSchema:
       hint: All bar areas lit
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: equipment_powered_on
@@ -63,7 +63,7 @@ inputSchema:
       options:
       - Yes, all on
       - Some issues
-      - 'False'
+      - 'No'
       required: true
     - id: 8
       name: refrigerators_checked
@@ -123,7 +123,7 @@ inputSchema:
       options:
       - Yes, all ready
       - Partially prepared
-      - 'False'
+      - 'No'
       required: true
     - id: 14
       name: mixers_stocked
@@ -161,7 +161,7 @@ inputSchema:
       hint: All surfaces wiped
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Needs cleaning
       required: true
     - id: 18
@@ -170,7 +170,7 @@ inputSchema:
       hint: Seating properly positioned
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Needs adjustment
       required: true
     - id: 19
@@ -179,7 +179,7 @@ inputSchema:
       hint: Bar area swept and mopped
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Needs cleaning
       required: true
     - id: 20
@@ -218,7 +218,7 @@ inputSchema:
       hint: Drink menus clean and present
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Need to print
       - Not applicable
       required: true
@@ -228,8 +228,8 @@ inputSchema:
       hint: Background music set
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 25
@@ -248,8 +248,8 @@ inputSchema:
       hint: Bar ready for service
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: issues_found

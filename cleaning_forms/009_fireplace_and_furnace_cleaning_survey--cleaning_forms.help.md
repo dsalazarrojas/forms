@@ -26,11 +26,11 @@ To complete this form, simply fill in the required fields and submit your answer
 	+ Service Rep 2
 	+ Other (please specify in the `comments` field)
 * **Will Book (will_book)** (`select_one`, required: `false`): Please indicate if you would be interested in booking another service:
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Will Recommend (will_recommend)** (`select_one`, required: `false`): Please indicate if you would recommend this service to a friend:
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 

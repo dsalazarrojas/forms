@@ -16,8 +16,8 @@ To complete this form, follow these steps:
 6. In the **Feedback** field, provide any thoughts or comments about your experience.
 7. Share any **Suggestions** for how we could improve our virtual events.
 8. Select how **Satisfied** you were with the event from the options: **Very Satisfied**, **Somewhat Satisfied**, **Somewhat Dissatisfied**, or **Very Dissatisfied**.
-9. Choose whether you would **Recommend** our virtual events to others from the options: **True** or **False**.
-10. Select whether you would like for us to **Follow-up** with you with further information from the options: **True** or **False**.
+9. Choose whether you would **Recommend** our virtual events to others from the options: **Yes** or **No**.
+10. Select whether you would like for us to **Follow-up** with you with further information from the options: **Yes** or **No**.
 11. Enter your **Email** address so we can get in touch with you.
 12. Enter your **Phone number** so we can contact you if needed.
 

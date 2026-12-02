@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
 * **Safety Equipment** (`safety_equipment`, number, Optional): If you have safety equipment, please specify the number of each type of equipment you have.
 
 ### Reporting Injuries
-* **Reporting Injuries** (`reporting_injuries`, select_one, Optional): Please answer 'True' if you've reported any injuries that occurred in the workplace, 'False' otherwise.
+* **Reporting Injuries** (`reporting_injuries`, select_one, Optional): Please answer Yes if you've reported any injuries that occurred in the workplace, No otherwise.
 
 ### Safety Standards
 * **Safety Standards** (`safety_standards`, text, Optional): Describe your workplace's safety standards and procedures.
@@ -40,7 +40,7 @@ To complete this form, please follow these steps:
 
 ### Workplace Inspection
 * **Workplace Inspection** (`workplace_inspection`, select_multiple, Optional): Choose all the areas of the workplace that you've inspected recently:
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 Note: If you have any questions or concerns, please don't hesitate to reach out to your supervisor or HR representative for guidance.

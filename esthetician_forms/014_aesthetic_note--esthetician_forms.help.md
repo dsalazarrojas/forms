@@ -34,11 +34,11 @@ To complete this form, follow these steps:
 * **Recommendations and Follow-up**: A note section for any recommendations or follow-up instructions. This is an optional field.
 * **Home Care Instructions**: Provide instructions for the client to follow at home. This is a required field.
 * **Products Recommended to Take Home**: List any products recommended for the client to purchase. This is an optional field.
-* **Follow-up Treatment Scheduled**: Indicate if a follow-up treatment is scheduled. Select the most accurate option (e.g., True, False, To be scheduled). This is a required field.
+* **Follow-up Treatment Scheduled**: Indicate if a follow-up treatment is scheduled. Select the most accurate option (e.g., Yes, No, To be scheduled). This is a required field.
 * **Next Appointment Date**: Enter the date of the next scheduled appointment. This is an optional field.
 * **Treatment Frequency Recommendation**: Provide a recommendation for the frequency of future treatments. This is an optional field.
 * **Contraindications**: A note section for any contraindications that may affect future treatments. This is an optional field.
-* **Contraindications Present**: Indicate if there are any contraindications. Select the most accurate option (e.g., True, False, Uncertain). This is a required field.
+* **Contraindications Present**: Indicate if there are any contraindications. Select the most accurate option (e.g., Yes, No, Uncertain). This is a required field.
 * **Contraindication Details**: If yes, please specify the contraindications. This is an optional field.
 * **Electronic Signature of the Performing Esthetician**: Enter the electronic signature of the performing esthetician. This is a required field.
 

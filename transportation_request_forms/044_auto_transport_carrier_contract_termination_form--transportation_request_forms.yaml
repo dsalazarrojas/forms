@@ -77,8 +77,8 @@ inputSchema:
       hint: Are there active shipments?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: pending_load_ids
@@ -110,8 +110,8 @@ inputSchema:
       hint: Has the required notice period been met?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: authorized_rep

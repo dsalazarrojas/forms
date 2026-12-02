@@ -24,8 +24,8 @@ To complete this form, please follow these steps:
 * **Training Needs Details (Note)** (`training_needs_details`, Note, Optional): Provide more details about your training needs.
 * **Training Needs Level (Select)** (`training_needs_level`, Select, Optional, [Beginner, Intermediate, Advanced]): Select your level of experience in social media and training.
 * **Training Needs Areas (Select Multiple)** (`training_needs_areas`, Select Multiple, Optional, [Social Media, Content Creation, Analytics]): Select the areas of social media you're interested in learning more about.
-* **Has Agenda (Select)** (`has_agenda`, Select, Optional, [True, False]): Let us know if you have an agenda or plan in place for the training session.
-* **Has Objectives (Select)** (`has_objectives`, Select, Optional, [True, False]): Confirm if you have specific objectives for the training session.
+* **Has Agenda (Select)** (`has_agenda`, Select, Optional, [Yes, No]): Let us know if you have an agenda or plan in place for the training session.
+* **Has Objectives (Select)** (`has_objectives`, Select, Optional, [Yes, No]): Confirm if you have specific objectives for the training session.
 
 ## Tips
 

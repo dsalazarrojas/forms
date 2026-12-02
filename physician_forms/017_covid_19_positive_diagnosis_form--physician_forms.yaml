@@ -46,8 +46,8 @@ inputSchema:
       hint: Was hospitalization required
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: treating_physician
@@ -76,8 +76,8 @@ inputSchema:
       hint: Has the employer been informed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: notes

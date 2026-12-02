@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 
 ### 4. healthy_eating (<code>healthy_eating</code>, <type>select_one</type>): 
   - Select one option that best describes your eating habits.
-    * True
+    * Yes
     * False
 
 ### 5. mental_mood (<code>mental_mood</code>, <type>select_one</type>): 
@@ -55,7 +55,7 @@ To complete this form, follow these steps:
 
 ### 8. social_connections (<code>social_connections</code>, <type>select_one</type>): 
   - Select one option that best describes your social connections.
-    * True
+    * Yes
     * False
 
 ### 9. mental_awareness (<code>mental_awareness</code>, <type>number</type>): 

@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 
 * **Building Assessment** (`building_assessment`, `text`, optional): This is an open-ended field where you can provide a general assessment of the building's overall condition.
 * **Safety Features** (`safety_features`, `select_multiple`, optional): Select all safety features that are present in the building, such as emergency exit signs, fire suppression systems, and fire sprinkler systems.
-* **Compliance Check** (`compliance_check`, `select_one`, optional): Check if the building complies with safety regulations. Select "True" if it does, "False" if it does not, or "Unknown" if you are unsure.
+* **Compliance Check** (`compliance_check`, `select_one`, optional): Check if the building complies with safety regulations. Select Yes if it does, No if it does not, or "Unknown" if you are unsure.
 * **Building Condition** (`building_condition`, `select_multiple`, optional): Select the building's overall condition, such as Excellent, Good, Fair, or Poor.
 * **Safety Equipment** (`safety_equipment`, `select_multiple`, optional): Select all safety equipment that is present in the building, such as fire extinguishers, fire alarms, and fire exit signs.
 * **Exit Signs** (`exit_signs`, `select_one`, optional): Check if exit signs are present in the building.

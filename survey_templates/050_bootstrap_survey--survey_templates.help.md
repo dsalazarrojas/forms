@@ -43,7 +43,7 @@ This survey is designed to gather your opinions and experiences about our websit
         +   Yes, easily
         +   Yes, with effort
         +   Partially
-        +   False
+        +   No
         +   Did not search
     *   **Page Loading Speed** (`page_loading_speed`, select_one, Required): Rate how fast our site loads.
         +   Very fast

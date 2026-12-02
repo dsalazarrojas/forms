@@ -20,7 +20,7 @@ To complete this form, simply follow these steps:
 ### **question_1** (3)
 * **question_1** (`Do you have a data governance strategy in place?`, `select_one`, required: false): 
   * This question is asking about the existence of a data governance strategy within your organization.
-  * Select one of the following options: "True", "False", "Partially".
+  * Select one of the following options: Yes, No, "Partially".
 
 ### **question_2** (4)
 * **question_2** (`What types of data is your organization responsible for governing?`, `select_multiple`, required: false): 

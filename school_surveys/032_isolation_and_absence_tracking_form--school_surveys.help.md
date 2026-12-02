@@ -27,6 +27,6 @@ To complete this form, follow these steps:
 * **phone** (phone, optional): If you need to reach out to the student, enter their phone number.
 * **select_multiple** (select multiple, optional): Select all applicable reasons for the student's isolation or absence.
 * **select_one** (select one, optional): Select the primary reason for the student's isolation or absence.
-* **is_absence** (is absence, optional): Mark "True" if this is a case of absence; otherwise, mark "False".
+* **is_absence** (is absence, optional): Mark Yes if this is a case of absence; otherwise, mark No.
 * **start_time_24hr** (start time 24hr, optional): Enter the start time in 24-hour format.
 * **end_time_24hr** (end time 24hr, optional): Enter the end time in 24-hour format.

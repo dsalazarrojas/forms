@@ -37,7 +37,7 @@ This form is designed to gather information from individuals who want to grant p
 *   **Media Outlet** (Media Outlet, select_one, required): The name of the media outlet that will broadcast your event.
 *   **Consent Date** (Consent Date, date, required): The date you grant permission for the broadcasting.
 *   **Broadcasting Details** (Broadcasting Details, text, optional): Provide a brief description of the broadcasting details if needed.
-*   **Photo, Video, Audio Permission** (Photo, Video, Audio Permission, select_multiple, required): Select the options you allow for photo, video, or audio recording. The options are True, False, and Undecided.
+*   **Photo, Video, Audio Permission** (Photo, Video, Audio Permission, select_multiple, required): Select the options you allow for photo, video, or audio recording. The options are Yes, No, and Undecided.
 *   **Additional Comments** (Additional Comments, text, optional): Add any additional comments or questions you may have.
 
 ## Tips

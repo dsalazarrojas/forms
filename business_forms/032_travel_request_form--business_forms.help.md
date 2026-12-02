@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 * **Return Date (Required: False)** (`return_date`, Date): The date the employee is expected to return.
 * **Return Travel Duration (Required: False)** (`return_travel_duration`, Number): The number of days the return travel will last.
 * **Business Trip (Required: False)** (`business_trip`, Select One): Check if the trip is for business purposes.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Meeting Details (Required: False)** (`meeting_details`, Text): Provide any additional information about meetings during the trip.
 * **Meeting Time (Required: False)** (`meeting_time`, Text): Provide any additional information about meeting times.
 

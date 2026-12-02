@@ -40,12 +40,12 @@ The CMMC Level 2 Resource Request Form is used to gather information from organi
 * **Do You Handle FCI** (`fci_handled`, `select_one`, required): Select one of the following:
   + Yes regularly
   + Yes occasionally
-  + False
+  + No
   + Unsure
 * **Do You Handle CDI** (`cdi_handled`, `select_one`, required): Select one of the following:
   + Yes regularly
   + Yes occasionally
-  + False
+  + No
   + Unsure
 * **Current Security Controls** (`current_controls`, `select_multiple`, required): Select all implemented controls:
   + Access Control

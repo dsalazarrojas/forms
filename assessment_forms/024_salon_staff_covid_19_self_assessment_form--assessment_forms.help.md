@@ -6,7 +6,7 @@ The Salon Staff COVID 19 Self-Assessment Form is a tool designed to help salon s
 To complete this form, follow these steps:
 
 1. Answer each question honestly and accurately, considering the current state of your health.
-2. Choose the correct options for each question, selecting 'True' or 'False' for symptoms or close contact, and providing a brief description for text fields.
+2. Choose the correct options for each question, selecting Yes or No for symptoms or close contact, and providing a brief description for text fields.
 3. Fill out all required fields. Note that all fields are currently optional, but completing them will help provide more comprehensive information.
 4. Enter the current date and time using the date field.
 5. Submit the form.

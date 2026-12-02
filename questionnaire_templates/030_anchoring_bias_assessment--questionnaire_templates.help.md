@@ -23,6 +23,6 @@ This form is designed to help assess your ability to recognize and manage anchor
 * **What would be your counter-offer?** (`your_counter_offer`, `number`, required): Estimate the counter-offer based on the anchor value. Enter a numerical value.
 * **Briefly describe your reasoning for this counter-offer** (`reasoning_for_estimate_2`, `text`, required): Provide a brief description of your reasoning for the counter-offer.
 * **-- Demographics --** (`section_demographics`, `note`, required): This is a brief introduction to the demographics section.
-* **Are you familiar with cognitive biases?** (`familiar_with_cognitive_biases`, `select_one`, required): Answer with one of the following options: True, False, or Somewhat.
+* **Are you familiar with cognitive biases?** (`familiar_with_cognitive_biases`, `select_one`, required): Answer with one of the following options: Yes, No, or Somewhat.
 * **Your Professional Background** (`professional_background`, `select_one`, required): Select one of the following options: Finance, Education, Healthcare, Tech, or Other.
 * **Feedback on these assessment scenarios** (`feedback_on_assessment_scenarios`, `text`, required): Provide any feedback on the assessment scenarios.

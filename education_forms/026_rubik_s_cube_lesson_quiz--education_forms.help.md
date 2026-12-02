@@ -17,11 +17,11 @@ To complete this form, follow these steps:
 * **Learner Feedback (3)**: Share your thoughts, comments, or feedback about the lesson:
 	+ Type: note, required: false
 * **Rubik's Cube Lesson Quiz Results (4)**: Select all that apply:
-	+ Options: True, False
+	+ Options: Yes, No
 * **Rubik's Cube Lesson Quiz Results 2 (5)**: Select all that apply:
 	+ Options: Very Good, Good, Fair, Poor
 * **Rubik's Cube Lesson Quiz Results 3 (6)**: Select all that apply:
-	+ Options: True, False
+	+ Options: Yes, No
 * **Rubik's Cube Lesson Quiz Results 4 (7)**: Select all that apply:
 	+ Options: 2, 3, 1, 4
 * **Rubik's Cube Lesson Quiz Results 5 (8)**: Select all that apply:

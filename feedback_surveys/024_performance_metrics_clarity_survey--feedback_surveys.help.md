@@ -11,7 +11,7 @@ Each field in the form is designed to gather specific information from the user.
 To complete this form, follow these steps:
 
 1. Answer the text fields (1, 3, 4, 8, 9, 10, 11) with a brief description or response. These fields are used to gather more detailed information about your thoughts and opinions.
-2. For the select fields (2, 5, 7), choose one of the provided options (Very clear, Somewhat clear, Not clear at all, True, False, Not make an impact, Somewhat make an impact, Make a significant impact).
+2. For the select fields (2, 5, 7), choose one of the provided options (Very clear, Somewhat clear, Not clear at all, Yes, No, Not make an impact, Somewhat make an impact, Make a significant impact).
 3. Review your responses carefully before submitting the form.
 
 ## Field-by-Field Explanation

@@ -21,7 +21,7 @@ This form is designed to collect information from clients prior to facial treatm
 	+ Large Pores
 * **List the skincare products you currently use at home** (`current_skincare`, text, optional): Please describe the skincare products you use daily.
 * **Do you wear sunscreen daily?** (`sunscreen_use`, select_one, required): 
-	+ True
+	+ Yes
 	+ False
 * **Average daily water intake** (`water_intake`, select_one, optional): Select your average daily water consumption:
 	+ 0-2 glasses
@@ -29,15 +29,15 @@ This form is designed to collect information from clients prior to facial treatm
 	+ 6 or more glasses
 * **Medical History** (`section_medical`, note, optional): This is a brief description of your medical history, up to 255 characters.
 * **Do you have a history of cold sores?** (`cold_sores`, select_one, optional): 
-	+ True
+	+ Yes
 	+ False
 * **Have you ever had a reaction to a skincare product or treatment?** (`previous_reactions`, text, optional): If yes, please provide a brief description.
 * **Are you currently pregnant or trying to conceive?** (`pregnancy_status`, select_one, optional): 
-	+ True
+	+ Yes
 	+ False
 * **Treatment Consent** (`section_consent`, note, optional): This is a brief description of your consent for treatment, up to 255 characters.
 * **I understand that minor discomfort may occur during manual extractions** (`extraction_acknowledgment`, select_one, required): 
-	+ True
+	+ Yes
 	+ I understand
 * **Signature - Type Full Name** (`signature`, text, required): Please sign your full name as it appears on your government-issued ID.
 

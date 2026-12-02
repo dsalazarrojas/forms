@@ -26,7 +26,7 @@ This form is designed to collect information about pet owners' current methods o
 * **How interested are you in exploring new payment options?** (`pet_healthcare_financing_interest_survey_5`, select_one, required: false)
     This field asks you to choose how interested you are in exploring new payment options. Options include Very interested, Somewhat interested, Not very interested, and Not at all interested.
 * **Are you currently using any new or alternative methods to pay for your pet healthcare services?** (`pet_healthcare_financing_interest_survey_6`, select_multiple, required: true)
-    This field asks you to indicate if you are currently using any new or alternative methods to pay for your pet's healthcare services. Options include True, False, and Unsure.
+    This field asks you to indicate if you are currently using any new or alternative methods to pay for your pet's healthcare services. Options include Yes, No, and Unsure.
 * **What new or alternative payment options would you be interested in learning about?** (`pet_healthcare_financing_interest_survey_7`, text, required: false)
     This field is a text field where you can type any new or alternative payment options you would be interested in learning about.
 * **Do you have any other comments or suggestions regarding our payment options?** (`pet_healthcare_financing_interest_survey_8`, note, required: false)

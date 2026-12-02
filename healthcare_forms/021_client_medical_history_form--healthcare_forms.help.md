@@ -29,7 +29,7 @@ The Client Medical History Form is a comprehensive tool designed to collect deta
 	+ Occasional
 	+ Moderate
 	+ Frequent
-* **Do you use any recreational drugs?** (`recreational_drug_use`, `select_one`, optional): Select 'True' if you use recreational drugs, and 'False' otherwise.
+* **Do you use any recreational drugs?** (`recreational_drug_use`, `select_one`, optional): Select Yes if you use recreational drugs, and No otherwise.
 * **How often do you exercise?** (`exercise_frequency`, `select_one`, optional): Select how often you exercise:
 	+ Daily
 	+ 2-3 times a week

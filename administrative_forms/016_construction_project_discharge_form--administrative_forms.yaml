@@ -30,8 +30,8 @@ inputSchema:
       hint: Has final inspection been completed and passed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: outstanding_items
@@ -53,6 +53,6 @@ inputSchema:
       hint: Confirm that handover documents were provided
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

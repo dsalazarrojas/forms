@@ -10,8 +10,8 @@ To fill out this form accurately and effectively, follow these steps:
 2.  Ensure the **Date of Service** reflects the current date.
 3.  Enter the **Unit ID** as the unit number or tag number assigned to the system.
 4.  Check the **Filter Status (Visual)** carefully and choose the correct option: Clean, Slightly Dirty, Dirty, or Clogged / Replace Immediately.
-5.  Answer the question "Was the Pre-Filter Changed?" with the corresponding option: True, False, or N/A.
-6.  Answer the question "Was the HEPA/Main Filter Changed?" with the corresponding option: True, False, or N/A.
+5.  Answer the question "Was the Pre-Filter Changed?" with the corresponding option: Yes, No, or N/A.
+6.  Answer the question "Was the HEPA/Main Filter Changed?" with the corresponding option: Yes, No, or N/A.
 7.  Enter the **Airflow Reading (CFM)** in the cubic feet per minute (CFM) unit.
 8.  Record the **Motor Amperage Draw** in the required format.
 9.  Report the status of the **Fan Belt Tension**: OK, Adjusted, Replaced, or N/A (if directly driven).

@@ -21,6 +21,6 @@ To complete this form, simply follow these steps:
 * **Relation** (select_one, required/optional): Select a family relation from the options provided. If your relation is not listed, choose "Other" and provide the correct relation in the **Notes** field.
 * **Contact Number** (text, required/optional): Enter your contact number.
 * **Email** (email, required/optional): Enter your email address.
-* **Signed Authorization** (select_multiple, required/optional): Select "True" if you have signed the authorization, and "False" otherwise.
+* **Signed Authorization** (select_multiple, required/optional): Select Yes if you have signed the authorization, and No otherwise.
 * **Supporting Documents** (text, required/optional): Attach any supporting documents related to your update request.
 * **Notes** (note, required/optional): Add any additional notes or comments about your update request.

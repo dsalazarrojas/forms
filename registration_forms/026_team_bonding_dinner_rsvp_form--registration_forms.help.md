@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 * **Email** (`email`, email, required/optional): Enter your email address so we can contact you if needed.
 * **Attending Date** (`date`, date, required/optional): Choose the date you plan to attend the team bonding dinner event.
 * **Attending Time** (`time`, time, required/optional): Select the time you plan to attend the team bonding dinner event.
-* **RSVP** (`select_one`, required/optional): Indicate whether you are attending by choosing "True", "False" or "Maybe".
+* **RSVP** (`select_one`, required/optional): Indicate whether you are attending by choosing Yes, No or "Maybe".
 * **Preferences** (`text`, required/optional): Share any specific preferences or requests you have for the dinner event.
 
 ## Tips

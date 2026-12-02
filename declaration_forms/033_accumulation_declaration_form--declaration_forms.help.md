@@ -35,6 +35,6 @@ To complete this form, please follow these steps:
 * **-- Legal Acknowledgment --** (`legal_header`, note, optional): This section is for legal acknowledgment purposes, please review carefully.
 * **I declare the above information is true and accurate** (`truthfulness_confirmation`, select_one, required): Confirm that the information provided is true and accurate:
 	+ Yes, I so declare
-	+ False
+	+ No
 * **Digital Signature** (`digital_signature`, text, required): Type your full legal name as your digital signature.
 * **Date of Declaration** (`date_of_declaration`, date, required): Enter the date of declaration.

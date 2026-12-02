@@ -116,7 +116,7 @@ To complete this form, follow these steps:
 
 ### Follow-up
 * **Follow-up** (id: 25): Select whether you would like follow-up from the platform:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 

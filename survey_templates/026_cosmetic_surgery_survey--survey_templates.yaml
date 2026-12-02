@@ -39,8 +39,8 @@ inputSchema:
       hint: Was the surgery performed on time?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: surgeon_expertise
@@ -59,8 +59,8 @@ inputSchema:
       hint: Would you recommend the surgery to others?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: rating
@@ -75,8 +75,8 @@ inputSchema:
       hint: Were there any unexpected complications during the surgery?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
       name: recovery
@@ -96,8 +96,8 @@ inputSchema:
       hint: Was the post-operative care adequate?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: meet_expectations
@@ -105,8 +105,8 @@ inputSchema:
       hint: Did the surgery meet your expectations?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
       name: notes

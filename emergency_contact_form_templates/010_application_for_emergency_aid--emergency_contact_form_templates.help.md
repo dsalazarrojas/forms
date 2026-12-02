@@ -76,7 +76,7 @@ It is essential to provide accurate information to ensure prompt and effective s
 	+ Required: `true`
 * **Other Support Received**: Have you received other emergency support. 
 	+ Type: `select_one`
-	+ Options: True, False
+	+ Options: Yes, No
 	+ Required: `true`
 * **Other Support Details**: Describe other support received. 
 	+ Type: `text`
@@ -86,7 +86,7 @@ It is essential to provide accurate information to ensure prompt and effective s
 	+ Required: `false`
 * **Dependents**: Do you have dependents. 
 	+ Type: `select_one`
-	+ Options: True, False
+	+ Options: Yes, No
 	+ Required: `true`
 * **Dependents Details**: Provide details about dependents. 
 	+ Type: `text`
@@ -107,14 +107,14 @@ It is essential to provide accurate information to ensure prompt and effective s
 	+ Required: `false`
 * **Repayment Ability**: Can you repay if this is a loan. 
 	+ Type: `select_one`
-	+ Options: True, False, Unsure
+	+ Options: Yes, No, Unsure
 	+ Required: `false`
 * **Additional Comments**: Any other information to share. 
 	+ Type: `text`
 	+ Required: `false`
 * **Certify Accuracy**: I certify that all information is accurate. 
 	+ Type: `select_one`
-	+ Options: True, False
+	+ Options: Yes, No
 	+ Required: `true`
 * **Applicant Signature**: Type your full name as signature. 
 	+ Type: `text`

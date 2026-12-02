@@ -28,9 +28,9 @@ The Hospice Care Discharge Form is designed to collect essential information abo
 * **Discharge Plans (`discharge_plans`, text, optional):** Describe the patient's discharge plans, including any follow-up appointments, medication management, or other relevant details.
 * **Pain Management (`pain_management`, text, optional):** Record any pain management strategies or treatments the patient is currently receiving or will need after discharge.
 * **Pain Level (`pain_level`, number, optional):** Rate the patient's current pain level on a scale of 1-10, with 1 being the lowest level of pain and 10 being the highest.
-* **Discharge Status (`discharge_status`, select_one, optional):** Indicate whether the patient has been discharged (True) or not (False).
+* **Discharge Status (`discharge_status`, select_one, optional):** Indicate whether the patient has been discharged (Yes) or not (No).
 * **Discharge Date (`discharge_date`, date, optional):** Enter the date of the patient's discharge.
 * **Discharge Time (`discharge_time`, time, optional):** Record the time of the patient's discharge.
 * **Discharge Location (`discharge_location`, text, optional):** Specify the location where the patient will be discharged, such as home or another facility.
 * **Contact Info (`contact_info`, text, optional):** Provide any relevant contact information, such as phone numbers or email addresses, for the patient's caregiver or family member.
-* **Discharge Status Update (`discharge_status_update`, select_one, optional):** Indicate whether there have been any updates to the discharge status (True) or not (False).
+* **Discharge Status Update (`discharge_status_update`, select_one, optional):** Indicate whether there have been any updates to the discharge status (Yes) or not (No).

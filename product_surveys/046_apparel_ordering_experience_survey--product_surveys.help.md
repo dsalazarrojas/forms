@@ -29,7 +29,7 @@ The Apparel Ordering Experience Survey is a tool designed to gather feedback fro
 	+ Very good
 	+ Excellent
 * **Did you need to return or exchange** (`returns_or_issues`, select_one, optional): If you had to return or exchange any items, please select the option that best describes your experience:
-	+ False
+	+ No
 	+ Yes returned
 	+ Yes exchanged
 * **Likelihood to reorder from us** (`likelihood_to_reorder`, select_one, optional): Please select how likely you are to reorder from us again:

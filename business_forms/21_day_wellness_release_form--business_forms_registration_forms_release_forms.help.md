@@ -40,7 +40,7 @@ The 21 Day Wellness Release Form is designed to collect personal information and
 * **Allergies** (`Allergies`, `text`, optional): Specify any food or medication allergies.
 * **Past injuries or surgeries** (`Past injuries or surgeries`, `text`, optional): Provide details if applicable.
 * **Consent to participate** (`Consent to participate`, `select_one`, required): By selecting Yes, you agree to take part in the program.
-	+ True
+	+ Yes
 	+ False
 * **Release of liability** (`Release of liability`, `select_one`, required): Agree to release the organizers from liability.
 	+ Agree

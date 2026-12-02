@@ -16,7 +16,7 @@ This form is divided into two main sections: contact and service evaluation. To 
 *   **Safety Compliance** (`safety_compliance`, select_one): Rate the vendor's adherence to safety protocols using the following options: Compliant, Minor issues, Major issues, Non-compliant.
 *   **Overall Satisfaction** (`overall_satisfaction`, select_one): Rate your overall satisfaction with the service provided using the following options: Very satisfied, Satisfied, Neutral, Dissatisfied, Very dissatisfied.
 *   **Improvement Recommendations** (`improvement_recommendations`, text): Provide any suggestions to improve vendor performance or contract terms. This is an optional field.
-*   **Is Follow Up Required?** (`follow_up_required`, select_one): Indicate if the procurement or contract manager should follow up with the vendor using the following options: True, False.
+*   **Is Follow Up Required?** (`follow_up_required`, select_one): Indicate if the procurement or contract manager should follow up with the vendor using the following options: Yes, No.
 
 Tips:
 Please rate the vendor performance as accurately as possible based on your experience. Use this form to provide constructive feedback that will help the vendor improve their services.

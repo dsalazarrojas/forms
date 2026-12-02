@@ -20,10 +20,10 @@ To complete this form, follow these steps:
 13.  Select the shipping total (options: $0-$10, $10-$20, $20-$30).
 14.  Select the payment method (options: Cash, Bank Transfer, Credit/Debit Card).
 15.  Enter any additional comments (optional).
-16.  Indicate if the customer is verified (options: True, False).
+16.  Indicate if the customer is verified (options: Yes, No).
 17.  Select the order status (options: Pending, Shipped, Cancelled).
 18.  Select the shipping status (options: Pending, Shipped, Cancelled).
-19.  Indicate if the customer signature is required (options: True, False).
+19.  Indicate if the customer signature is required (options: Yes, No).
 20.  If applicable, enter the signature date.
 21.  Select the shipping method (options: Standard Shipping, Express Shipping).
 22.  Enter any special instructions (optional).
@@ -46,10 +46,10 @@ To complete this form, follow these steps:
 * **Shipping Total** (`shipping_total`): Select the shipping total (options: $0-$10, $10-$20, $20-$30).
 * **Payment Method** (`payment_method`): Select the payment method (options: Cash, Bank Transfer, Credit/Debit Card).
 * **Additional Comments** (`additional_comments`): Enter any additional comments about the order (optional).
-* **Customer Verified** (`customer_verified`): Indicate if the customer is verified (options: True, False).
+* **Customer Verified** (`customer_verified`): Indicate if the customer is verified (options: Yes, No).
 * **Order Status** (`order_status`): Select the order status (options: Pending, Shipped, Cancelled).
 * **Shipping Status** (`shipping_status`): Select the shipping status (options: Pending, Shipped, Cancelled).
-* **Customer Signature** (`customer_signature`): Indicate if the customer signature is required (options: True, False).
+* **Customer Signature** (`customer_signature`): Indicate if the customer signature is required (options: Yes, No).
 * **Signature Date** (`signature_date`): If applicable, enter the signature date.
 * **Shipping Method** (`shipping_method`): Select the shipping method (options: Standard Shipping, Express Shipping).
 * **Special Instructions** (`special_instructions`): Enter any special instructions about the order (optional).

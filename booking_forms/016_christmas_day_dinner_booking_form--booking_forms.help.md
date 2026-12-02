@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 * **Children Attending** (Note, `children_section`, **Optional**): If you are bringing children, let us know.
 * **Number of Children** (Number, `number_of_children`, **Optional**): Enter the number of children.
 * **Children Ages** (Text, `children_ages`, **Optional**): List the ages of the children in a comma-separated list.
-* **Highchair Needed** (Select One, `highchair_needed`, **Optional**): If you need a high chair for a child, select 'True'.
+* **Highchair Needed** (Select One, `highchair_needed`, **Optional**): If you need a high chair for a child, select Yes.
 * **Is this a special celebration?** (Select One, `celebration_type`, **Optional**): If this is a special occasion, choose one of the options: Birthday, Anniversary, Family reunion, Corporate gathering, Just a holiday dinner.
 * **Details About Your Celebration** (Text, `celebrations_details`, **Optional**): Provide any details about your celebration.
 * **Preferred Payment Method** (Select One, `payment_method`, **Required**): Choose how you would like to pay (Credit card, Debit card, Cash, Bank transfer).

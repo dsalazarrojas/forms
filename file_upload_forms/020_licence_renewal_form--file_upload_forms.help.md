@@ -27,7 +27,7 @@ This form is used to collect information to determine whether your driver's lice
 * **When did you last renew your license?**: Enter the date of your last license renewal in the format mm/dd/yyyy.
 * **What is your contact number?** (Optional): This is for further contact and is not required.
 * **Do you have any new addresses or employment changes?** (Optional): If you have experienced new addresses or employment changes, please enter the details.
-* **Have you been involved in any traffic accidents since your last license renewal?** (Optional): Answer with either 'True' or 'False'.
+* **Have you been involved in any traffic accidents since your last license renewal?** (Optional): Answer with either Yes or No.
 * **What is your license renewal date?**: Enter your license renewal date in the format mm/dd/yyyy.
 * **Additional comments**: If you have any additional comments, please enter them here. 
 

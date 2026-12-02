@@ -27,7 +27,7 @@ This form is used to report any defects or issues experienced with a product.
 15. **Follow Up Time** (`follow_up_time`, time, required): This field is not required. If you have any follow-up plans or actions, enter the time here.
 16. **Product Category** (`product_category`, text, required): Enter the category of the product.
 17. **Product Subcategory** (`product_subcategory`, text, required): Enter the subcategory of the product.
-18. **Defect Recurring** (`defect_recurring`, select_one, required): Select whether the defect is recurring. Options: True, False.
+18. **Defect Recurring** (`defect_recurring`, select_one, required): Select whether the defect is recurring. Options: Yes, No.
 19. **Defect Recurring Frequency** (`defect_recurring_frequency`, text, required): If the defect is recurring, enter the frequency.
 20. **Defect Last Occurrence** (`defect_last_occurrence`, date, required): Enter the date of the last occurrence of the defect.
 21. **Defect First Occurrence** (`defect_first_occurrence`, date, required): Enter the date of the first occurrence of the defect.

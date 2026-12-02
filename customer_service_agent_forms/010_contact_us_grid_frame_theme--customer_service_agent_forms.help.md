@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 * **Message / Description of the Issue** (`message_details`, text, required): Enter a message or description of the issue in this field.
 * **Do you require a response to this message?** (`follow_up_needed`, select_one, required): Indicate whether you would like a response to this message by selecting "True" or "False".
 * **How should we contact you?** (`preferred_contact_method`, select_one, required): Select how you would like to be contacted from the options provided.
-* **Sign up for our newsletter?** (`newsletter_opt_in`, select_one, optional): Decide whether you would like to sign up for our newsletter by selecting "True" or "False". This is optional.
+* **Sign up for our newsletter?** (`newsletter_opt_in`, select_one, optional): Decide whether you would like to sign up for our newsletter by selecting Yes or No. This is optional.
 * **How did you hear about us?** (`referral_source`, select_one, optional): Indicate how you heard about us by selecting the relevant option.
 
 ## Tips

@@ -29,7 +29,7 @@ To complete this form, follow these steps:
 * **10. Employee Signature** (`employee_signature`, `text`, required): Sign as an employee to confirm your presence and acknowledgement of electrical hazards.
 * **11. Date** (`date`, `date`, required): Enter the date you finished filling out this form.
 * **12. I acknowledge that I have read and understand the electrical safety policy and guidelines** (`electrical_hazard_acknowledgement`, `select_one`, required): Select "True" to confirm that you have read and understood the electrical safety policy and guidelines. If you select "False", fill in the reason why in the "Reason why not" field.
-* **13. Reason why not** (`electrical_hazard_acknowledgement_reason`, `text`, optional): If you selected "False" in the previous field, provide a brief reason why you did not read and understand the electrical safety policy and guidelines.
+* **13. Reason why not** (`electrical_hazard_acknowledgement_reason`, `text`, optional): If you selected No in the previous field, provide a brief reason why you did not read and understand the electrical safety policy and guidelines.
 * **14. Additional comments** (`comments`, `text`, optional): Add any additional comments or notes about your work activity.
 
 Remember to complete this form carefully and accurately to ensure your safety and the safety of those around you.

@@ -58,7 +58,7 @@ To complete this form, simply follow the instructions below:
 * **Preferred Design Style** (Required): Enter a brief description of the design style you prefer.
 * **Color Preferences** (Optional): Enter any specific colors you like or have.
 * **Reference Websites** (Optional): Enter any websites that you like or admire.
-* **Do You Have a Logo?** (Optional): Select "True" if you already have a logo, "False" if you don't, or "Will provide later" if you'll provide it later.
+* **Do You Have a Logo?** (Optional): Select Yes if you already have a logo, No if you don't, or "Will provide later" if you'll provide it later.
 * **Desired Project Timeline** (Required): Enter your desired project timeline.
 * **Budget Range** (Optional): Enter an approximate budget range.
 * **Will You Provide Content?** (Optional): Select "Yes, we have it ready" if you have content ready, "Partialy ready" if you have some content ready, or "No, we need help" if you need assistance.

@@ -18,7 +18,7 @@ This guide helps you complete the Healthcare Funding Quiz form, which is designe
 	* Through a charity
 	* Other
 4. If you have trouble affording care, select the option that best describes your situation:
-	* True
+	* Yes
 	* False
 5. Enter your monthly income.
 6. Choose the ways you currently contact your healthcare provider:

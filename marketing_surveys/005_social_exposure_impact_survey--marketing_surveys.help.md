@@ -22,7 +22,7 @@ This form is meant to capture data on the impact of social media on users' behav
 * **Channel Impact** (8): Enter the impact of the social channel on your behavior (e.g., 1-5).
 * **Survey Completed** (9): Enter the date the survey was completed.
 * **Time Spent** (10): Enter the time spent on the social media channel.
-* **Behavior Change** (11): Select the options that best describe your behavior change (e.g., True, False, Partial).
+* **Behavior Change** (11): Select the options that best describe your behavior change (e.g., Yes, No, Partial).
 * **Behavior Change Reason** (12): Provide a brief explanation for your behavior change.
 * **Attitude Change** (13): Select the options that best describe your attitude change (e.g., Positive, Negative, Neutral).
 * **Attitude Change Reason** (14): Provide a brief explanation for your attitude change.

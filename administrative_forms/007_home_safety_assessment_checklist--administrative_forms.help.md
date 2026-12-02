@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 * **Smoke Detector Installed**:
 	+ Label: Smoke Detector Installed
 	+ Type: Select One
-	+ Options: Check if a smoke detector is installed and functioning properly (True, False).
+	+ Options: Check if a smoke detector is installed and functioning properly (Yes, No).
 * **Fire Extinguisher**:
 	+ Label: Fire Extinguisher
 	+ Type: Select One
@@ -47,7 +47,7 @@ To complete this form, follow these steps:
 * **Emergency Response**:
 	+ Label: Emergency Response
 	+ Type: Select One
-	+ Options: Check if you have a plan for emergency response (True, False).
+	+ Options: Check if you have a plan for emergency response (Yes, No).
 * **Emergency Contact**:
 	+ Label: Emergency Contact
 	+ Type: Select Multiple

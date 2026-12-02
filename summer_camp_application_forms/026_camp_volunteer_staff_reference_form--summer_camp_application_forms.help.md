@@ -91,7 +91,7 @@ The Camp Volunteer Staff Reference Form is a document that helps us assess the c
 	+ Yes - completely
 	+ Yes - with some reservations
 	+ Not sure
-	+ False
+	+ No
 * **Would You Recommend this Applicant for Camp Volunteer Staff** (`would_recommend`, select_one, required): Select if you would recommend the applicant. Options are:
 	+ Yes - highly recommend
 	+ Yes - recommend

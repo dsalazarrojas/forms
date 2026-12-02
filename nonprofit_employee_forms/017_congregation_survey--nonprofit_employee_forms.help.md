@@ -37,7 +37,7 @@ This form is designed to collect feedback and opinions from congregation members
 	+ Widowed
 	+ Prefer Not to Say
 * **Do You Have Children in Programs** (`children_in_program`, `select_one`, required): Please select one option:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Satisfaction with Worship Services** (`service_satisfaction`, `select_one`, required): This question is about your satisfaction with worship services:
@@ -132,7 +132,7 @@ This form is designed to collect feedback and opinions from congregation members
 	+ Definitely No
 * **Areas Needing Improvement** (`areas_for_improvement`, `text`, optional): If you have any suggestions for improvement, please provide them in this field.
 * **Do You Have Prayer Requests** (`prayer_requests`, `select_one`, required): Please select one option:
-	+ True
+	+ Yes
 	+ False
 * **Prayer Request Details** (`prayer_request_details`, `text`, optional): If you have any prayer requests, please specify them here.
 * **Additional Comments or Suggestions** (`additional_comments`, `text`, optional): If you have any additional comments or suggestions, please provide them here.

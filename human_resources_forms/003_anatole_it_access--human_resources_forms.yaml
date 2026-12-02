@@ -97,8 +97,8 @@ inputSchema:
       hint: Select if email access is needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: computer_type
@@ -134,7 +134,7 @@ inputSchema:
       options:
       - Yes - Full Access
       - Yes - Read Only
-      - 'False'
+      - 'No'
       required: false
     - id: 16
       name: special_access_requirements

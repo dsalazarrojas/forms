@@ -32,6 +32,6 @@ To complete this form, simply follow these steps:
 * **How much do you know about eco-friendly products?** (`eco_awareness`): Choose how much you know about eco-friendly products.
 	+ Options: A lot, A little, None
 * **Would you recommend this eco-friendly brand?** (`recommend_brand`): Select whether you would recommend our brand to others.
-	+ Options: True, False
+	+ Options: Yes, No
 
 Note: All responses will be kept anonymous. We value your time and appreciate your participation in this survey.

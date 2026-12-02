@@ -32,11 +32,11 @@ To complete this form, follow these steps:
 * **Meal Selection** (`meal_selection`, select_one, required): Choose your preferred meal option.
 * **Beverage Package** (`beverage_package`, select_one, optional): Select your preferred beverage package.
 * **Program Participation** (`program_participation`, select_multiple, optional): Select any program elements you are interested in participating in.
-* **Transportation Assistance Needed** (`transportation_needed`, select_one, optional): If you need help with transportation, select "True".
-* **Parking Needed** (`parking_needed`, select_one, optional): If you need parking at the venue, select "True".
+* **Transportation Assistance Needed** (`transportation_needed`, select_one, optional): If you need help with transportation, select Yes.
+* **Parking Needed** (`parking_needed`, select_one, optional): If you need parking at the venue, select Yes.
 * **Accessibility Requirements** (`accessibility_requirements`, text, optional): Enter any special accessibility requirements.
 * **Expected Arrival Time** (`arrival_time`, time, optional): Enter your expected arrival time.
-* **Donation Interest** (`donation_interest`, select_one, optional): If you are interested in making a donation, select "True".
+* **Donation Interest** (`donation_interest`, select_one, optional): If you are interested in making a donation, select Yes.
 * **Auction Interest** (`auction_interest`, select_one, optional): Confirm your interest in participating in the auction.
 * **Photo Consent** (`photo_consent`, select_one, required): Select "Yes, I Consent" to allow event photos to be used for marketing purposes.
 * **Special Requests** (`special_requests`, text, optional): Enter any other requests or needs you may have.

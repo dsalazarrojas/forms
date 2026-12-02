@@ -38,9 +38,9 @@ To complete this form, follow these steps:
 ### Feedback comments
 * **Feedback comments** (`Feedback comments`, `text`, required): Provide any other feedback or comments you have for the employee.
 ### Recommended Developer Salary
-* **Recommended Developer Salary** (`Recommended Developer Salary`, `select_one`, optional): Select "True" if you think the developer's salary should be increased, "False" otherwise. If unsure, choose "Maybe".
+* **Recommended Developer Salary** (`Recommended Developer Salary`, `select_one`, optional): Select Yes if you think the developer's salary should be increased, No otherwise. If unsure, choose "Maybe".
 ### Recommended salary increase
-* **Recommended salary increase** (`Recommended salary increase`, `select_multiple`, optional): Select "True" if you think the employee should have a salary increase, "False" otherwise. If unsure, choose "Maybe".
+* **Recommended salary increase** (`Recommended salary increase`, `select_multiple`, optional): Select Yes if you think the employee should have a salary increase, No otherwise. If unsure, choose "Maybe".
 
 ## Tips
 * Make sure to provide specific and concrete feedback.

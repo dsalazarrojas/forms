@@ -29,7 +29,7 @@ This form is used to provide information on the organizational productivity revi
 - **Hours** (`hours`, `number`, optional): Enter the total number of hours spent on your productivity review.
 - **Meetings** (`meetings`, `number`, optional): Enter the number of meetings you've had for your productivity review.
 - **Targets** (`targets`, `select_one`, optional): Answer the following question:
-  - 'True'
+  - Yes
   - 'False'
   - Not sure
 - **Submit** (`submit_button`, `text`, optional): Click this button to submit your form. Please make sure to review your form carefully before submitting.

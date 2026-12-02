@@ -44,9 +44,9 @@ inputSchema:
       hint: Customer reported outcome
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Partially
-      - 'False'
+      - 'No'
       required: true
     - id: 6
       name: value_for_money
@@ -65,8 +65,8 @@ inputSchema:
       hint: Likelihood to recommend service
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: false
     - id: 8
@@ -82,6 +82,6 @@ inputSchema:
       hint: Would you like a follow up from our team
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

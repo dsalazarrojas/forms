@@ -29,7 +29,7 @@ To complete the form, please fill out the following fields in the order presente
 * **Dimensions** (Artwork Dimensions, text, required): Enter the dimensions of the artwork (H x W).
 * **Entry Statement** (Artist Statement, text, required): Describe the concept or inspiration behind the specific piece.
 * **Is this artwork available** (Artwork Availability, select_one, required): Confirm if the artwork is available for exhibition:
-	+ True
+	+ Yes
 	+ False
 * **Image Rights Consent** (Image Rights Consent, select_one, required): Grant permission for the gallery to use images of your artwork for promotion:
 	+ I Consent

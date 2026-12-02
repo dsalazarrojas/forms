@@ -30,7 +30,7 @@ Before starting, please review the form carefully to ensure you have all the nec
 * **Specific Incident Details** (Required): Provide a detailed description of the incident that led to the detention.
 * **Witnesses** (Optional): List any witnesses to the incident.
 * **Previous Disciplinary Actions** (Required): Select whether the student has had previous disciplinary actions. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Details of Previous Actions** (Optional): If the student has had previous disciplinary actions, provide a brief description of them.
 * **Parent/Guardian Name** (Required): Enter the name of the student's parent or guardian.

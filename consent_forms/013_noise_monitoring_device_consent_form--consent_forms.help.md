@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 * **User Information** (`user_input`, `text`, required): Enter your name, as this will be used for contact purposes.
 * **Noise Monitoring Device Consent** (`noise_monitoring_device_consent`, `select_one`, required): Select 'Yes' to indicate that you agree to the monitoring of noise levels in your environment, and 'No' to decline.
 * **Noise Monitoring Device Consent Agreed** (`noise_monitoring_device_consent_agreed`, `select_multiple`, required): Since this field is a select_multiple type, you should only select 'Yes' if you are certain you agree to the monitoring. If you are unsure, please select 'No' instead.
-* **Contact Preference** (`contact_preference`, `select_one`, optional): Select 'True' if you would like to be contacted regarding the noise monitoring device, and 'False' if you do not want to be contacted.
+* **Contact Preference** (`contact_preference`, `select_one`, optional): Select Yes if you would like to be contacted regarding the noise monitoring device, and No if you do not want to be contacted.
 * **Contact Name** (`contact_name`, `text`, required): Enter the name of the person who should be contacted in case of any issues or concerns regarding the noise monitoring device.
 * **Contact Email** (`contact_email`, `email`, required): Enter the email address of the person who should be contacted in case of any issues or concerns regarding the noise monitoring device.
 * **Contact Phone** (`contact_phone`, `text`, required): Enter the phone number of the person who should be contacted in case of any issues or concerns regarding the noise monitoring device.

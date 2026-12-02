@@ -31,7 +31,7 @@ The Annual Compensation Review Form is a crucial document for evaluating an empl
 * **Bonus Eligible** (`bonus_eligible`, select_one, required): Select whether the employee is bonus eligible (True, False).
 * **Recommended Bonus** (`recommended_bonus`, number, optional): A suggested bonus amount.
 * **Bonus Type** (`bonus_type`, select_one, optional): Select the type of bonus (Performance, Signing, etc.).
-* **Equity Compensation** (`equity_compensation`, select_one, optional): Select whether the employee has equity compensation (True, False, Considering).
+* **Equity Compensation** (`equity_compensation`, select_one, optional): Select whether the employee has equity compensation (Yes, No, Considering).
 * **Benefits Changes** (`benefits_changes`, text, optional): Any changes to benefits.
 * **Market Comparison** (`market_comparison`, select_one, optional): How does the employee's compensation compare to market (Above Market, At Market, Below Market, Not Analyzed).
 * **Retention Risk** (`retention_risk`, select_one, optional): Select the retention risk level (Low, Medium, High, Not Applicable).

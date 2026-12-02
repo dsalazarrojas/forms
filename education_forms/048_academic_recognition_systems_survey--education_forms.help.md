@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 *   **Types of recognition most valued** (`types_of_recognition_valued`, `select_multiple`, optional): Select all that apply from the provided options: Public awards, Teaching awards, Research grants, Career advancement, or Certificates. You can select more than one option.
 *   **Main barriers to fair recognition** (`barriers_to_recognition`, `text`, optional): Briefly describe any perceived barriers to fair recognition practices within your institution.
 *   **Suggestions to improve recognition systems** (`improvement_suggestions`, `text`, optional): Provide specific and actionable recommendations for improving the recognition system.
-*   **Willingness to participate in reform efforts** (`willingness_to_participate`, `select_one`, required): Indicate your willingness to participate in recognition system reform efforts using the provided options: True, Maybe, or False.
+*   **Willingness to participate in reform efforts** (`willingness_to_participate`, `select_one`, required): Indicate your willingness to participate in recognition system reform efforts using the provided options: Yes, Maybe, or No.
 *   **Contact information for follow-up** (`contact_for_followup`, `email`, optional): If you agree to be contacted for follow-up communication, leave your email address. This field is optional but allows the researchers to contact you.
 
 ## Tips

@@ -110,7 +110,7 @@ To complete this form, follow these steps:
 	+ 65-74
 	+ 75+
 * **Additional Drivers** (33, select_one, required): Choose if there will be other drivers:
-	+ True
+	+ Yes
 	+ False
 * **Number of Additional Drivers** (34, select_one, optional): Choose the number of additional drivers:
 	+ 1
@@ -125,11 +125,11 @@ To complete this form, follow these steps:
 	+ Test drive
 	+ Other
 * **Corporate Rate** (36, select_one, optional): Choose if you qualify for corporate rates:
-	+ True
+	+ Yes
 	+ False
 * **Corporate ID** (37, text, optional): Enter your corporate account number.
 * **Loyalty Program** (38, select_one, optional): Choose if you are a loyalty program member:
-	+ True
+	+ Yes
 	+ False
 	+ Want to join
 * **Loyalty Number** (39, text, optional): Enter your loyalty program number.
@@ -151,7 +151,7 @@ To complete this form, follow these steps:
 	+ Still shopping
 	+ Just browsing
 * **Competing Quotes** (44, select_one, optional): Choose if you have other quotes:
-	+ True
+	+ Yes
 	+ False
 	+ Prefer not to say
 * **Budget Range** (45, select_one, optional): Choose your budget range:

@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 
 * **Service Quality Feedback** (`service_quality`, number, *: 1*): Rate the quality of service, from 1 (low) to 10 (high).
-* **Environmental Impact** (`environmental_impact`, select_multiple, *: 2*): Select all the environmental impacts that apply. Options: True, False.
+* **Environmental Impact** (`environmental_impact`, select_multiple, *: 2*): Select all the environmental impacts that apply. Options: Yes, No.
 * **Community Impact** (`community_impact`, select_one, *: 3*): Select one of the following:
 	+ True: The service has a positive impact on the community.
 	+ False: The service has a negative or no impact on the community.
@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ Weekly
 	+ Monthly
 * **Delivery Time** (`delivery_time`, time, *: 6*): Enter the delivery time, in 24-hour format (HH:MM).
-* **Service Type** (`service_type`, select_multiple, *: 7*): Select all the types of service that apply. Options: True, False.
+* **Service Type** (`service_type`, select_multiple, *: 7*): Select all the types of service that apply. Options: Yes, No.
 * **Provide contact information** (`contact_details`, text, *: 8*): Enter the contact information of the person responsible for the service.
 * **Where do deliveries occur?** (`delivery_location`, select_one, *: 9*): Select one of the following:
 	+ Warehouse
@@ -41,7 +41,7 @@ To complete this form, follow these steps:
 	+ Excellent
 	+ Good
 	+ Fair
-* **Delivery Frequency 2** (`delivery_frequency_2`, select_multiple, *: 12*): Select all the delivery frequencies that apply. Options: True, False.
+* **Delivery Frequency 2** (`delivery_frequency_2`, select_multiple, *: 12*): Select all the delivery frequencies that apply. Options: Yes, No.
 * **Delivery Time 2** (`delivery_time_2`, date, *: 13*): Enter the delivery time, in 24-hour format (HH:MM).
 
 ## Tips

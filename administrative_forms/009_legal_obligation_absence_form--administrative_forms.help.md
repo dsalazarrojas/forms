@@ -20,7 +20,7 @@ The Legal Obligation Absence Form is used to report absences from work due to le
 * **Reason for Absence** (`reason_for_absence`, text, required/optional): Provide a short explanation for the reason of absence.
 * **Employee Documents** (`employee_documents`, text, required/optional): Attach any relevant documents or evidence that support your request, such as court summons or jury duty notice.
 * **Supporting Documents** (`supporting_documents`, text, required/optional): Confirm whether you have any supporting documents for your request.
-* **Employee Signature** (`employee_signature`, select_one, required/optional): Confirm that you have any documents to support your request. Please select "True" if you have documents and "False" if you do not.
+* **Employee Signature** (`employee_signature`, select_one, required/optional): Confirm that you have any documents to support your request. Please select Yes if you have documents and No if you do not.
 * **Manager Approval** (`manager_approval`, select_one, required/optional): Choose whether the management should approve or deny your absence request.
 * **Date Absence** (`date_absence`, date, required/optional): Enter the date of absence.
 * **Time Absence** (`time_absence`, time, required/optional): Enter the time of absence.

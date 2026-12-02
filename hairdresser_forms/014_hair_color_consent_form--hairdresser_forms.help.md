@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **Consent Date** (`consent_date`, date, optional): Enter the date you give your consent for the hair color treatment.
 * **Hair Color Form Notes** (`hair_color_form_notes`, text, optional): Add any additional notes or comments about the hair color form.
 * **Hair Color Form Signature** (`hair_color_form_signature`, time, optional): Sign the form to indicate you have given your consent.
-* **Hair Color Consent Given** (`hair_color_consent_given`, select_multiple, optional): Confirm that you have given your consent by selecting "True". 
+* **Hair Color Consent Given** (`hair_color_consent_given`, select_multiple, optional): Confirm that you have given your consent by selecting Yes. 
 
 ## Tips
 - Make sure to carefully read each field and understand its purpose before completing the form.

@@ -19,11 +19,11 @@ To complete this form, follow these steps:
 - **Selected Date (3)**: This field is for confirming the selected date of the interview.
 - **Teacher Notes (4)**: This field is for providing any additional notes or comments about the interview.
 - **Consent Status (5)**: This field is for selecting whether you have read and understood the terms of service.
-  * **Consent Status Options**: Choose 'True' if you have read and understood the terms of service, 'False' if you haven't, or 'Pending' if you need to review them further.
+  * **Consent Status Options**: Choose Yes if you have read and understood the terms of service, No if you haven't, or 'Pending' if you need to review them further.
 - **Teacher Consent (6)**: This field is for selecting whether you have read and agreed to the terms of service.
   * **Teacher Consent Options**: Choose 'I have read and understood the terms of service' if you have, 'I have read and agreed to the terms of service' if you've agreed, or 'I have read but not understood the terms of service' if you need to review them further.
 - **Schedule Consent (7)**: This field is for selecting whether you consent to the schedule of the interview.
-  * **Schedule Consent Options**: Choose 'True' if you consent, 'False' if you don't.
+  * **Schedule Consent Options**: Choose Yes if you consent, No if you don't.
 - **Email (8)**: This field is for entering your email address where you can be reached for communication.
 - **Phone (9)**: This field is for entering your phone number where you can be reached for communication.
 - **Teacher Signature (10)**: This field is for signing the form to confirm your consent and information.

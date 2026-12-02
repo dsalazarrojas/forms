@@ -14,16 +14,16 @@ The Music Lesson Feedback Form is designed to gather feedback from students afte
 - **Last name** (`last_name`, `text`, optional): Please enter your last name.
 - **Email** (`email`, `email`, optional): Enter your email address if you want to be contacted for follow-up or additional information.
 - **Was the lesson engaging?** (`feedback_question_1`, `select_one`, optional): Choose if the lesson was engaging or not. Options: 
-    • True
+    • Yes
     • False
     • Unsure
 - **Was the instructor knowledgeable about the subject?** (`feedback_question_2`, `select_one`, optional): Choose if the instructor was knowledgeable about the subject or not. Options: 
-    • True
+    • Yes
     • False
     • Unsure
 - **Rating** (`rating`, `number`, optional): Rate your experience (1-5).
 - **Did you feel supported?** (`feedback_question_3`, `select_one`, optional): Choose if you felt supported or not. Options: 
-    • True
+    • Yes
     • False
     • Unsure
 - **Additional comments** (`additional_comments`, `note`, optional): If you have any additional comments or feedback, please include them here.

@@ -38,7 +38,7 @@ This form is for participants to register for the Mobile App Design Bootcamp. Fi
 * **Participant Message** (`participant_message`, note, optional): This field is not visible in the form.
 
 ### Confirm Enrollment
-* **Confirm Enrollment** (`confirm_enrolment`, select_one, optional): Confirm your enrollment by selecting "True".
+* **Confirm Enrollment** (`confirm_enrolment`, select_one, optional): Confirm your enrollment by selecting Yes.
 
 ### Assigned Tool
 * **Assigned Tool** (`assigned_tool`, select_one, optional): Select your assigned tool. Options: chatjimmy, chatbot.

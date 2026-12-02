@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 	+ Fair
 	+ Poor
 * **Neighboring Units** (9, select_multiple, required): Check if there are neighboring units:
-	+ False
+	+ No
 	+ True
 * **Property Views** (10, select_one, required): Choose the property's viewability:
 	+ Unobstructed

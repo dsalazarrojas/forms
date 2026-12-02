@@ -18,7 +18,7 @@ The "Anal Training Progress Tracker" form is designed to record and track progre
 3.  Enter the "Duration in Minutes" of the session, which will help in calculating the total time spent on training.
 4.  In the "Equipment and Intensity" section, select the equipment used during the session and rate the intensity level from 1 to 5.
 5.  In the "Progress Metrics" section, provide any additional notes about your progress.
-6.  Answer the question "Was the goal achieved?" by selecting the corresponding option (True, False, or Partially).
+6.  Answer the question "Was the goal achieved?" by selecting the corresponding option (Yes, No, or Partially).
 7.  Rate your "Comfort Level" from 1 to 10, where 10 is the most comfortable.
 8.  In the "Notes on Technique or Observations" field, provide any additional notes or observations about your technique.
 9.  In the "Physical Response" section, select any physical symptoms experienced during the session (None, Minor Discomfort, Fatigue, Muscle Soreness, or Other).

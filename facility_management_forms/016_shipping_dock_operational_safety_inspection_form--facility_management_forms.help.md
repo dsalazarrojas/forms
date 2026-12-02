@@ -22,7 +22,7 @@ This form is designed to assess the safety status of your shipping dock during a
 	+ No
 * **Hazardous Hazards Options** (`hazardous_hazards_options`, text, not required): Describe the hazardous hazards found.
 * **Finding Follow-up Status** (`finding_followup_status`, select_one, not required): Select if this finding needs follow-up and what the status is. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ In Progress
 	+ Completed

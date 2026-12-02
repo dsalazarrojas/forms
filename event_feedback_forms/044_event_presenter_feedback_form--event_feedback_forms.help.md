@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 * **Event Presenter Feedback** (<name> <type> <required>): This field is where you can share your overall feedback about the event. This can be anything from suggestions for improvement to comments on how well the event went.
 * **Overall Experience** (<name> <type> <required>): Rate your overall experience with the event from 1 to 10, where 1 is poor and 10 is excellent.
 * **Event Content** (<name> <type> <required>): Evaluate the quality of the event's content. Choose from the options: Excellent, Good, Fair, Poor, or Very Poor.
-* **Would You Attend** (<name> <type> <required>): Indicate whether you would attend this event again. Choose from the options: 'True', 'False', or unsure.
+* **Would You Attend** (<name> <type> <required>): Indicate whether you would attend this event again. Choose from the options: Yes, No, or unsure.
 * **Date** (<name> <type> <required>): Enter the date of the event you attended.
 * **Time** (<name> <type> <required>): Enter the time of the event you attended. (Note: This field is optional)
 * **Feedback** (<name> <type> <required>): This field is where you can share any additional comments or suggestions about the event.

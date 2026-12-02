@@ -71,7 +71,7 @@ This form is designed to gather feedback from customers about their experience w
 	+ Probably
 	+ Unsure
 	+ Probably not
-	+ False
+	+ No
 * **Likelihood to Recommend Us to Others?** (`likelihood_recommend`): Select your likelihood to recommend us to others:
 	+ Very likely
 	+ Likely

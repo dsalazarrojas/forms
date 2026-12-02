@@ -36,10 +36,10 @@ The retirement planning questionnaire is designed to gather information about an
 	+ Aggressive
 * **What are your retirement goals** (6): This question is a free text area for you to describe your retirement goals. Please be specific and clear about your goals.
 * **Do you have an emergency fund** (7): This question asks about whether you have an emergency fund in place. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **Have you done estate planning** (8): This question asks about whether you have done estate planning. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **How often do you invest** (9): This question asks about how often you invest. Select the option that best describes your investment frequency:
 	+ Daily
@@ -64,13 +64,13 @@ The retirement planning questionnaire is designed to gather information about an
 	+ Mutual Funds
 * **What is the current value of your account** (13): This question asks for the current value of your account. Please enter a number representing the value of your account.
 * **Do you have an inheritance plan** (14): This question asks about whether you have an inheritance plan. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **Do you have a retirement plan** (15): This question asks about whether you have a retirement plan. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **Do you have a financial advisor** (16): This question asks about whether you have a financial advisor. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **How long do you have until retirement** (17): This question asks about how long you have until retirement. Select the option that best describes your situation:
 	+ Less than 5 years
@@ -89,18 +89,18 @@ The retirement planning questionnaire is designed to gather information about an
 	+ $75,000-100,000
 	+ More than $100,000
 * **Do you have a retirement calculator account** (20): This question asks about whether you have a retirement calculator account. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **Calculator Account 2** (21): This question asks about whether you have a calculator account 2. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **What is your expected inflation rate** (22): This question asks about your expected inflation rate. Please enter a number representing the expected inflation rate.
 * **What is your expected return on investment** (23): This question asks about your expected return on investment. Please enter a number representing the expected return on investment.
 * **Do you have a retirement account in a trust** (24): This question asks about whether you have a retirement account in a trust. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 * **Trust Account 2** (25): This question asks about whether you have a trust account 2. Select the option that best describes your situation:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

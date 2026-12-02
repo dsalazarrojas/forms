@@ -55,7 +55,7 @@ To complete the form, carefully read each question and select the most appropria
 ### Question 6 - Do you follow up with customers after service?
 * **Label:** Do you follow up with customers after service?
 * **Type:** Select one from the options:
-	+ True
+	+ Yes
 	+ False
 
 ### Question 7 - Are you able to handle wine service complaints?

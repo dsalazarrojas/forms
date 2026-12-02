@@ -44,7 +44,7 @@ This form is designed to gather feedback from participants after a 24-hour exper
 	+ Probably
 	+ Not sure
 	+ Probably not
-	+ False
+	+ No
 * **Perceived value for cost** (15, `Perceived value for cost`, optional): Enter the approximate value you received for the experience in your local currency.
 * **Facilities and logistics** (16, `Facilities and logistics rating`, optional): Rate your experience with facilities and logistics on a scale of 1-5, with 1 being poor and 5 being excellent.
 * **Accessibility issues** (17, `Accessibility issues experienced`, optional): Select all the accessibility issues you experienced:

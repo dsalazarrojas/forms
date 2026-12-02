@@ -56,7 +56,7 @@ This questionnaire is designed to gather information about your app development 
 	+ Yes, detailed analysis
 	+ Yes, basic analysis
 	+ Somewhat
-	+ False
+	+ No
 * **Your Competitive Advantage** (18): Describe what makes your app unique.
 * **Marketing and Launch Strategy** (19): Describe your marketing and launch strategy.
 * **Additional Information** (20): Provide any additional information about your project.

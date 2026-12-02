@@ -19,8 +19,8 @@ This form is for customers to provide feedback and suggestions on their service 
 * **Did you find our service helpful?** (`service_advisor_follow_up_form_page_4`, `select_multiple`, required): Please select whether our service was helpful or not.
 * **How can we improve?** (`service_advisor_follow_up_form_page_5`, `text`, optional): If you have any suggestions on how we can improve our service, please type them in this field.
 * **Any additional comments?** (`service_advisor_follow_up_form_page_6`, `text`, optional): This is a text area where you can provide any additional comments or suggestions.
-* **Would you like to book another appointment?** (`service_advisor_follow_up_form_page_7`, `select_one`, optional): If you would like to book another appointment, please select "True".
-* **Would you like to book a service advisor follow-up call?** (`service_advisor_follow_up_form_page_8`, `select_one`, optional): If you would like to receive a follow-up call from our service advisor, please select "True".
+* **Would you like to book another appointment?** (`service_advisor_follow_up_form_page_7`, `select_one`, optional): If you would like to book another appointment, please select Yes.
+* **Would you like to book a service advisor follow-up call?** (`service_advisor_follow_up_form_page_8`, `select_one`, optional): If you would like to receive a follow-up call from our service advisor, please select Yes.
 * **What is your preferred contact method?** (`service_advisor_follow_up_form_page_9`, `select_one`, required): Please select how you would like to be contacted (Phone, Email, or Other).
 * **What is your contact information?** (`service_advisor_follow_up_form_page_10`, `select_multiple`, required): Please select how you would like to be contacted (Phone Number, Email Address).
 * **Would you like to be contacted via Phone/Email?** (`service_advisor_follow_up_form_page_11`, `select_one`, optional): If you would like to be contacted, please select how (Phone, Email, or Neither).

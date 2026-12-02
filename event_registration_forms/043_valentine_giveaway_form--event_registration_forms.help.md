@@ -17,19 +17,19 @@ This form is designed to collect participant information for the Valentine's Day
 * **Participant Time of Birth (6)** (`participant_time_of_birth`, time, required/optional): Enter the participant's time of birth.
 * **Shirt Size (7)** (`participant_tshirt_size`, select_one, optional): Select the participant's preferred shirt size from the options provided.
 * **Shirt Color (8)** (`participant_shirt_color`, select_multiple, optional): Select the participant's preferred shirt color from the options provided.
-* **Win Choice (9)** (`participant_win_choice`, select_multiple, optional): Indicate if the participant would like to win a prize. Select "True" if they are interested.
+* **Win Choice (9)** (`participant_win_choice`, select_multiple, optional): Indicate if the participant would like to win a prize. Select Yes if they are interested.
 * **Additional Shirt Size (10)** (`participant_tshirt_size2`, text, optional): Enter a second preferred shirt size for the participant (if they would like to have a second shirt size).
 * **Additional Shirt Color (11)** (`participant_shirt_color2`, text, optional): Enter a second preferred shirt color for the participant (if they would like to have a second shirt color).
-* **Additional Win Choice (12)** (`participant_win_choice2`, select_one, optional): Indicate if the participant would like to win a second prize. Select "True" if they are interested.
+* **Additional Win Choice (12)** (`participant_win_choice2`, select_one, optional): Indicate if the participant would like to win a second prize. Select Yes if they are interested.
 * **Additional Shirt Size (13)** (`participant_tshirt_size3`, text, optional): Enter a third preferred shirt size for the participant (if they would like to have a third shirt size).
 * **Additional Shirt Color (14)** (`participant_shirt_color3`, text, optional): Enter a third preferred shirt color for the participant (if they would like to have a third shirt color).
-* **Additional Win Choice (15)** (`participant_win_choice3`, text, optional): Indicate if the participant would like to win a third prize. Enter "True" if they are interested.
+* **Additional Win Choice (15)** (`participant_win_choice3`, text, optional): Indicate if the participant would like to win a third prize. Enter Yes if they are interested.
 * **Additional Shirt Size (16)** (`participant_tshirt_size4`, text, optional): Enter a fourth preferred shirt size for the participant (if they would like to have a fourth shirt size).
 * **Additional Shirt Color (17)** (`participant_shirt_color`, text, optional): Enter a fourth preferred shirt color for the participant (if they would like to have a fourth shirt color).
-* **Additional Win Choice (18)** (`participant_win_choice4`, text, optional): Indicate if the participant would like to win a fourth prize. Enter "True" if they are interested.
+* **Additional Win Choice (18)** (`participant_win_choice4`, text, optional): Indicate if the participant would like to win a fourth prize. Enter Yes if they are interested.
 * **Additional Shirt Size (19)** (`participant_tshirt_size5`, text, optional): Enter a fifth preferred shirt size for the participant (if they would like to have a fifth shirt size).
 * **Additional Shirt Color (20)** (`participant_shirt_color2`, text, optional): Enter a fifth preferred shirt color for the participant (if they would like to have a fifth shirt color).
-* **Additional Win Choice (21)** (`participant_win_choice5`, text, optional): Indicate if the participant would like to win a fifth prize. Enter "True" if they are interested.
+* **Additional Win Choice (21)** (`participant_win_choice5`, text, optional): Indicate if the participant would like to win a fifth prize. Enter Yes if they are interested.
 * **Additional Shirt Size (22)** (`participant_tshirt_size6`, text, optional): Enter a sixth preferred shirt size for the participant (if they would like to have a sixth shirt size).
 * **Additional Shirt Color (23)** (`participant_shirt_color3`, text, optional): Enter a sixth preferred shirt color for the participant (if they would like to have a sixth shirt color).
-* **Additional Win Choice (24)** (`participant_win_choice6`, text, optional): Indicate if the participant would like to win a sixth prize. Enter "True" if they are interested.
+* **Additional Win Choice (24)** (`participant_win_choice6`, text, optional): Indicate if the participant would like to win a sixth prize. Enter Yes if they are interested.

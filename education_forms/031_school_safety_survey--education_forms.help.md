@@ -41,7 +41,7 @@ To complete this form, follow these steps:
 	+ Not at all effective
 ### Incident Reporting
 * **incident_report** (`incident_report`, `select_multiple`, required/true): Choose all that apply:
-	+ True
+	+ Yes
 	+ False
 ### Incident Reporting Frequency
 * **incident_reporting_frequency** (`incident_reporting_frequency`, `select_one`, required/true): Choose one of the following:
@@ -65,7 +65,7 @@ To complete this form, follow these steps:
 * **school_safety_measures_other_comments** (`school_safety_measures_other_comments`, `text`, required/false): If you have any additional comments about your school's safety measures, please provide them here.
 ### Incident Involvement
 * **incident_involvement** (`incident_involvement`, `select_multiple`, required/true): Choose all that apply:
-	+ True
+	+ Yes
 	+ False
 ### Incident Involvement Frequency
 * **incident_involvement_frequency** (`incident_involvement_frequency`, `select_one`, required/true): Choose one of the following:

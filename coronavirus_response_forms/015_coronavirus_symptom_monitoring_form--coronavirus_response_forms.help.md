@@ -18,17 +18,17 @@ To complete this form, follow these steps:
 * **Sore throat** (`sore\_throat`, select\_one, \*: True/False): This field asks about the presence of a sore throat. Select "True" if you have a sore throat, and "False" if you do not.
 * **Shortness of breath** (`shortness\_of\_breath`, select\_one, \*: True/False): This field asks about whether you are experiencing shortness of breath. Select "True" if you are experiencing shortness of breath, and "False" if you are not.
 * **Fatigue** (`fatigue`, select\_one, \*: True/False): This field asks about the presence of fatigue. Select "True" if you are experiencing fatigue, and "False" if you are not.
-* **Headache** (`headache`, select\_one, optional): This field asks about the presence of a headache. Select "True" if you have a headache, and "False" if you do not.
-* **Muscle pain** (`muscle\_pain`, select\_one, optional): This field asks about the presence of muscle pain. Select "True" if you have muscle pain, and "False" if you do not.
-* **Diarrhea** (`diarrhea`, select\_one, optional): This field asks about the presence of diarrhea. Select "True" if you have diarrhea, and "False" if you do not.
-* **Abdominal pain** (`abdominal\_pain`, select\_one, optional): This field asks about the presence of abdominal pain. Select "True" if you have abdominal pain, and "False" if you do not.
-* **Confusion** (`confusion`, select\_one, optional): This field asks about the presence of confusion. Select "True" if you are experiencing confusion, and "False" if you are not.
+* **Headache** (`headache`, select\_one, optional): This field asks about the presence of a headache. Select Yes if you have a headache, and No if you do not.
+* **Muscle pain** (`muscle\_pain`, select\_one, optional): This field asks about the presence of muscle pain. Select Yes if you have muscle pain, and No if you do not.
+* **Diarrhea** (`diarrhea`, select\_one, optional): This field asks about the presence of diarrhea. Select Yes if you have diarrhea, and No if you do not.
+* **Abdominal pain** (`abdominal\_pain`, select\_one, optional): This field asks about the presence of abdominal pain. Select Yes if you have abdominal pain, and No if you do not.
+* **Confusion** (`confusion`, select\_one, optional): This field asks about the presence of confusion. Select Yes if you are experiencing confusion, and No if you are not.
 * **Other symptoms** (`other\_symptoms`, text, optional): This field is for any other symptoms you are experiencing that are not listed here.
 * **Contact info** (`contact\_info`, text, \*: True/False): This field is for your contact information. Please include your name and any relevant contact information.
 * **Medical history** (`medical\_history`, text, optional): This field is for any relevant medical history you may have.
 * **Travel history** (`travel\_history`, text, optional): This field is for any recent travel history.
 * **Hospitalization** (`hospitalization`, number, optional): This field is not currently used, please do not fill it out.
-* **Medical attention** (`medical\_attention`, select\_one, optional): This field asks about whether you have received medical attention. Select "True" if you have received medical attention, and "False" if you have not.
+* **Medical attention** (`medical\_attention`, select\_one, optional): This field asks about whether you have received medical attention. Select Yes if you have received medical attention, and No if you have not.
 * **Vaccination status** (`vaccination\_status`, select\_one, optional): This field asks about your vaccination status. Select "Not vaccinated", "Partially vaccinated", or "Fully vaccinated" depending on your status.
 * **Test result** (`test\_result`, select\_one, optional): This field asks about the result of your test. Select "Negative", "Positive", or "Inconclusive" depending on your test result.
 * **Test result date** (`test\_result\_date`, date, optional): This field is for the date of your test result.

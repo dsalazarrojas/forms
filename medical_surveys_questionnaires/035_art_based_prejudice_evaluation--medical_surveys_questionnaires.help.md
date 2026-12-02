@@ -57,7 +57,7 @@ This form is designed to collect responses to a given artwork that may or may no
 	+ Yes - directly
 	+ Yes - indirectly
 	+ Neutral
-	+ False
+	+ No
 	+ Unsure
 * **How does this artwork relate to your experiences with prejudice?** (Text): Describe how the artwork connects to your personal experiences with prejudice.
 * **Likelihood of discussing this artwork with others** (Select One): How likely are you to share this artwork with others?

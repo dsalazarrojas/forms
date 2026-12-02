@@ -15,7 +15,7 @@ To complete this form, please follow these steps:
 * **Introduction** (`introduction`, `text`, optional): This is a brief introduction to the form. Please take a moment to read it before proceeding.
 * **Demographic Information** (`demographic_information`, `number`, optional): Please enter your age, which will help us understand your demographic characteristics.
 * **Cultural Background** (`cultural_background`, `text`, optional): Describe your cultural background, including your ethnicity, country of origin, or other relevant cultural information.
-* **Immigration Status** (`immigration_status`, `select_one`, optional): Please select 'True' if you are a immigrant or 'False' if you are not.
+* **Immigration Status** (`immigration_status`, `select_one`, optional): Please select Yes if you are a immigrant or No if you are not.
 * **Language Spoken** (`language_speaking`, `select_multiple`, optional): Please select all languages you speak, including English, Other languages, or Both.
 * **Language Spoken At Home** (`language_spoken_at_home`, `select_multiple`, optional): Please select all languages you speak at home, including English, Other languages, or Both.
 * **Years In US** (`years_in_us`, `number`, optional): Please enter the number of years you have been living in the US.

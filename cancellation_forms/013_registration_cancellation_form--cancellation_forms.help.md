@@ -17,5 +17,5 @@ This form is used to record the cancellation of registration in a system, likely
 * **Date of Cancellation** (Date, Optional): Enter the date on which the cancellation takes effect.
 * **Time of Cancellation** (Time, Optional): Enter the time at which the cancellation takes effect.
 * **notes** (Note, Optional): Enter any additional comments or explanations about the cancellation.
-* **Confirm Cancellation** (Select One, Optional): Select "True" to confirm the cancellation or "False" to indicate that it is not cancelled.
+* **Confirm Cancellation** (Select One, Optional): Select Yes to confirm the cancellation or No to indicate that it is not cancelled.
 * **Submit** (Text, Required): Review and submit your cancellation information.

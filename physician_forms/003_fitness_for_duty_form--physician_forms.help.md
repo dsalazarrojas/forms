@@ -22,6 +22,6 @@ To complete this form, follow these steps:
 * **Employer Name** (7, `text`, required/optional: false): Enter the name of your employer, if applicable.
 * **Employer Title** (8, `text`, required/optional: false): Enter your job title, if applicable.
 * **Date of Last Exam** (9, `date`, required/optional: false): Enter the date of your last medical examination.
-* **Fitness for Duty** (10, `select_one`, required/optional: false): Select "True" if you are fit to return to work, or "False" if you are not fit to return to work.
+* **Fitness for Duty** (10, `select_one`, required/optional: false): Select Yes if you are fit to return to work, or No if you are not fit to return to work.
 * **Additional Comments** (11, `text`, required/optional: false): Enter any additional comments or information about your return-to-work status.
 * **Form Footer** (12, `text`, required/optional: false): This field is reserved for any additional information or comments.

@@ -24,10 +24,10 @@ To complete this form, follow these steps:
 * **Customer Email** (`customer_email`, `email`, **required**): Enter your email address so we can follow up with you about your feedback.
 * **Customer Phone** (`customer_phone`, `text`, **required**): Enter your phone number so we can contact you about your feedback.
 * **Would Contact** (`would_contact`, `select_multiple`, optional): Check if you would like us to contact you about this issue:
-	+ True
+	+ Yes
 	+ False
 * **Promotion Interest** (`promotion_interest`, `select_multiple`, **required**): Check if you are interested in promotions:
-	+ True
+	+ Yes
 	+ False
 * **Customer Feedback** (`customer_feedback`, `note`, optional): If you have any further comments, please provide them here.
 * **Product Rating** (`product_rating`, `number`, **required**): Rate the quality of the product (1-10).

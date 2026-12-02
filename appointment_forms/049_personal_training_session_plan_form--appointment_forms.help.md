@@ -40,5 +40,5 @@ To complete this form, please follow these steps:
 	+ **Required**: This field is not required, but it's good practice to provide any additional information.
 * **Confirmation**: This field is used to confirm that you are aware of the client's goals and schedule.
 	+ **Type**: Select One
-	+ **Options**: True, False
+	+ **Options**: Yes, No
 	+ **Required**: This field is not required, but it's good practice to confirm your understanding of the client's goals and schedule.

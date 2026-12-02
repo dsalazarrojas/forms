@@ -42,7 +42,7 @@ This form is used to collect data on a new fashion collection's popularity and p
 * **Fashion New Collection Purchasability Rating** (`fashion_new_collection_purchasability_rating`, select_one, optional): Select the rating for purchasability (Very satisfied, Neutral, Dissatisfied).
 * **Fashion New Collection Quality** (`fashion_new_collection_quality`, select_multiple, optional): Select the quality of the fashion collection ('Yes', 'No', Other).
 * **Fashion New Collection Quality Rating** (`fashion_new_collection_quality_rating`, select_one, optional): Select the rating for quality (Very satisfied, Neutral, Dissatisfied).
-* **Fashion New Collection Intent to Buy** (`fashion_new_collection_intent_to_buy`, select_multiple, optional): Select the intent to buy the fashion collection ('True', 'False', Maybe).
+* **Fashion New Collection Intent to Buy** (`fashion_new_collection_intent_to_buy`, select_multiple, optional): Select the intent to buy the fashion collection (Yes, No, Maybe).
 * **Fashion New Collection Purchase Intent** (`fashion_new_collection_purchase_intent`, select_multiple, optional): Select the purchase intent of the fashion collection ('Yes', 'No', Other).
 * **Fashion New Collection Recommendation** (`fashion_new_collection_recommendation`, select_multiple, optional): Select the recommendation of the fashion collection ('Yes', 'No', Other).
 * **Fashion New Collection Recommendation Rating** (`fashion_new_collection_recommendation_rating`, select_multiple, optional): Select the rating for recommendation (Very satisfied, Neutral, Dissatisfied).

@@ -13,8 +13,8 @@ To complete this form, simply fill in the required fields and select your prefer
 * **Date of Birth** (`Date of Birth`, optional): Please enter your date of birth so we can keep track of your age and interests.
 * **Science Fiction Interest** (`Science Fiction Interest`, optional): Select what kind of science fiction you enjoy (Fantasy, Science, Romance, Action, Horror, or Other).
 * **Other Science Fiction Interest** (`Other Science Fiction Interest`, optional): If you have a different science fiction interest not listed, please specify it here.
-* **Science Fiction Group Membership** (`Science Fiction Group Membership`, optional): Check if you would like to join a science fiction group. If you select "False", you will not be able to join a group.
-* **Other Group** (`Other Group`, optional): If you select "False" for the above option and you have a different group in mind, please specify it here.
+* **Science Fiction Group Membership** (`Science Fiction Group Membership`, optional): Check if you would like to join a science fiction group. If you select No, you will not be able to join a group.
+* **Other Group** (`Other Group`, optional): If you select No for the above option and you have a different group in mind, please specify it here.
 * **Science Fiction Essay** (`Science Fiction Essay`, optional): If you would like to submit an essay about your favorite science fiction book or movie, please enter it here.
 * **Science Fiction Recommendation** (`Science Fiction Recommendation`, optional): If you would like to recommend a science fiction book or movie to the club, please enter it here.
 * **Science Fiction Essay Review** (`Science Fiction Essay Review`, optional): If you would like to review an essay submitted by another member, please enter it here.

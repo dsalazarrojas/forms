@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 5. Rate your overall experience with the sailing club:
 	* Choose one of the options: Excellent, Good, Fair, or Poor.
 6. Indicate if you have experienced any schedule changes during the past season:
-	* Choose one of the options: 'True' or 'False'.
+	* Choose one of the options: Yes or No.
 7. Rate the importance of schedule flexibility:
 	* Choose one of the options: Very important, Somewhat important, or Not important.
 8. Indicate your likelihood of participating in future sailing events:
@@ -47,11 +47,11 @@ To complete this form, follow these steps:
 20. Provide your social media handles:
 	* Type in your social media handles.
 21. Indicate if there is a specific contact person or department for sailing events:
-	* Choose one of the options: 'True' or 'False'.
+	* Choose one of the options: Yes or No.
 22. Provide any contact details:
 	* Type in your details.
 23. Indicate if you would like to be contacted for future sailing events:
-	* Choose one of the options: 'True' or 'False'.
+	* Choose one of the options: Yes or No.
 24. Provide any follow-up information:
 	* Type in your thoughts.
 25. Provide any feedback:

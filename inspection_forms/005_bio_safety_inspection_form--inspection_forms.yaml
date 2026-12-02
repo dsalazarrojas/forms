@@ -65,8 +65,8 @@ inputSchema:
       hint: Evidence of spills or contamination
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: immediate_actions_taken
@@ -81,8 +81,8 @@ inputSchema:
       hint: Is follow up or corrective work needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: follow_up_date

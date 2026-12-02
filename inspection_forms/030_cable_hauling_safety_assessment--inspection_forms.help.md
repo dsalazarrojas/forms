@@ -30,7 +30,7 @@ This form is designed to conduct a comprehensive safety assessment of cable haul
 
 ### Personnel training compliance (Page 3)
 **Personnel training compliance** (personnel_training_compliance, select_one, required): Indicate if all personnel involved in the cable hauling activity are certified or compliant with required training:
-	* True
+	* Yes
 	* False
 
 ### Corrective measures (Page 4)

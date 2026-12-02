@@ -29,10 +29,10 @@ To complete this form, follow these steps:
 * **Hair Dye Allergies** (`hair_dye_allergies`, select_one, required): Select one of the options: Yes - PPD Allergy, Yes - Other Allergy, No Known Allergies, Not Sure.
 * **Patch Test Required** (`patch_test_required`, select_one, required): Select one of the options: Yes - Completed, Yes - Scheduled, No - Not Done.
 * **Scalp or Skin Conditions** (`scalp_conditions`, text, optional): If you have any scalp or skin conditions, enter them here.
-* **I Understand Treatment Risks** (`treatment_risks_understood`, select_one, required): Select one of the options: 'True', 'False'.
-* **I Understand Possible Reactions** (`possible_reactions`, select_one, required): Select one of the options: 'True', 'False'.
-* **I Understand Aftercare Instructions** (`aftercare_instructions`, select_one, required): Select one of the options: 'True', 'False'.
-* **I Understand Color Results May Vary** (`color_guarantee`, select_one, required): Select one of the options: 'True', 'False'.
-* **I Consent to Proceed** (`consent_to_proceed`, select_one, required): Select one of the options: 'True', 'False'.
+* **I Understand Treatment Risks** (`treatment_risks_understood`, select_one, required): Select one of the options: Yes, No.
+* **I Understand Possible Reactions** (`possible_reactions`, select_one, required): Select one of the options: Yes, No.
+* **I Understand Aftercare Instructions** (`aftercare_instructions`, select_one, required): Select one of the options: Yes, No.
+* **I Understand Color Results May Vary** (`color_guarantee`, select_one, required): Select one of the options: Yes, No.
+* **I Consent to Proceed** (`consent_to_proceed`, select_one, required): Select one of the options: Yes, No.
 * **Client Signature** (`client_signature`, text, required): Sign your name as it is written on your identification documents.
 * **Signature Date** (`signature_date`, date, required): Enter the date you signed this form.

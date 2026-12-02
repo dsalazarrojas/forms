@@ -32,6 +32,6 @@ This form is designed to collect information from clients about their earned inc
 * **Earned Income Tax Credit End Year 2018 (20)** (`earned_income_tax_credit_2018_end_year`, select_one, Required): Select the month when the earned income tax credit period ended in 2018.
 * **Total Earned Income Tax Credit Amount 2018 (21)** (`total_earned_income_tax_credit_amount_2018`, number, Required): Enter the total earned income tax credit amount you are eligible for in 2018.
 * **Eligible for EITC (22)** (`is_eligible_for_eitc`, select_one, Required): Select 'True' if you are eligible for the earned income tax credit.
-* **EITC Start Date (23)** (`eitc_start_date`, date, Optional): Enter the start date of the earned income tax credit period. This is only visible if you select 'True' for Eligible for EITC.
-* **EITC End Date (24)** (`eitc_end_date`, date, Optional): Enter the end date of the earned income tax credit period. This is only visible if you select 'True' for Eligible for EITC.
+* **EITC Start Date (23)** (`eitc_start_date`, date, Optional): Enter the start date of the earned income tax credit period. This is only visible if you select Yes for Eligible for EITC.
+* **EITC End Date (24)** (`eitc_end_date`, date, Optional): Enter the end date of the earned income tax credit period. This is only visible if you select Yes for Eligible for EITC.
 * **Signature (25)** (`signature`, note, Required): Sign and date this form to confirm your answers.

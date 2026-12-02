@@ -29,9 +29,9 @@ The COVID-19 Private Inspections Disclosure Form is a critical tool for inspecto
 * **Property Owner Name** (text, required): This field is used to record the name of the property owner or representative. Please ensure that this is the correct name as it appears on the property's records.
 * **Property Type** (select_one, required): Select the type of property being inspected. Options include: Residential, Commercial, Industrial, Mixed use, or Other.
 * **Inspection Date** (date, required): This field is used to record the date of the inspection. Please ensure that this is the correct date of the inspection.
-* **Known COVID-19 cases at property?** (select_one, required): Select whether there have been known COVID-19 cases at the property. Options include: False, True.
+* **Known COVID-19 cases at property?** (select_one, required): Select whether there have been known COVID-19 cases at the property. Options include: No, Yes.
 * **Details of COVID-19 cases** (text, optional): If there have been known COVID-19 cases at the property, please provide detailed information about the cases.
-* **Property or occupants currently in quarantine?** (select_one, required): Select whether the property or its occupants are currently in quarantine. Options include: False, True.
+* **Property or occupants currently in quarantine?** (select_one, required): Select whether the property or its occupants are currently in quarantine. Options include: No, Yes.
 * **COVID-19 Safety Measures in Place** (select_multiple, required): Select all applicable safety measures that are currently in place at the property. Options include: Sanitization protocol, Ventilation improvements, Isolation areas, PPE available, Hand sanitizer stations, Social distancing markers, Deep cleaning schedule, Mask requirements, Other.
 * **COVID-19 Safety Compliance Status** (select_one, required): Select the COVID-19 safety compliance status of the property. Options include: Compliant, Needs improvement, Non-compliant, Unable to determine.
 * **Detailed Findings** (text, required): This field is used to record the detailed findings of the inspection. Please provide a comprehensive report of the property's COVID-19-related status.

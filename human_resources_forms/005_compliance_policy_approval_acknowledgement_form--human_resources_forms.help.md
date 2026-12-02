@@ -20,7 +20,7 @@ To complete this form, simply fill in the required fields. Start by entering you
 	+ I understand that non-compliance may result in disciplinary action.
 * **Questions or Clarifications** (`questions_clarifications`, text, optional): If you have any questions or clarifications, provide them here.
 * **Training Completion** (`training_completion`, select_one, required): Indicate if you have completed the required training for this policy.
-	+ True
+	+ Yes
 	+ False
 	+ Training Not Required
 * **Date of Acknowledgement** (`acknowledgement_date`, date, required): Enter the current date of submission.

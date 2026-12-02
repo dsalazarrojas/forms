@@ -32,7 +32,7 @@ The "Community Engagement In Sports" form collects information from individuals 
 	+ Weekends
 	+ Flexible
 * **Interested in volunteering** (`volunteer_interest`, `select_one`, required): Check if you are interested in volunteering:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Maybe
 * **Emergency contact name and phone** (`emergency_contact`, `text`, optional): Provide the name and phone number of a contact person in case of an emergency.

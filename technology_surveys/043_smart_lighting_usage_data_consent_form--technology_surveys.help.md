@@ -13,7 +13,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 
 * **Participant Information (Page 1)** (<participant_information>, text, optional): This field is a general information section where you can provide any additional details about yourself as a participant. This is entirely optional.
-* **Do you give us consent to collect your smart lighting usage data?** (<consent, select_one, optional): This question asks you to give your consent to collect your smart lighting usage data. Please select "True" if you are comfortable with your data being collected, and "False" if you are not.
+* **Do you give us consent to collect your smart lighting usage data?** (<consent, select_one, optional): This question asks you to give your consent to collect your smart lighting usage data. Please select Yes if you are comfortable with your data being collected, and No if you are not.
 * **Contact Details** (<contact_details, text, optional): This section is where you will provide your contact details. Please fill in your first name, last name, email, and phone number.
 * **First Name** (<contact_first_name, text, optional): This is the field for your first name.
 * **Last Name** (<contact_last_name, text, optional): This is the field for your last name.

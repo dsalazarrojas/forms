@@ -41,8 +41,8 @@ To complete this form, follow these steps:
 * **Submitted Time** (`submitted_time`, time, optional): Enter the time of submission.
 * **Form Category** (`form_category`, text, optional): Enter a category or label for the form.
 * **Form Description** (`form_description`, text, optional): Enter a description of the form or the testing process.
-* **Form Uploads** (`form_uploads`, select_multiple, optional): Select whether any uploads were made (True, False).
+* **Form Uploads** (`form_uploads`, select_multiple, optional): Select whether any uploads were made (Yes, No).
 * **Form Title** (`form_title`, text, required): Enter a title for the form.
 * **Form Category** (`form_category`, text, optional): Enter a category or label for the form.
 * **Form Description** (`form_description`, text, optional): Enter a description of the form or the testing process.
-* **Form Uploads** (`form_uploads`, select_multiple, optional): Select whether any uploads were made (True, False).
+* **Form Uploads** (`form_uploads`, select_multiple, optional): Select whether any uploads were made (Yes, No).

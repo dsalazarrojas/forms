@@ -25,9 +25,9 @@ This form is designed to collect visitor information for the security, safety, a
 * **Purpose of Visit** (`purpose_of_visit`, required): Select the reason for your visit from the options provided.
 * **Host or Contact Name (in firm)** (`host_name`, required): Please specify the name of the host or contact person you are meeting with.
 * **Department** (`host_department`, optional): If applicable, enter the department of the host or contact person.
-* **Consent to background check** (`background_check_consent`, optional): Select 'True' if you agree to background check, 'False' if not applicable, or 'Not Required' if not required by firm policy.
-* **Agree to NDA if required** (`nda_agreement`, optional): Select 'True' if you agree to non-disclosure agreement, 'False' if not applicable, or 'Not Required' if not required by firm policy.
-* **Parking Required** (`parking_required`, optional): Select 'True' if you will need parking, 'False' if not necessary.
+* **Consent to background check** (`background_check_consent`, optional): Select Yes if you agree to background check, No if not applicable, or 'Not Required' if not required by firm policy.
+* **Agree to NDA if required** (`nda_agreement`, optional): Select Yes if you agree to non-disclosure agreement, No if not applicable, or 'Not Required' if not required by firm policy.
+* **Parking Required** (`parking_required`, optional): Select Yes if you will need parking, No if not necessary.
 * **Accessibility or Special Needs** (`accessibility_needs`, optional): Provide any accessibility or special needs.
 * **Check-In Time** (`check_in_time`, optional): Select the check-in time of your arrival.
 * **Emergency Contact Name** (`emergency_contact_name`, optional): Enter the name of the emergency contact person.

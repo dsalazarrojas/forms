@@ -76,7 +76,7 @@ To complete this form, follow these steps:
 * **Catering Services**: Select the catering services needed for the wedding, such as:
 	+ Full
 	+ Partial
-	+ False
+	+ No
 
 ### Catering Services (ID 19)
 * **Catering Services**: Enter the catering services needed for the wedding.

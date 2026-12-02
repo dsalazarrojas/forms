@@ -30,12 +30,12 @@ The Health Data Research Sharing Consent Form is designed to collect informed co
 * **Data Use** (`data_use`, text, required): Describe how you would like your data to be used in the study.
 * **Storage Location** (`storage_location`, text, required): Specify where you would like your data to be stored.
 * **Access Control** (`access_control`, select one, required): Choose whether you want access control for your data, such as password protection or encryption.
-	+ True
+	+ Yes
 	+ False
 * **Data Retention Period** (`data_retention`, number, optional): Enter the number of years or months you would like your data to be retained.
 * **Data Retention Reason** (`data_retention_reason`, text, optional): Explain the reason for data retention.
 * **Consent** (`consent`, select one, required): Confirm whether you consent to share your data.
-	+ True
+	+ Yes
 	+ False
 * **Consent Date** (`consent_date`, date, required): Enter the date you are giving your consent.
 * **Consent Time** (`consent_time`, time, required): Enter the time you are giving your consent.

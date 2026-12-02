@@ -32,7 +32,7 @@ To complete this form, please follow these steps:
 * **Lab or Studio Facility Quality**: This is a select-one field where you can rate the quality of lab or studio facilities if applicable.
 	+ Select the level of quality you perceive in lab or studio facilities (e.g., Excellent, Good, Fair, Poor, Not Applicable).
 * **Would Recommend This Program**: This is a select-one field where you can indicate whether you would recommend this program to prospective students.
-	+ Select one of the options to indicate your stance (e.g., Definitely, Probably, Maybe, False).
+	+ Select one of the options to indicate your stance (e.g., Definitely, Probably, Maybe, No).
 * **Key Strengths of the Program**: This is a text field where you can describe the strengths of your program.
 	+ Provide a brief description of the program's strengths (e.g., excellent faculty, comprehensive curriculum, etc.).
 * **Suggestions for Program Improvement**: This is a text field where you can suggest areas for program improvement.

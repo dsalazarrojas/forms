@@ -49,7 +49,7 @@ To complete this form, follow the instructions below:
 ### Follow Up (Page 8)
 * **Follow Up** (`smart_security_partner_contact_form_page_8`, select_multiple, required): Select how you would like to be followed up:
 	+ Follow Up
-	+ False
+	+ No
 
 ### Notes (Page 9)
 * **Notes** (`smart_security_partner_contact_form_page_9`, note, optional): Add any additional notes or comments about your inquiry.

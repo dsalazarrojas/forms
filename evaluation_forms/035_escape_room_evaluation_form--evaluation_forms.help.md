@@ -49,7 +49,7 @@ Rate how immersive you found the environment. Options include:
 	+ Not at all
 * **Overall Experience Value** (Overall Experience Value, select_one, required): 
 Rate whether or not you would play this game again. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Escape Prophets** (Escape Prophets, text, optional): 
 Please use this field to give us any additional feedback about the escape room operators or staff. This will help us know if they were helpful or not.

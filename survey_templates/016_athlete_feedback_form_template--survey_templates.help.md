@@ -24,7 +24,7 @@ This form collects feedback from athletes on their experiences with our programs
 * **What do you enjoy most about our program?** (17) (Optional): Write a brief description of what the athlete enjoys most about the program.
 * **What is one thing we could do better to improve your experience?** (18) (Required): Provide a constructive feedback on how we can improve.
 * **Would you like to be contacted to discuss your feedback?** (19) (Required): Select "True" to receive a call-back.
-* **Preferred Contact Method** (20) (Optional, if selected "True" above): Select the preferred contact method (Email, Phone Call, In-person Meeting).
+* **Preferred Contact Method** (20) (Optional, if selected Yes above): Select the preferred contact method (Email, Phone Call, In-person Meeting).
 * **Date of Submission** (21) (Required): Enter the date the form was submitted.
  
 

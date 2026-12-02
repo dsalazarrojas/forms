@@ -13,7 +13,7 @@ To complete this form, please follow these steps:
 	* Poor
 3. In the "future_programs" field, describe the types of programs you would like to see in the future.
 4. For the "data_collection" field, select all that apply:
-	* True
+	* Yes
 	* False
 5. In the "session_insights" field, provide any additional insights or comments about your experience with the training session.
 6. Enter the date of the training session in the "date" field.

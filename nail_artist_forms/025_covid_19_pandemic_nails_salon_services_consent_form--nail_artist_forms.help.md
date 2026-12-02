@@ -26,9 +26,9 @@ This form is designed to gather essential information and consent from clients t
 - **I have not been in close contact with a confirmed COVID-19 case** (No close contact, select one, required): Answer this question truthfully.
 - **I do not have a fever or chills** (No fever or chills, select one, required): Answer this question truthfully.
 - **Do you have allergies to nail salon products?** (Product Allergies, select one, required): If you have allergies, please select 'True'.
-- **If yes, list allergies** (Allergy List, text, optional): If you answered 'True' to the previous question, list your allergies here.
-- **Do you have any skin or nail conditions?** (Skin or Nail Conditions, select one, optional): If you have conditions, please select 'True'.
-- **Describe conditions** (Condition Details, text, optional): If you selected 'True' for the previous question, describe your conditions here.
+- **If yes, list allergies** (Allergy List, text, optional): If you answered Yes to the previous question, list your allergies here.
+- **Do you have any skin or nail conditions?** (Skin or Nail Conditions, select one, optional): If you have conditions, please select Yes.
+- **Describe conditions** (Condition Details, text, optional): If you selected Yes for the previous question, describe your conditions here.
 - **I understand how COVID-19 is transmitted** (Understand Transmission, select one, required): Confirm your understanding of COVID-19 transmission.
 - **I understand the salon safety measures** (Understand Safety Measures, select one, required): Confirm your understanding of the salon's safety measures.
 - **I consent to receive the requested nail services** (Consent to Services, select one, required): Select 'I consent' to confirm your agreement to receive the services.

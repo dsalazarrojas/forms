@@ -49,7 +49,7 @@ To complete this form, follow these steps:
 	+ Low
 	+ Needs Service
 * **Taxi Meter and Terminal Working Correct** (`taxi_meter_check`, `select_one`, *Required*): Evaluate and select the taxi meter and terminal status of the cab from:
-	+ True
+	+ Yes
 	+ False
 * **Overall Inspection Result** (`inspection_result`, `select_one`, *Required*): Select the overall result of the inspection from:
 	+ Roadworthy

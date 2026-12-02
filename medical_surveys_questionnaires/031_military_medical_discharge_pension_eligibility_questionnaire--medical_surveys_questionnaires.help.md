@@ -28,8 +28,8 @@ To complete this form, please follow these steps:
 * **Service end date** (`Service end date`, `date`, required): Enter the date you ended your military service.
 * **Discharge date** (`Discharge date`, `date`, required): Enter the date you received your medical discharge from the military.
 * **Reason for discharge** (`Reason for discharge`, `select_multiple`, optional): Select the reason for your discharge (Dishonorable, General (Other), Medical, Other, Retired, Separation).
-* **Service connected status** (`Service connected status`, `select_one`, optional): Indicate your service connected status (True, False).
+* **Service connected status** (`Service connected status`, `select_one`, optional): Indicate your service connected status (Yes, No).
 * **Disability rating** (`Disability rating`, `text`, optional): If you have a disability rating, enter it here.
 * **Service connected rating** (`Service connected rating`, `text`, optional): If you have a service connected rating, enter it here.
 * **Military Medical Discharge Pension Eligibility** (`Military Medical Discharge Pension Eligibility`, `text`, optional): If applicable, provide any additional information about your military medical discharge pension eligibility.
-* **Veteran status** (`Veteran status`, `select_one`, optional): Indicate your veteran status (True, False).
+* **Veteran status** (`Veteran status`, `select_one`, optional): Indicate your veteran status (Yes, No).

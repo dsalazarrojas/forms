@@ -59,19 +59,19 @@ To complete this form, simply fill in the required fields and select the options
 	+ Not very much
 	+ Not at all
 * **Have You Met Siblings?** (15, Select One, Required/Optional): Select if you have met your partner's siblings:
-	+ True
+	+ Yes
 	+ False
 * **Have You Met Children?** (16, Select One, Required/Optional): Select if you have met your partner's children:
-	+ True
+	+ Yes
 	+ False
 * **Have You Met Parents?** (17, Select One, Required/Optional): Select if you have met your partner's parents:
-	+ True
+	+ Yes
 	+ False
 * **Have You Met Friends?** (18, Select One, Required/Optional): Select if you have met your partner's friends:
-	+ True
+	+ Yes
 	+ False
 * **Have You Met Family?** (19, Select One, Required/Optional): Select if you have met your partner's family:
-	+ True
+	+ Yes
 	+ False
 * **How Do You Feel?** (20, Select Multiple, Required/Optional): Select how you feel about your current relationship:
 	+ Happy
@@ -80,10 +80,10 @@ To complete this form, simply fill in the required fields and select the options
 	+ Bored
 	+ Other
 * **Would You Like to Meet?** (21, Select One, Required/Optional): Select if you would like to meet your partner:
-	+ True
+	+ Yes
 	+ False
 * **Would Like to Meet In Person?** (22, Select One, Required/Optional): Select if you would like to meet your partner in person:
-	+ True
+	+ Yes
 	+ False
 * **Rate App** (23, Select One, Required/Optional): Select how much you rate this app:
 	+ 1
@@ -92,7 +92,7 @@ To complete this form, simply fill in the required fields and select the options
 	+ 4
 	+ 5
 * **Have You Been In Treatment?** (24, Select One, Required/Optional): Select if you have been in treatment:
-	+ True
+	+ Yes
 	+ False
 * **How Many Times** (25, Number, Required/Optional): Enter the number of times you have been in treatment, if applicable.
 

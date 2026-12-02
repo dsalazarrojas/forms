@@ -12,7 +12,7 @@ The purpose of this form is to collect necessary information for the hair extens
 * **Client Information** (1, text, optional): Enter your name, address, and any other relevant contact information.
 * **Hair History** (2, note, optional): Describe your previous hair treatments, styles, and experiences, if any.
 * **Signature** (3, text, optional): This field is intended for the client to sign their name, indicating they are 18 years or older.
-* **Client Consent** (4, select_one, optional): Select 'True' if you are 18 years or older, and 'False' otherwise.
+* **Client Consent** (4, select_one, optional): Select Yes if you are 18 years or older, and No otherwise.
 * **Email** (5, email, optional): Enter your email address for contact purposes.
 * **Phone** (6, text, optional): Enter your phone number for easy communication.
 * **Additional Information** (7, text, optional): Enter any additional details or comments that may be helpful for the application process.

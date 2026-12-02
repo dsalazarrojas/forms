@@ -41,8 +41,8 @@ To complete this form, follow these steps:
 - **teacher_satisfaction** (`select_one`, optional): Choose how satisfied you are with the teacher's approach, e.g., Very satisfied, Somewhat satisfied, Not very satisfied, Not at all satisfied.
 - **overall_satisfaction** (`select_one`, optional): Choose how satisfied you are with your overall experience, e.g., Very satisfied, Somewhat satisfied, Not very satisfied, Not at all satisfied.
 - **additional_comments** (`note`, optional): Provide any additional comments or suggestions you may have.
-- **course_recommended** (`select_multiple`, optional): Choose whether you would recommend the course to others, e.g., True, False.
-- **teacher_recommended** (`select_multiple`, optional): Choose whether you would recommend the teacher to others, e.g., True, False.
-- **would_take** (`select_multiple`, optional): Choose whether you would take another course with this teacher, e.g., True, False.
-- **course_take** (`select_multiple`, optional): Choose whether you would take another course with a similar topic, e.g., True, False.
-- **teacher_take** (`select_multiple`, optional): Choose whether you would take another course with this teacher, e.g., True, False.
+- **course_recommended** (`select_multiple`, optional): Choose whether you would recommend the course to others, e.g., Yes, No.
+- **teacher_recommended** (`select_multiple`, optional): Choose whether you would recommend the teacher to others, e.g., Yes, No.
+- **would_take** (`select_multiple`, optional): Choose whether you would take another course with this teacher, e.g., Yes, No.
+- **course_take** (`select_multiple`, optional): Choose whether you would take another course with a similar topic, e.g., Yes, No.
+- **teacher_take** (`select_multiple`, optional): Choose whether you would take another course with this teacher, e.g., Yes, No.

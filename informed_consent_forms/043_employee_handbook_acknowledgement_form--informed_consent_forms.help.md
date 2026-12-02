@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 * **Company Handbooks**: This field is for employees to type in the version of the company handbook they have read.
 * **Date Read**: This field is for employees to enter the date they have read and understood the handbook.
 * **Do you understand this form is a document that outlines expectations and guidelines of the workplace?**: This field is a multiple-choice question where employees select "I understand and agree to the terms of the Employee Handbook" or "I do not understand and need further clarification".
-* **Do you agree to comply with the guidelines outlined in the handbook?**: This field is also a multiple-choice question where employees select "True" or "False".
+* **Do you agree to comply with the guidelines outlined in the handbook?**: This field is also a multiple-choice question where employees select Yes or No.
 * **Employee Acknowledgement**: This is a text field where employees can add any comments or notes they want to include.
 * **Supervisor Signature**: This field is for the supervisor to sign and date the form.
 * **Date Acknowledged**: This field is for the supervisor to enter the date they have acknowledged the employee's understanding of the handbook.

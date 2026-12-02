@@ -30,17 +30,17 @@ This form is designed to collect feedback from customers on the quality of our h
 	+ This question asks for any negative experiences you had with our service. Please provide as much detail as possible.
 * **were_your_items_packed_correctly** (select_multiple):
 	+ This question asks if your items were packed correctly. You can select multiple options:
-		- True
+		- Yes
 		- False
 		- Unsure
 * **were_your_items_in_good_condition** (select_multiple):
 	+ This question asks if your items were in good condition. You can select multiple options:
-		- True
+		- Yes
 		- False
 		- Unsure
 * **was_your_order_delivered_on_time** (select_one):
 	+ This question asks if your order was delivered on time. Please select one of the options:
-		- True
+		- Yes
 		- False
 		- Unsure
 * **any_other_comments** (text):

@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 	+ This field is used to describe your relationship with the business. Please provide a brief answer.
 * **Do You Own The Business** (do_you_own_business, select_one, optional)
 	+ Select one of the options:
-		- True
+		- Yes
 		- False
 * **Who Owns The Business** (business_partner_name, text, optional)
 	+ This field is used to identify the owner of the business. Please provide the name.

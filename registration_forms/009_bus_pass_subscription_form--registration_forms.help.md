@@ -25,7 +25,7 @@ The Bus Pass Subscription Form is designed to collect necessary information for 
 * **Government ID or Student ID Number** (`id_verification_number`, `text`, required): For verification upon inspection, please enter your government ID or student ID number.
 * **Photo Consent** (`digital_photo_consent`, `select_one`, required): If you're getting an Annual or Student pass, please indicate that you consent to having your photo taken for the pass:
 	+ Yes, I consent
-	+ False
+	+ No
 * **Payment Method** (`payment_method_choice`, `select_one`, required): Choose your preferred payment method:
 	+ Credit/Debit Card
 	+ Apple Pay / Google Pay

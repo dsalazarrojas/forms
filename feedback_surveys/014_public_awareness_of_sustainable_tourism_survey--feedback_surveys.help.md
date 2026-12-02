@@ -51,7 +51,7 @@ This form, "public_awareness_of_sustainable_tourism_survey", aims to gather info
 		- No answer
 * **have_you_ever_visited_a_sustainable_tourism_location** (Page 9):
 	+ Have you ever visited a location that promotes sustainable tourism? (Select one option)
-		- True
+		- Yes
 		- False
 		- No answer
 * **how_do_you_rate_your_knowledge_about_sustainable_tourism** (Page 10):
@@ -72,7 +72,7 @@ This form, "public_awareness_of_sustainable_tourism_survey", aims to gather info
 	+ A text field for users to elaborate on their answers.
 * **page_14** (Page 14):
 	+ Select multiple options that apply:
-		- True
+		- Yes
 		- False
 * **what_do_you_expect_from_sustainable_tourism** (Page 15):
 	+ A text field for users to describe their expectations from sustainable tourism.

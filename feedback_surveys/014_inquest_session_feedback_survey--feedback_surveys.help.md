@@ -25,7 +25,7 @@ To complete this form, follow these steps:
 * **What would you value about this inquest session** (`inquest_session_value`): This question asks for what aspects of the session you found valuable or useful. You can select multiple options.
 * **What could be improved in this session** (`session_improvement`): This open-ended question allows you to provide any suggestions or ideas for improvement.
 * **How satisfied are you with this session** (`participant_satisfaction`): This question asks for your level of satisfaction with the session. Please rate your satisfaction on a scale from 1 to 5.
-* **Would you recommend this session** (`participant_recommend`): This question asks if you would recommend this session to others. Please select one of the following options: True, False, Not sure.
+* **Would you recommend this session** (`participant_recommend`): This question asks if you would recommend this session to others. Please select one of the following options: Yes, No, Not sure.
 * **Additional feedback about inquest session** (`inquest_session_improvement`): This open-ended question allows you to provide any additional comments or feedback about the session.
 * **Additional comments about this session** (`additional_comments`): This open-ended question allows you to provide any additional thoughts or comments about the session.
 * **Participant name** (`participant_name`): This is your name as a participant in the session. Please enter your name accurately.

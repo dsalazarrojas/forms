@@ -26,7 +26,7 @@ To complete the form, follow these steps:
 * **Favorite MLB team** (`favorite_team`, text, optional): Enter the name of your favorite MLB team.
 * **How often do you watch baseball?** (`watch_frequency`, select_one, required): Select how often you watch baseball: Daily, Several times a week, Weekly, Occasionally, Rarely, Never.
 * **Have you attended a live baseball game?** (`attended_games`, select_one, required): Select "True" if you've attended a live game, "False" otherwise.
-* **If yes, how many times have you attended?** (`games_attended`, number, optional): Enter the number of times you've attended a live game, if you've answered "True" to the previous question.
+* **If yes, how many times have you attended?** (`games_attended`, number, optional): Enter the number of times you've attended a live game, if you've answered Yes to the previous question.
 * **Have you played baseball?** (`play_experience`, select_one, required): Select whether you've played baseball: Yes - Professionally, Yes - Recreationally, Yes - Youth Level, False.
 * **Favorite position to watch** (`favorite_position`, select_one, optional): Choose your favorite position to watch from the provided options: Pitcher, Catcher, Infielder, Outfielder, All Equally, No Preference.
 * **What do you most enjoy about baseball?** (`most_enjoy`, select_multiple, optional): Select the aspects of baseball you enjoy the most from the provided options: Skill and Strategy, Home Runs, Team Dynamics, Individual Performances, Statistics, Social Experience.

@@ -37,4 +37,4 @@ To complete this form, follow these steps:
 * **Order notes** (`order_notes`, `note`, required/optional): If there are any special instructions or requests for your order, enter them here.
 
 ### Confirm Order
-* **Confirm order** (`confirm`, `select_one`, required/optional): Confirm or cancel your order by selecting "True" or "False".
+* **Confirm order** (`confirm`, `select_one`, required/optional): Confirm or cancel your order by selecting Yes or No.

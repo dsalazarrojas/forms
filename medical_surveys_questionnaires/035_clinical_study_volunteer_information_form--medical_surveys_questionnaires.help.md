@@ -45,7 +45,7 @@ This form is designed to collect essential information about potential clinical 
   - This section is optional and intended for participation preferences.
 - **What times are you typically available for study visits?** (`availability_windows`, select_multiple, optional): Select your preferred times for study visits (Morning, Afternoon, Evening, Weekend).
   - This field is optional and helps us understand your availability.
-- **Are you willing to travel to our clinical site for visits?** (`travel_willingness`, select_one, optional): Indicate your willingness to travel to the clinical site (True, False).
+- **Are you willing to travel to our clinical site for visits?** (`travel_willingness`, select_one, optional): Indicate your willingness to travel to the clinical site (Yes, No).
   - This field is optional and helps us understand your travel willingness.
 - **Primary reason for volunteering for clinical research** (`volunteer_motivation`, text, optional): Please provide your primary reason for volunteering.
   - This field is optional and helps us understand your motivation for participation.

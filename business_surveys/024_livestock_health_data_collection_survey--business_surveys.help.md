@@ -39,7 +39,7 @@ To complete this form, follow these steps:
 ### Vaccination Status (5)
 * **Vaccination Status**: Select whether the farm has vaccinated its cattle.
   * Type: select one
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 
 ### Farm Practices (6)

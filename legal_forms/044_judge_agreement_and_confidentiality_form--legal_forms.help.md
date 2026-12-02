@@ -15,7 +15,7 @@ The Judge Agreement and Confidentiality Form is a legal document that outlines t
 	* Bankruptcy Court
 	* Other (please specify)
 6. **Confidentiality Agreement**: Select whether the case is under a confidentiality agreement:
-	* True
+	* Yes
 	* False
 7. **Agreement Terms**: Provide a brief description of the confidentiality terms agreed upon.
 8. **Contact Details**: Enter your contact information for future reference.

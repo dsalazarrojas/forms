@@ -38,7 +38,7 @@ To complete this form, follow these steps:
 * **Schedule Type** (`schedule_type`, `select_one`, required/optional): Select the type of meeting (In Person, Phone Call, Video Call, or Email).
 * **Availability** (`availability`, `select_multiple`, required/optional): Indicate your availability for the meeting.
 * **Preferred Communication** (`preferred_communication`, `select_one`, required/optional): Choose how you would like to be contacted (Email, Phone, Text).
-* **Confirm Meeting** (`confirm_meeting`, `select_multiple`, required/optional): Confirm that you are available to meet by selecting "True".
+* **Confirm Meeting** (`confirm_meeting`, `select_multiple`, required/optional): Confirm that you are available to meet by selecting Yes.
 * **Meeting Location** (`meeting_location`, `text`, required/optional): Enter the meeting location here.
 * **Meeting Duration** (`meeting_duration`, `select_one`, required/optional): Choose the meeting duration (15 minutes, 30 minutes, or 1 hour).
 * **Meeting Type** (`meeting_type`, `select_multiple`, required/optional): Select the type of meeting (Personal, Business, or Social).

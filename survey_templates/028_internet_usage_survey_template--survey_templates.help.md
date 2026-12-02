@@ -26,9 +26,9 @@ The Internet Usage Survey Template is a form designed to collect data about inte
 ### What is your favorite way to use the internet?
 - **What is your favorite way to use the internet?** (`internet_usage_survey_template_questions_8`, select_multiple, not required): This is a multiple-select question with options for different purposes that you use the internet for, including Social Media, Email, Online banking, Online shopping, Online learning, and Other.
 ### Do you think the internet is safe?
-- **Do you think the internet is safe?** (`internet_usage_survey_template_questions_9`, select_one, not required): This is a single-select question with options for your opinion on the safety of the internet, including True, False, and Not sure.
+- **Do you think the internet is safe?** (`internet_usage_survey_template_questions_9`, select_one, not required): This is a single-select question with options for your opinion on the safety of the internet, including Yes, No, and Not sure.
 ### Have you ever experienced online harassment?
-- **Have you ever experienced online harassment?** (`internet_usage_survey_template_questions_10`, select_one, not required): This is a single-select question with options for your experience with online harassment, including True, False, and Not sure.
+- **Have you ever experienced online harassment?** (`internet_usage_survey_template_questions_10`, select_one, not required): This is a single-select question with options for your experience with online harassment, including Yes, No, and Not sure.
 ### What is your internet connection speed?
 - **What is your internet connection speed?** (`internet_usage_survey_template_questions_11`, number, not required): This is a numerical question where you can report your internet connection speed.
 ### What is your favorite online content type?

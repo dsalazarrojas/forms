@@ -49,7 +49,7 @@ To complete this form, simply follow these steps:
 	+ Fair
 	+ Bad
 * **Have we contacted you?** (`have_we_contacted`, select_one, optional): Answer the question about whether we have contacted you:
-	+ True
+	+ Yes
 	+ False
 * **Comments 2** (`comments_2`, note, optional): Please share any additional comments or feedback you have.
 * **Date** (`date`, date, optional): If you want to record the date you filled out this form, please enter it.
@@ -67,10 +67,10 @@ To complete this form, simply follow these steps:
 	+ Worse
 	+ Unhelpful
 * **Would you use our services?** (`would_use_our_services`, select_one, optional): Answer the question about whether you would use our services:
-	+ True
+	+ Yes
 	+ False
 * **Would you recommend us?** (`would_recommend`, select_one, optional): Answer the question about whether you would recommend us to others:
-	+ True
+	+ Yes
 	+ False
 * **How do you contact us?** (`contact_us`, select_multiple, optional): Select the methods you prefer to contact us:
 	+ Email

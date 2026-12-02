@@ -121,7 +121,7 @@ The Chiropractic Treatment Intake Form is designed to gather important informati
 	+ Not applicable
 * **Other Healthcare** (`name: other_care`, type: note, optional): Provide a brief description of your current healthcare treatment.
 * **Seeing Another Healthcare Provider** (`name: seeing_other_provider`, type: select_one, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Provider Details** (`name: provider_details`, type: text, optional): Enter the name and type of your current healthcare provider.
 * **Treatment Goals** (`name: treatment_goals`, type: note, optional): Describe your treatment goals and expectations.
@@ -129,7 +129,7 @@ The Chiropractic Treatment Intake Form is designed to gather important informati
 * **Consent and Agreement** (`name: consent_agreement`, type: note, optional): Acknowledge your understanding of our consent and agreement forms.
 * **I Certify That the Information Provided is Accurate** (`name: information_accurate`, type: select_one, required): Select one of the following:
 	+ Yes, I certify
-	+ False
+	+ No
 * **I Consent to Chiropractic Examination and Treatment** (`name: consent_examination`, type: select_one, required): Select one of the following:
 	+ Yes, I consent
 	+ No, I do not consent

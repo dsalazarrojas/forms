@@ -13,9 +13,9 @@ To complete this form, simply follow these steps:
 
 * **Form Title** (`form_title`, text, optional): Enter a brief title for your feedback, such as "Feedback on Shampoo Size".
 * **How do you like the size of this shampoo?** (`feedback`, text, optional): Describe your experience with the size of the shampoo. Be as detailed as possible.
-* **Is the size too small?** (`too_small`, select_one, optional): Select "True" if the shampoo is too small, "False" if it is not too small, or "Not Sure" if you are unsure.
-* **Is the size too large?** (`too_large`, select_one, optional): Select "True" if the shampoo is too large, "False" if it is not too large, or "Not Sure" if you are unsure.
-* **Is this the perfect size?** (`perfect_size`, select_multiple, optional): Select one or more of the following options: "True", "False", or "Not Sure".
+* **Is the size too small?** (`too_small`, select_one, optional): Select Yes if the shampoo is too small, No if it is not too small, or "Not Sure" if you are unsure.
+* **Is the size too large?** (`too_large`, select_one, optional): Select Yes if the shampoo is too large, No if it is not too large, or "Not Sure" if you are unsure.
+* **Is this the perfect size?** (`perfect_size`, select_multiple, optional): Select one or more of the following options: Yes, No, or "Not Sure".
 * **What size do you think this should be?** (`size_opinion`, select_multiple, optional): Select one or more of the following options: "Small", "Medium", "Large", or "Extra Large".
 * **Date of Purchase** (`date_of_purchase`, date, optional): Enter the date you purchased the shampoo.
 * **Day** (`date_of_purchase_day`, text, optional): Enter the day you purchased the shampoo.

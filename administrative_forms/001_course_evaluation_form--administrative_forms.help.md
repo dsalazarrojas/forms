@@ -60,7 +60,7 @@ The Course Evaluation Form is a tool used to gather feedback from students about
   * **Type:** select_one
   * **Required:** false
   * **Hint:** Would you recommend this course?
-  - True
+  - Yes
   - False
 - **What scale do you prefer?**: Choose one of the following options:
   * **Type:** select_one
@@ -177,5 +177,5 @@ The Course Evaluation Form is a tool used to gather feedback from students about
   * **Type:** select_one
   * **Required:** false
   * **Hint:** Would you recommend this course to others?
-  - True
+  - Yes
   - False

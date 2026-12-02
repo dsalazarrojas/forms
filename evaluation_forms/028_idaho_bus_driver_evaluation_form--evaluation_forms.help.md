@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 * **Vehicle Model** (`vehicle_model`, `text`, optional): Enter the model of the vehicle (e.g., Corolla, Camry, etc.).
 * **Vehicle Color** (`vehicle_color`, `text`, optional): Enter the color of the vehicle.
 * **Vehicle Registration Number** (`vehicle_registration_number`, `text`, optional): Enter the vehicle registration number.
-* **Accident History** (`accident_history`, `select_multiple`, optional): Select whether the bus driver has an accident history (True, False, N/A).
+* **Accident History** (`accident_history`, `select_multiple`, optional): Select whether the bus driver has an accident history (Yes, No, N/A).
 * **Vehicle Maintenance** (`vehicle_maintenance`, `select_one`, optional): Select the overall maintenance condition of the vehicle (Good, Fair, Poor).
 * **Driver Signature** (`driver_signature`, `text`, optional): Enter the bus driver's signature.
 

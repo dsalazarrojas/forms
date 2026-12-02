@@ -32,5 +32,5 @@ To complete this form, follow these steps:
 * **Task Responsibility** (`task_responsibility`, select_one, required): Select the team member responsible for the task.
 * **Task Notes** (`task_notes`, text, optional): Enter any additional notes or comments about the task.
 * **Production Line Status** (`production_line_status`, select_one, optional): Select the production line status as "Active" or "Inactive".
-* **Task Category** (`task_category`, select_one, optional): Select whether the task is "True" or "False".
+* **Task Category** (`task_category`, select_one, optional): Select whether the task is Yes or No.
 * **Assigned By** (`assigned_by`, select_one, optional): Select the person who assigned the task.

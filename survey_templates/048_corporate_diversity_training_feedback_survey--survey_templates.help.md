@@ -87,12 +87,12 @@ This form is designed to gather feedback from employees who have attended corpor
 		- Very uncomfortable
 * **Was the training material provided (page_21)**:
 	+ Select all that apply:
-		- True
+		- Yes
 		- False
 		- Partially
 * **Was the training material easy to understand (page_22)**:
 	+ Select all that apply:
-		- True
+		- Yes
 		- False
 		- Partially
 * **How clear were the instructions provided (page_23)**:
@@ -104,11 +104,11 @@ This form is designed to gather feedback from employees who have attended corpor
 		- Very unclear
 * **Was there a Q&A or discussion (page_24)**:
 	+ Select all that apply:
-		- True
+		- Yes
 		- False
 		- Partially
 * **Was the training content relevant to your role (page_25)**:
 	+ Select all that apply:
-		- True
+		- Yes
 		- False
 		- Partially

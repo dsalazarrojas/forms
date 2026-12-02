@@ -18,7 +18,7 @@ To complete this form, simply follow these steps:
 	+ Somewhat Affordable
 	+ Not Very Affordable
 * **Financial Comfort** (`3`, `select_one`, required): Please indicate your level of financial comfort with this property:
-	+ True
+	+ Yes
 	+ False
 * **Tenant Satisfaction** (`4`, `date`, optional): If you're comfortable sharing, please enter the date of your move-in or lease start date.
 * **Contact Info** (`5`, `text`, optional): Please enter any contact information you'd like to provide for follow-up communication.

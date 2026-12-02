@@ -57,7 +57,7 @@ The Church Event Evaluation Form is designed to collect feedback from attendees 
 	+ Definitely
 	+ Probably
 	+ Not Sure
-	+ False
+	+ No
 * **Referral Likelihood** (`referral_likelihood`, select_one, required): Indicate how likely you are to recommend our events to others. Choose one of the following options:
 	+ Very Likely
 	+ Likely

@@ -25,10 +25,10 @@ To complete this form, simply fill in the required fields as accurately as possi
 	+ Coach/Bus
 * **Estimated Number of Passengers* (number):** Enter the estimated number of passengers.
 * **Require Meet and Greet Service? (select_one):** Select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **Is this a recurring corporate requirement? (select_one):** Select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **Other Requirements or Special Needs (Optional)**: Enter any additional requirements or special needs.
 * **How soon do you need the quote? (select_one):** Select one of the options:

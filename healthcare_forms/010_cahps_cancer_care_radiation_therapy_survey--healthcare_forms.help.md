@@ -28,11 +28,11 @@ The CAHPS Cancer Care Radiation Therapy Survey is a tool used to evaluate the pa
 * **Did the team talk to you about how to manage pain during therapy?** (`pain_management_discussion`, select_one, required): Choose one of the following:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **Were you given clear information about potential side effects?** (`side_effects_info`, select_one, required): Choose one of the following:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **How often did you start your radiation treatment on time?** (`appointment_punctuality`, select_one, required): Choose one of the following:
 	+ Never
 	+ Sometimes
@@ -52,7 +52,7 @@ The CAHPS Cancer Care Radiation Therapy Survey is a tool used to evaluate the pa
 * **Did you receive enough emotional support from the facility staff?** (`emotional_support`, select_one, optional): Choose one of the following:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **Overall rating of your radiation therapy care** (`overall_rating`, select_one, required): Choose one of the following:
 	+ 0 (worst)
 	+ 1
@@ -67,7 +67,7 @@ The CAHPS Cancer Care Radiation Therapy Survey is a tool used to evaluate the pa
 	+ 10 (best)
 * **Is there anything else you would like to tell us about your care?** (`additional_feedback`, text, optional): Please provide any additional comments or concerns you may have.
 * **Would you like your responses to remain anonymous?** (`anonymous_participation`, select_one, required): Choose one of the following:
-	+ True
+	+ Yes
 	+ False
 
 **Note:** Please answer all required fields honestly and thoroughly. Your feedback is valuable to us in improving cancer care.

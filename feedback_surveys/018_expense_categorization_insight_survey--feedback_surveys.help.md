@@ -11,7 +11,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 
-* **How do you currently categorize expenses?**: This question is asking about your current categorization approach for expenses. You have two options: "True" and "False". Please select one or multiple options that apply to you.
+* **How do you currently categorize expenses?**: This question is asking about your current categorization approach for expenses. You have two options: Yes and No. Please select one or multiple options that apply to you.
 * **Can you walk us through your review process?**: This question is asking about your current process for reviewing and approving expenses. Please provide a detailed description of your current process.
 * **What do you think is the current state of our category system?**: This question is asking about your perception of the current category system's strengths and weaknesses. Please provide an honest and constructive feedback on your experience.
 * **What ideas do you have to improve the category system?**: This is an open-ended question asking for ideas on how to improve the category system. Please share any thoughts or suggestions you have on how we can better categorize expenses.

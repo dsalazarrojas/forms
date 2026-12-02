@@ -237,7 +237,7 @@ inputSchema:
       options:
       - Yes Will Apply
       - Maybe
-      - 'False'
+      - 'No'
       required: true
     - id: 30
       name: fafsa_filed
@@ -245,8 +245,8 @@ inputSchema:
       hint: Free Application for Federal Student Aid
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Progress
       required: false
     - id: 31
@@ -294,5 +294,5 @@ inputSchema:
       type: select_one
       options:
       - Yes I Accept
-      - 'False'
+      - 'No'
       required: true

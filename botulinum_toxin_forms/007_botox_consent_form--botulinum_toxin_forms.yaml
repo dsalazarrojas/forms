@@ -90,8 +90,8 @@ inputSchema:
       hint: Are you taking any blood thinning medications
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: previous_botox
@@ -119,8 +119,8 @@ inputSchema:
       hint: Have alternative treatments been discussed with you
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: questions_answered
@@ -137,8 +137,8 @@ inputSchema:
       hint: I am consenting voluntarily without coercion
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: follow_up_agreement
@@ -147,7 +147,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: photo_documentation

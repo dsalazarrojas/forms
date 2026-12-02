@@ -22,12 +22,12 @@ To complete this form, please follow the steps below:
 * **What are you sending for?** (`what_are_you_sending_for`, select_multiple, optional): Choose the type of property you are inquiring about (Home, Apartment, Condo, Townhouse, Other).
 * **Other Property Type** (`other_property_type`, text, optional): If the above options do not apply to you, please specify the type of property you are sending for.
 * **How did you find us?** (`how_did_you_find_us`, select_one, optional): Select how you found TheLeverageCo.com (Website, Social Media, Word of Mouth, Referral, Online Search, Other).
-* **Have you worked with us before?** (`have_you_worked_with_us_before`, select_one, optional): Select if you have worked with us before (True, False).
+* **Have you worked with us before?** (`have_you_worked_with_us_before`, select_one, optional): Select if you have worked with us before (Yes, No).
 * **What brought you to us?** (`what_brought_you_to_us`, text, optional): Enter the reason you are reaching out to us.
 * **What did you like most?** (`what_did_you_like_most`, text, optional): Enter the aspect you liked most about our service or experience.
 * **What did you dislike?** (`what_did_you_dislike`, text, optional): Enter the aspect you disliked about our service or experience.
 * **How can we improve?** (`how_can_we_improve`, text, optional): Enter any suggestions or improvements you have for our service.
-* **Is it your first time buying?** (`is_it_your_first_time_buying`, select_one, optional): Select if this is your first time buying a property (True, False).
+* **Is it your first time buying?** (`is_it_your_first_time_buying`, select_one, optional): Select if this is your first time buying a property (Yes, No).
 * **Number of Children** (`number_of_children`, number, optional): Enter the number of children you have.
 * **Number of Guests** (`number_of_guests`, number, optional): Enter the number of guests you have.
 * **Number of Bedrooms** (`number_of_bedrooms`, number, optional): Enter the number of bedrooms in the property you are inquiring about.

@@ -11,10 +11,10 @@ To complete this form, simply answer the questions to the best of your ability. 
 * **1. Photography Equipment Survey** (`number`): This is a required field to help us keep track of the number of surveys completed.
 * **2. Camera Body Type** (`select_one`): Choose the type of camera body you have used. Options are DSLR, Mirrorless, and Medium Format.
 * **3. Lenses Used** (`select_multiple`): Select all the lenses you have used with our equipment. Options are Yes and No.
-* **4. Flash Used** (`select_one`): Choose if you have used flash with our equipment. Options are True and False.
-* **5. Tripod Used** (`select_one`): Choose if you have used a tripod with our equipment. Options are True and False.
+* **4. Flash Used** (`select_one`): Choose if you have used flash with our equipment. Options are Yes and No.
+* **5. Tripod Used** (`select_one`): Choose if you have used a tripod with our equipment. Options are Yes and No.
 * **6. Satisfaction Rating** (`select_one`): Rate your overall satisfaction with our equipment. Options are 1-5.
-* **7. Purchase Intent** (`select_one`): Choose if you are likely to purchase our photography equipment. Options are True and False.
+* **7. Purchase Intent** (`select_one`): Choose if you are likely to purchase our photography equipment. Options are Yes and No.
 * **8. Photography Equipment Purchase** (`number`): This is a required field to help us track the number of photography equipment purchases.
 * **9. Photography Equipment Satisfaction** (`number`): This is a required field to help us track the satisfaction level of our equipment.
 * **10. Photography Equipment Purchase Intent** (`number`): This is a required field to help us track the purchase intent of our equipment.

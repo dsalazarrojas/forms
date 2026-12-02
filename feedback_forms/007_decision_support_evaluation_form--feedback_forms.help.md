@@ -33,5 +33,5 @@ The purpose of this form is to evaluate the decision support provided by a servi
 	+ Rarely
 	+ Never
 * **How many times have you used this service?**: This question asks you to provide the number of times you have used this service.
-* **Have you ever used this service before?**: This question is a single-choice question that asks if you have ever used the service before. Select 'True' or 'False'.
+* **Have you ever used this service before?**: This question is a single-choice question that asks if you have ever used the service before. Select Yes or No.
 * **Additional feedback or suggestions?**: This is a text field where you can provide any additional feedback or suggestions you have about the service.

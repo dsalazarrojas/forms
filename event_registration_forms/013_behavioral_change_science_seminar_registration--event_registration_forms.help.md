@@ -31,8 +31,8 @@ The purpose of this form is to collect information from potential attendees for 
 * **Dietary Restrictions** (`dietary_restrictions`, `text`, optional): If you have any dietary restrictions, please describe them.
 
 ### -- Accessibility and Preferences --
-* **Are You Interested in Networking Sessions** (`networking_interest`, `select_one`, optional): If you're interested in networking sessions, select 'True'.
-* **Have You Attended Our Seminars Before** (`prior_seminars`, `select_one`, optional): If you've attended any of our prior seminars, select 'True'.
+* **Are You Interested in Networking Sessions** (`networking_interest`, `select_one`, optional): If you're interested in networking sessions, select Yes.
+* **Have You Attended Our Seminars Before** (`prior_seminars`, `select_one`, optional): If you've attended any of our prior seminars, select Yes.
 * **How Did You Hear About This Seminar** (`referral_source`, `select_one`, optional): Select how you heard about the seminar.
 
 Note: This guide assumes that you are filling out the form as a new user. If you have already registered for a seminar, please do not repeat this process.

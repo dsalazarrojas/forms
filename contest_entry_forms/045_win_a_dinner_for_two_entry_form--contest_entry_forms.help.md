@@ -4,7 +4,7 @@ The "win_a_dinner_for_two_entry_form" is a contest entry form designed to collec
 
 ## How To Complete This Form
 1. Review the form's sections and understand what kind of information is being collected.
-2. Select the correct entry option (True, False, or Maybe) for each question.
+2. Select the correct entry option (Yes, No, or Maybe) for each question.
 3. Provide your name in the format required for a standard contact form.
 4. Enter a valid email address that you or your party has access to.
 5. Enter your phone number (if applicable).

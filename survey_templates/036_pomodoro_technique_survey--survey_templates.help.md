@@ -15,5 +15,5 @@ To complete this form, please answer the questions honestly and thoroughly. You 
 * **FOCUS** (`focus`, `select_one`, required: false): This question measures how focused you feel during your sessions. You can choose from the options: "Not at all", "Somewhat", "Somewhat focused", "Very focused", "Extremely focused".
 * **productivity** (`productivity`, `select_one`, required: false): This question measures how productive you feel during your sessions. You can choose from the options: "Not productive at all", "Somewhat productive", "Very productive", "Extremely productive".
 * **satisfaction** (`satisfaction`, `select_one`, required: false): This question measures how satisfied you are with the Pomodoro Technique. You can choose from the options: "Not satisfied at all", "Somewhat satisfied", "Very satisfied", "Extremely satisfied".
-* **RECOMMEND** (`recommend`, `select_multiple`, required: false): This question asks if you recommend the Pomodoro Technique to others. You can choose from the options: "True" or "False".
+* **RECOMMEND** (`recommend`, `select_multiple`, required: false): This question asks if you recommend the Pomodoro Technique to others. You can choose from the options: Yes or No.
 * **comments** (`comment`, `text`, required: false): This is a text field where you can provide any additional comments or suggestions about the Pomodoro Technique.

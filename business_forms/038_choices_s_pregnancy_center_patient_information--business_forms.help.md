@@ -41,7 +41,7 @@ To complete this form, please follow the instructions below:
 * **Services Requested** (`services_requested`, note, optional): Enter the services you are interested in or need.
 * **Reason for Visit** (`reason_for_visit`, select_multiple, required): Select all the services you are interested in or need.
 * **Are you interested in counseling services** (`need_counseling`, select_one, required): Select "True" if you are interested in counseling services, or "False" if not.
-* **Do you need material assistance** (`need_material_assistance`, select_one, optional): Select "True" if you need material assistance, or "False" if not.
+* **Do you need material assistance** (`need_material_assistance`, select_one, optional): Select Yes if you need material assistance, or No if not.
 * **Medical Information** (`medical_information`, note, optional): Enter any medical information that may be relevant to your care.
 * **Do you have health insurance** (`have_insurance`, select_one, required): Select "True" if you have health insurance, or "False" if not.
 * **Insurance Provider** (`insurance_provider`, text, optional): Enter your insurance provider.
@@ -51,10 +51,10 @@ To complete this form, please follow the instructions below:
 * **Medical Conditions** (`medical_conditions`, text, optional): Enter any medical conditions you have.
 * **Allergies** (`allergies`, text, optional): Enter any allergies you have.
 * **Lifestyle Information** (`lifestyle_information`, note, optional): Enter any lifestyle information that may be relevant to your care.
-* **Do you use tobacco products** (`tobacco_use`, select_one, optional): Select "True" if you use tobacco products, or "False" if not.
-* **Do you consume alcohol** (`alcohol_use`, select_one, optional): Select "True" if you consume alcohol, or "False" if not.
+* **Do you use tobacco products** (`tobacco_use`, select_one, optional): Select Yes if you use tobacco products, or No if not.
+* **Do you consume alcohol** (`alcohol_use`, select_one, optional): Select Yes if you consume alcohol, or No if not.
 * **Do you have a support system** (`support_system`, select_one, optional): Select how much support you have, from "Yes, strong support" to "No support."
-* **Is your partner aware of the pregnancy** (`partner_aware`, select_one, optional): Select "True" if your partner is aware of the pregnancy, or "False" if not.
+* **Is your partner aware of the pregnancy** (`partner_aware`, select_one, optional): Select Yes if your partner is aware of the pregnancy, or No if not.
 * **How Did You Hear About Us** (`how_did_you_hear`, select_one, optional): Select how you heard about the center.
 * **Do you have any special needs** (`special_needs`, text, optional): Enter any special needs you may have.
 * **Additional Comments or Questions** (`additional_comments`, text, optional): Enter any additional comments or questions you have.

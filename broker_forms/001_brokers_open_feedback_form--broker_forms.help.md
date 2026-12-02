@@ -57,6 +57,6 @@ The Brokers Open Feedback Form is designed to collect feedback from real estate 
 	+ 15+
 * **Additional Comments** (`additional_comments`, `text`, optional): Provide any other feedback.
 * **Would You Recommend This Listing** (`would_recommend`, `select_one`, optional): Would you recommend this listing to other agents? Choose from:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe

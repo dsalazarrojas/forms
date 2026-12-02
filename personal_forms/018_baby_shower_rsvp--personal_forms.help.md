@@ -31,11 +31,11 @@ To complete this form, follow these steps:
 * **Names of Additional Guests** (`guest_names`, `text`, optional): Enter the names of the additional guests, if any.
 * **Dietary Restrictions or Allergies** (`dietary_restrictions`, `text`, optional): Enter any dietary restrictions or allergies you have.
 * **Beverage Preference** (`beverage_preference`, `select_one`, optional): Select your preferred beverage.
-* **Will You Bring a Gift** (`bringing_gift`, `select_one`, optional): Select "True", "Gift card", or "Bringing something homemade".
+* **Will You Bring a Gift** (`bringing_gift`, `select_one`, optional): Select Yes, "Gift card", or "Bringing something homemade".
 * **Type of Gift** (`gift_type`, `text`, optional): Enter the type of gift you plan to bring.
 * **Willing to Help with Event** (`helping_with_event`, `select_one`, optional): Select the tasks you can assist with.
 * **Tasks You Can Help With** (`help_tasks`, `select_multiple`, optional): Select the specific tasks you can help with.
-* **Do You Need Transportation Help** (`transportation_needed`, `select_one`, optional): Select "True" if you need help with transportation.
+* **Do You Need Transportation Help** (`transportation_needed`, `select_one`, optional): Select Yes if you need help with transportation.
 * **Song Requests** (`song_requests`, `text`, optional): Enter any song requests you have.
 * **Message for Expectant Parents** (`message_for_parents`, `text`, optional): Enter a message or wish for the expectant parents.
 * **How Do You Know the Parents** (`how_know_parents`, `select_one`, optional): Select how you know the parents.

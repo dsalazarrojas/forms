@@ -55,17 +55,17 @@ To complete this form, please follow the steps below:
 * **Marketing Description** (`id: 32`, `label: Marketing Description`, `hint: For directory listing`, `type: text`, `required: false`): Enter additional marketing materials for your listing.
 * **Keywords** (`id: 33`, `label: Keywords`, `hint: For search`, `type: text`, `required: false`): Enter keywords for your listing to improve searchability.
 * **Social Media** (`id: 34`, `label: Social Media`, `hint: Links`, `type: text`, `required: false`): Enter links to your social media platforms.
-* **Case Studies** (`id: 35`, `label: Case Studies Available`, `hint: Do you have case studies`, `type: select_one`, `options: True, False, Will Provide`, `required: false`): Select whether you have case studies available.
-* **References** (`id: 36`, `label: References Available`, `hint: Can you provide`, `type: select_one`, `options: True, False`, `required: false`): Select whether you can provide references.
+* **Case Studies** (`id: 35`, `label: Case Studies Available`, `hint: Do you have case studies`, `type: select_one`, `options: Yes, No, Will Provide`, `required: false`): Select whether you have case studies available.
+* **References** (`id: 36`, `label: References Available`, `hint: Can you provide`, `type: select_one`, `options: Yes, No`, `required: false`): Select whether you can provide references.
 * **Payment Information** (`id: 37`, `label: Payment Information`, `hint: For paid listings`, `type: note`, `required: false`): Enter payment information for paid listings.
 * **Payment Method** (`id: 38`, `label: Payment Method`, `hint: How to pay`, `type: select_one`, `options: Credit Card, Invoice, Purchase Order, Wire Transfer`, `required: false`): Select the payment method for your listing.
 * **Billing Contact** (`id: 39`, `label: Billing Contact`, `hint: Who handles billing`, `type: text`, `required: false`): Enter the contact person who handles billing.
 * **Billing Email** (`id: 40`, `label: Billing Email`, `hint: Billing email`, `type: email`, `required: false`): Enter the email address of the billing contact.
 * **Terms and Conditions** (`id: 41`, `label: Terms and Conditions`, `hint: Please read`, `type: note`, `required: false`): Review the terms and conditions of the directory.
 * **Terms Acceptance** (`id: 42`, `label: Terms Acceptance`, `hint: Do you agree`, `type: select_one`, `options: I Agree, I Do Not Agree`, `required: true`): Select whether you agree to the terms and conditions.
-* **Privacy Policy** (`id: 43`, `label: Privacy Policy`, `hint: Have you read`, `type: select_one`, `options: True, False`, `required: true`): Select whether you have read and understood the privacy policy.
-* **Directory Guidelines** (`id: 44`, `label: Directory Guidelines`, `hint: Do you understand`, `type: select_one`, `options: True, False`, `required: true`): Select whether you understand the directory guidelines.
-* **Marketing Consent** (`id: 45`, `label: Marketing Consent`, `hint: Can we contact you`, `type: select_one`, `options: True, False`, `required: true`): Select whether you agree to be contacted for marketing purposes.
+* **Privacy Policy** (`id: 43`, `label: Privacy Policy`, `hint: Have you read`, `type: select_one`, `options: Yes, No`, `required: true`): Select whether you have read and understood the privacy policy.
+* **Directory Guidelines** (`id: 44`, `label: Directory Guidelines`, `hint: Do you understand`, `type: select_one`, `options: Yes, No`, `required: true`): Select whether you understand the directory guidelines.
+* **Marketing Consent** (`id: 45`, `label: Marketing Consent`, `hint: Can we contact you`, `type: select_one`, `options: Yes, No`, `required: true`): Select whether you agree to be contacted for marketing purposes.
 * **Additional Comments** (`id: 46`, `label: Additional Comments`, `hint: Any other details`, `type: text`, `required: false`): Enter any additional comments or details.
 * **How Did You Hear About Us** (`id: 47`, `label: How Did You Hear About Us`, `hint: How did you find us`, `type: select_one`, `options: Website, Referral, Search Engine, Social Media, Advertisement, Other`, `required: false`): Select how you heard about the directory.
 * **Authorized Signature** (`id: 48`, `label: Authorized Signature`, `hint: Digital signature`, `type: text`, `required: true`): Enter a digital signature for the authorized person.

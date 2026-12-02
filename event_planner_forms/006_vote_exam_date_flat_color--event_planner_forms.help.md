@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ Colorful
 * **Background Image** (`vote_exam_date_flat_color_background_image`, `text`, required/optional): Upload a background image.
 * **Background Repeat** (`vote_exam_date_flat_color_background_repeat`, `select_multiple`, required/optional): Decide on the background repeat:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Background Position** (`vote_exam_date_flat_color_background_position`, `select_multiple`, required/optional): Choose the background position:
 	+ Center

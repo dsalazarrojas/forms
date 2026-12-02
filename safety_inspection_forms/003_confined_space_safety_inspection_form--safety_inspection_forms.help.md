@@ -29,20 +29,20 @@ This form is used to record the results of a safety inspection of confined space
 	+ Equipment Inspection
 	+ Compliance Audit
 * **Entry Permit Displayed** (`permit_displayed`, select_one, required): Check if the permit is posted at the entry point:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Warning Signs Posted** (`warning_signs_posted`, select_one, required): Check if danger signs are visible at all entry points:
-	+ True
+	+ Yes
 	+ False
 * **Barriers and Guardrails** (`barriers_in_place`, select_one, required): Check the condition of the physical barriers protecting the opening:
 	+ Yes - Adequate
 	+ Yes - Needs Improvement
-	+ False
+	+ No
 * **Atmospheric Monitor** (`atmospheric_monitor`, select_one, required): Check if a calibrated gas monitor is on site:
 	+ Yes - Calibrated
 	+ Yes - Needs Calibration
-	+ False
+	+ No
 * **Monitor Calibration Date** (`monitor_calibration_date`, date, optional): Enter the last date the monitor was calibrated.
 * **Ventilation System Status** (`ventilation_system`, select_one, required): Check the condition and operation of the ventilation equipment:
 	+ Operating Properly
@@ -54,7 +54,7 @@ This form is used to record the results of a safety inspection of confined space
 	+ Yes - Visual
 	+ Yes - Voice
 	+ Yes - Other
-	+ False
+	+ No
 * **Rescue Equipment** (`rescue_equipment`, select_one, required): Check the condition of retrieval and rescue equipment:
 	+ All Equipment Present and Functional
 	+ Equipment Present - Some Issues
@@ -88,7 +88,7 @@ This form is used to record the results of a safety inspection of confined space
 	+ Face Shields
 	+ Chemical Suits
 * **Trained Attendant** (`attendant_present`, select_one, required): Check if a trained attendant is stationed outside:
-	+ True
+	+ Yes
 	+ False
 	+ Entry Not In Progress
 * **Number of Entrants** (`entrant_count`, number, optional): Enter the number of workers in the space.
@@ -101,7 +101,7 @@ This form is used to record the results of a safety inspection of confined space
 	+ Critical - Entry Must Stop
 * **Inspector Signature** (`inspector_signature`, text, required): Sign the form to confirm completion.
 * **Follow-Up Inspection Required** (`follow_up_required`, select_one, required): Check if a follow-up inspection is needed:
-	+ True
+	+ Yes
 	+ False
 * **Follow-Up Date** (`follow_up_date`, date, optional): Enter the date of the follow-up inspection.
 

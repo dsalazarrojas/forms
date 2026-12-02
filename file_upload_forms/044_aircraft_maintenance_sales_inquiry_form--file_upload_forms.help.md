@@ -88,7 +88,7 @@ The Aircraft Maintenance Sales Inquiry Form is designed to gather information fr
   - Advertisement
   - Other
 * **Documents Attached** (`documents_attached`, `select_one`, required): Select if you have documents to attach:
-  - True
+  - Yes
   - False
 * **Document Types** (`document_types`, `select_multiple`, optional): Select what documents you are attaching:
   - Maintenance records

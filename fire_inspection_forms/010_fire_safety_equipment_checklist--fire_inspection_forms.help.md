@@ -34,7 +34,7 @@ To complete this form, follow these steps:
   Fire extinguishers hydrants are essential for fire suppression. Indicate if they are present and functioning correctly.
 * **Emergency Power Generators** (`Emergency Power Generators`, `Select One`, **required**):
   Emergency power generators are essential for emergency lighting and power. Select if they are present and functioning correctly:
-  * True
+  * Yes
   * False
 * **Fire Safety Equipment** (`Fire Safety Equipment`, `Select Multiple`, **not required**):
   This field is a text input for additional fire safety equipment not listed in the other pages.

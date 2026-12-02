@@ -27,7 +27,7 @@ This life insurance quote form is designed to help you gather quotes for life in
     *   Term Life
     *   Universal Life
 *   **Smoker** (`smoker`, `select_one`, required: false): Are you a smoker?
-    *   True
+    *   Yes
     *   False
 *   **Beneficiary** (`beneficiary`, `select_multiple`, required: false): Choose who you would like to be your beneficiary.
     *   Father

@@ -20,4 +20,4 @@ The Animal Adoption Application ARP is designed to be a comprehensive and accura
 * **Pet preference**: Describe the species, age, or breed of pet you are interested in adopting.
 * **Household members**: Enter the number and ages of all individuals living in your household.
 * **Veterinary reference**: If applicable, enter the name and contact information of a veterinarian who can vouch for your pet care history.
-* **I agree to adoption terms and responsibilities**: Select "True" to confirm your understanding and agreement to the adoption terms and responsibilities.
+* **I agree to adoption terms and responsibilities**: Select Yes to confirm your understanding and agreement to the adoption terms and responsibilities.

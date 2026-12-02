@@ -9,7 +9,7 @@ To complete this form, follow these steps:
 1. Please read the instructions carefully before filling out the form.
 2. If you agree to report your utility cost data, select "Utility Cost Reporting Consent" in the dropdown list on page 2.
 3. If you disagree or have other preferences, choose "Other" in the dropdown list on page 2.
-4. Confirm your choice by selecting "True" on page 3, if you agree to report your costs.
+4. Confirm your choice by selecting Yes on page 3, if you agree to report your costs.
 5. Finally, review your answers before submitting the form.
 
 ## Field-by-Field Explanation

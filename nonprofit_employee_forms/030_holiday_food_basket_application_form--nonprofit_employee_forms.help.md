@@ -34,7 +34,7 @@ To complete this form, follow these steps:
 	+ Homeless Shelter
 	+ Other
 * **Holiday Food Basket Distribution** (`holiday_food_basket_distribution`, select_multiple, required): Indicate whether you'd like to distribute the food baskets to:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Holiday Food Basket Recipient** (`holiday_food_basket_recipient`, select_multiple, required): Indicate whether you'd like to receive the food baskets:

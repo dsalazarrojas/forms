@@ -8,7 +8,7 @@ This form is used to collect information about upcoming training schedules for a
 3. Select the "Schedule Period" from the options (Weekly, Monthly, Quarterly, or Annual).
 4. Enter the "Training Period Start Date" and "Training Period End Date".
 5. For each course, enter the "Course Name", "Course Type", "Start Date", "Duration in Hours", "Number of Participants", "Primary Instructor Name", and "Training Location" fields.
-6. Select the "Budget Approved for Training" option (True, False, or Pending).
+6. Select the "Budget Approved for Training" option (Yes, No, or Pending).
 
 ## Field-by-Field Explanation
 * **Unit Name**: Enter the name of the unit participating in the training event.

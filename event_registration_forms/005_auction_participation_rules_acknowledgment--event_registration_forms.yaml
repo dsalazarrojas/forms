@@ -46,8 +46,8 @@ inputSchema:
       hint: Confirm understanding of payment timing and fees
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: pickup_terms_understood
@@ -55,8 +55,8 @@ inputSchema:
       hint: Confirm pickup timeframes and responsibilities
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
       name: special_accommodations

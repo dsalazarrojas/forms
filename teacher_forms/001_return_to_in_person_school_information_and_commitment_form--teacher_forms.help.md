@@ -22,10 +22,10 @@ To complete the form, please follow these steps:
 * **Student's Name** (`students_name`, text, required/false): Enter the student's full name accurately.
 * **Parent Email** (`parent_email`, email, required/false): Enter the parent's email address for easy contact purposes.
 * **Parent Phone** (`parent_phone`, text, required/false): Enter the parent's phone number for easy communication.
-* **Parent Permission** (`parent_permission`, select_one, required/false): Indicate whether the parent has given permission for the student to return to school. Options are 'True', 'False', or Not Sure.
-* **Student Permission** (`student_permission`, select_multiple, required/false): Specify whether the student has given permission to return to school. Options are 'True', 'False', or multiple selections can be made.
+* **Parent Permission** (`parent_permission`, select_one, required/false): Indicate whether the parent has given permission for the student to return to school. Options are Yes, No, or Not Sure.
+* **Student Permission** (`student_permission`, select_multiple, required/false): Specify whether the student has given permission to return to school. Options are Yes, No, or multiple selections can be made.
 * **Student Attendance** (`student_attendance`, date, required/false): Enter the date when the student can attend school again.
-* **Teacher Permission** (`teacher_permission`, select_one, required/false): Indicate whether the teacher has given permission for the student to return to school. Options are 'True', 'False'.
+* **Teacher Permission** (`teacher_permission`, select_one, required/false): Indicate whether the teacher has given permission for the student to return to school. Options are Yes, No.
 * **School Start Date** (`school_start_date`, date, required/false): Enter the date when the student is expected to return to school.
 * **School End Date** (`school_end_date`, date, required/false): Enter the date when the student is expected to leave school again.
 * **Notes** (`notes`, note, required/false): Add any additional comments or notes relevant to the student's return.

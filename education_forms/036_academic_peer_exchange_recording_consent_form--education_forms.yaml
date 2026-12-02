@@ -30,8 +30,8 @@ inputSchema:
       hint: Permission for audio or video recording
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: permission_to_share
@@ -41,7 +41,7 @@ inputSchema:
       options:
       - Yes publicly
       - Yes internally only
-      - 'False'
+      - 'No'
       required: true
     - id: 6
       name: retention_period

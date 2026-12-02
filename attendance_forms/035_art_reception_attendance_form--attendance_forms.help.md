@@ -25,10 +25,10 @@ This form is designed to help event organizers collect information about attende
 * **Beverage Preference** (`beverage_preference`, select_one, optional): Choose your preferred beverage type (Wine, Beer, Cocktails, Non-Alcoholic, or No Preference).
 * **Accessibility Needs** (`accessibility_needs`, select_one, required): Select "True" if you have any accessibility needs, "False" otherwise.
 * **Accessibility Details** (`accessibility_details`, text, optional): Provide details about your accessibility needs if necessary.
-* **Parking Needed** (`parking_needed`, select_one, optional): Select "True" if you need parking, "False" otherwise.
-* **Coat Check Needed** (`coat_check_needed`, select_one, optional): Select "True" if you need coat check, "False" otherwise.
-* **Interested in Artwork** (`interested_in_artwork`, select_one, optional): Select "True" if you are interested in purchasing artwork, "False" or "Maybe" otherwise.
-* **Press Attendance** (`press_attendance`, select_one, optional): Select "True" if you are attending as press, "False" otherwise.
+* **Parking Needed** (`parking_needed`, select_one, optional): Select Yes if you need parking, No otherwise.
+* **Coat Check Needed** (`coat_check_needed`, select_one, optional): Select Yes if you need coat check, No otherwise.
+* **Interested in Artwork** (`interested_in_artwork`, select_one, optional): Select Yes if you are interested in purchasing artwork, No or "Maybe" otherwise.
+* **Press Attendance** (`press_attendance`, select_one, optional): Select Yes if you are attending as press, No otherwise.
 * **Media Outlet** (`media_outlet`, text, optional): If attending as press, enter the name of the publication.
 * **How Heard** (`how_heard`, select_one, optional): Choose how you heard about the reception (Email Invitation, Social Media, Gallery Website, Friend, Advertisement, or Other).
 * **Additional Comments** (`additional_comments`, text, optional): Use this field to provide any additional comments or requests.

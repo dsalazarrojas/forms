@@ -22,7 +22,7 @@ This form is used to collect information and preferences from participants in a 
 
 ### 3. Consent (Consent)
 * **Consent** (`Consent`, `select_multiple`, required: false): Select all that apply to indicate your level of consent for the research:
-	+ True
+	+ Yes
 	+ False
 
 ### 4. Feature Interest (Feature Interest)

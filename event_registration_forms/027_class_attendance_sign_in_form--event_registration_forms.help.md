@@ -24,7 +24,7 @@ This form is used for students to report their attendance and provide necessary 
 	+ Partial attendance
 * **If late, reason for lateness** (`If late, reason for lateness`, text, optional): If you arrived late, please provide the reason for your lateness. This is optional, but it helps to keep track of your attendance accurately.
 * **Missing any required materials** (`Missing any required materials`, select_one, optional): Choose one of the following options:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not applicable
 * **Details of missing materials** (`Details of missing materials`, text, optional): If you are missing any required materials, please provide a brief description of what you are missing.
@@ -37,7 +37,7 @@ This form is used for students to report their attendance and provide necessary 
 	+ Prefer not to say
 * **Any health concerns to report** (`Any health concerns to report`, text, optional): If you have any health concerns, please provide a brief description.
 * **Need to update contact information** (`Need to update contact information`, select_one, optional): Choose one of the following options:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **New contact information** (`New contact information`, text, optional): If you need to update your contact information, please provide the new details.
 * **Additional Notes or Comments** (`Additional Notes or Comments`, text, optional): If you have any special circumstances or concerns, please provide a brief description.

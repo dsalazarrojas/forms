@@ -232,7 +232,7 @@ inputSchema:
       - Yes, verbal and written
       - Yes, verbal only
       - Yes, written only
-      - 'False'
+      - 'No'
       required: true
     - id: 30
       name: follow_up_scheduled
@@ -240,8 +240,8 @@ inputSchema:
       hint: Is a follow-up appointment scheduled
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 31
       name: follow_up_date

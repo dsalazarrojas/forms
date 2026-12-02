@@ -110,7 +110,7 @@ To complete this form, follow these steps:
 	+ Yes, active and comprehensive
 	+ Yes, basic program
 	+ No, but planning one
-	+ 'False'
+	+ No
 	+ Not applicable
 * **Participation in Stewardship Activities** (`stewardship_participation`, `select_one`, required/optional): Select your level of participation in stewardship activities:
 	+ Very active

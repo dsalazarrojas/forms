@@ -27,5 +27,5 @@ The student_virtual_profile_display_consent_form is used to collect information 
 * **What is your date of birth?** (`date`, date, optional): If you have a date of birth, fill it out.
 * **What time do you prefer to be contacted?** (`time`, time, optional): If you have a preferred time of contact, fill it out.
 * **What is your phone number?** (`phone`, text, optional): If you have a phone number, fill it out.
-* **Email Confidentiality Duplicate** (`email_confidentiality_duplicate`, select_one, optional): Check 'True' if you want to keep your email address confidential.
+* **Email Confidentiality Duplicate** (`email_confidentiality_duplicate`, select_one, optional): Check Yes if you want to keep your email address confidential.
 * **Profile Display Preference Duplicate** (`profile_display_preference_duplicate`, select_one, optional): Check 'Yes' if you want to change your profile display preference.

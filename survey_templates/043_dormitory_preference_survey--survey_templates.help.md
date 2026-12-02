@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 
 * **Room Type** (`Room Type`, select_one, required): Select the type of room you prefer, which can be Building, Dorm, or Private.
 * **Floor Number** (`Floor Number`, number, optional): Enter the floor number you would like to live on, if applicable.
-* **Room Share** (`Room Share`, select_multiple, optional): Choose whether you would like to share a room with others, which can be True, False, or Undecided.
+* **Room Share** (`Room Share`, select_multiple, optional): Choose whether you would like to share a room with others, which can be Yes, No, or Undecided.
 * **Roommate Preferences** (`Roommate Preferences`, select_multiple, optional): Indicate your preferences for roommate type, which can be Non-smoker, Smoker, or Any.
 * **Move In Date** (`Move In Date`, date, optional): Select the date you would like to move into the dorm.
 * **Move Out Date** (`Move Out Date`, date, optional): Choose the date you would like to move out of the dorm, if applicable.
@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Roommate Type** (`Roommate Type`, select_one, optional): Indicate the type of roommate you would like to have, which can be Single, Double, or Triple.
 * **Meal Plans** (`Meal Plans`, select_multiple, optional): Select your meal plan preferences, which can be Full, Partial, or None.
 * **Housing Assignments** (`Housing Assignments`, select_one, optional): Choose whether you would like to be assigned to housing, which can be True or False.
-* **Residence Life** (`Residence Life`, select_multiple, optional): Indicate whether you would like to participate in residence life activities, which can be True, False, or Undecided.
+* **Residence Life** (`Residence Life`, select_multiple, optional): Indicate whether you would like to participate in residence life activities, which can be Yes, No, or Undecided.
 * **Additional Comments** (`Additional Comments`, text, optional): Provide any additional comments or information you would like to share with the housing staff.
 
 ## Tips

@@ -9,6 +9,6 @@ To complete this form, follow these steps:
 3. Provide any additional comments or feedback in the "Notes" field, if desired.
 
 ## Field-by-Field Explanation
-* **t_shirt_design_choice** (`t_shirt_design_choice`, Select Multiple, True): Select up to 3 t-shirt design options that you prefer. 
+* **t_shirt_design_choice** (`t_shirt_design_choice`, Select Multiple, Yes): Select up to 3 t-shirt design options that you prefer. 
 * **Vote** (`Vote`, Select One, True): Choose whether you prefer the selected design(s) by clicking on "Yes" or "No".
 * **Notes** (`Notes`, Note, False): If you want to add any additional comments or feedback, please use this field.

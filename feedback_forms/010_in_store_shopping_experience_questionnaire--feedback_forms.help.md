@@ -29,7 +29,7 @@ To complete this form, simply follow these steps:
 	+ Not Satisfied
 	+ Not at all Satisfied
 * **Did the store employee help you?** (`store_employee_helped`, select_one, optional): 
-	+ True
+	+ Yes
 	+ False
 	+ No opinion
 * **How was the store employee interaction?** (`employee_customer_interaction`, select_one, optional): How would you describe your interaction with the store employee?
@@ -54,11 +54,11 @@ To complete this form, simply follow these steps:
 	+ Average
 	+ Bad
 * **Would you recommend this product?** (`product_recommended`, select_one, optional): Would you recommend this product?
-	+ True
+	+ Yes
 	+ False
 	+ No opinion
 * **Are you a loyal customer?** (`customer_loyalty`, select_one, optional): Are you a loyal customer?
-	+ True
+	+ Yes
 	+ False
 	+ No opinion
 * **How satisfied are you with this store?** (`customer_satisfaction`, select_one, optional): How satisfied are you with this store?
@@ -72,12 +72,12 @@ To complete this form, simply follow these steps:
 * **How many times do you visit this store in a month?** (`customer_visit_frequency`, text, optional): Please enter how many times you visit this store in a month.
 * **How much did you spend in this store?** (`customer_spend`, number, optional): Please enter the amount you spent in this store.
 * **Do you visit this store regularly?** (`store_regular_visit`, select_one, optional): Do you visit this store regularly?
-	+ True
+	+ Yes
 	+ False
 	+ No opinion
 * **How long have you been a loyal customer?** (`customer_loyal_since`, text, optional): Please enter how long you have been a loyal customer.
 * **What date do you visit this store?** (`customer_visit_date`, date, optional): Please enter the date of your most recent visit.
 * **Is the store closed?** (`store_closed`, select_one, optional): Is the store closed?
-	+ True
+	+ Yes
 	+ False
 	+ No opinion

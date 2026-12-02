@@ -16,7 +16,7 @@ This form is designed to help users provide their budget information for a weddi
 *   **What is your budget for your wedding?** (`budget_wedding_ideas`, number, required/optional): Enter your estimated budget for your wedding.
 *   **What are your wedding details?** (`wedding_details`, text, required/optional): Describe your wedding in a few words, including details like number of guests, venue, and dress code.
 *   **How do you like to be contacted?** (`contact_details`, select_multiple, required): Select one or multiple ways that you would like to be contacted (Email, Phone, Mobile).
-*   **Can we send you planning info?** (`planning_info`, select_one, required/optional): Select "True" if you would like to receive planning information from us.
+*   **Can we send you planning info?** (`planning_info`, select_one, required/optional): Select Yes if you would like to receive planning information from us.
 
 ## Tips
 Please fill in as much information as you can to get the best help from us. If you have any questions or concerns, feel free to ask. 

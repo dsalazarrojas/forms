@@ -23,14 +23,14 @@ To complete this form, simply follow these steps:
 * **Important Score** (`lease_automation_important_score`, number, optional): If you chose "Very Important" or "Somewhat Important" for the previous question, please provide a score out of 5 to rate how important it is. For example, if you chose "Very Important", you can type 5 here.
 * **Lease Automation Improvement** (`lease_automation_improvement`, text, optional): If you have any ideas or suggestions on how to improve the lease automation process, please type them here.
 * **Finance** (`finance_survey`, select_multiple, optional): Please indicate your level of agreement with the following statements about the finance aspect of the lease automation process. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Operations** (`operations_survey`, select_multiple, optional): Please indicate your level of agreement with the following statements about the operations aspect of the lease automation process. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Lease Automation Issues** (`lease_survey_automation_issues`, select_multiple, optional): If you've experienced any issues with the lease automation process, please select all that apply. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe

@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 - **Order Quantity** (`order_quantity`, number, optional): Please indicate how many turkeys you would like to order.
 - **Order Type** (`order_type`, select one, optional): Select the size of the turkey you would like to order (Standard, Large, or Organic).
 - **Additional Comments** (`additional_comments`, note, optional): If you have any specific requests or special instructions for your order, please mention them here.
-- **Submit Status** (`submit_time`, select multiple, optional): Choose the status of your order submission (True, False, or Maybe).
+- **Submit Status** (`submit_time`, select multiple, optional): Choose the status of your order submission (Yes, No, or Maybe).
 - **Submit Time** (`submit_time`, time, optional): Please set the time you are willing to submit your order for processing.
 - **Order Date** (`order_date`, date, optional): If you have a specific date for the order delivery, please provide it.
 

@@ -74,8 +74,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: follow_up
@@ -84,7 +84,7 @@ inputSchema:
       type: select_one
       options:
       - Follow-up
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: email_subject
@@ -117,7 +117,7 @@ inputSchema:
       options:
       - To Email
       - From Email
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: email_from
@@ -132,8 +132,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: additional_comments
@@ -166,7 +166,7 @@ inputSchema:
       - Email
       - Phone
       - In-app
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: platform_promotions_time

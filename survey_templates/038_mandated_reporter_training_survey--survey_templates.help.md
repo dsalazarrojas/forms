@@ -33,7 +33,7 @@ The mandated reporter training survey aims to collect demographic and feedback d
 
 ### Comments
 * **Comments** (`7`, `select_multiple`, required): Check all applicable boxes to indicate your comments:
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 ### Participant Email

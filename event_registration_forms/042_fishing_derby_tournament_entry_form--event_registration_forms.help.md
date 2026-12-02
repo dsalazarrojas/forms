@@ -48,6 +48,6 @@ To complete this form, please follow these steps:
 * **Number of People in Party (Number, Optional)**: Enter the number of people in your party.
 * **Is Reserving for Minor (Select One, Required)**: Check whether you are reserving a spot for a minor.
 * **Is Reserving for Minor Age (Select One, Required)**: If reserving for a minor, select the minor's age category.
-* **Confirm (Select One, Optional)**: Confirm your entry by selecting 'True'.
+* **Confirm (Select One, Optional)**: Confirm your entry by selecting Yes.
 
 Please note that all fields marked 'Required' are mandatory and must be completed to ensure a valid entry. If you have any doubts or concerns, please contact the tournament organizers for clarification.

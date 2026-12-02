@@ -32,6 +32,6 @@ The Airline Flight Experience Inquiry Form is designed to collect feedback from 
 * **In-flight Entertainment Options**: Rate the entertainment options available on your flight, from 1 (poor) to 5 (excellent). (Only applicable if you were provided with in-flight entertainment options.)
 * **Overall Flight Experience Rating**: Rate your overall flight experience, from 1 (poor) to 5 (excellent).
 * **Additional Comments or Suggestions**: Provide any additional comments or suggestions you may have about your flight experience.
-* **Would you recommend our airline?**: Indicate whether you would recommend the airline, with options for "True", "False", or "Maybe".
+* **Would you recommend our airline?**: Indicate whether you would recommend the airline, with options for Yes, No, or "Maybe".
 
 Please note that some fields are required for the form to be processed. Please fill out the form completely and honestly to provide valuable feedback.

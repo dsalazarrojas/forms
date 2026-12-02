@@ -112,7 +112,7 @@ inputSchema:
       options:
       - Yes - All Staff
       - Yes - Manager Only
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: equipment_list
@@ -189,8 +189,8 @@ inputSchema:
       hint: Have you notified neighbors
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: false
     - id: 24
@@ -200,7 +200,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: signature_date

@@ -24,11 +24,11 @@ To complete this form, please follow these steps:
 * **Pain Levels** (`pain_levels`, number, required: false): Use a scale of 1-10 to indicate the level of pain you are experiencing.
 * **Medical History** (`medical_history`, note, required: false): Provide any relevant medical history, including past treatments or conditions.
 * **Medication Use** (`medication_use`, select_one, required: false): Indicate if you are currently taking any medications.
-	+ Options: 'True', 'False', 'Not sure'
+	+ Options: Yes, No, 'Not sure'
 * **Family History** (`family_history`, select_multiple, required: false): Indicate if you have a family history of any medical conditions.
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Allergy** (`allergy`, select_one, required: false): Indicate if you have any allergies.
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Appointment Date** (`appointment_date`, date, required: false): Select a date for your appointment with the healthcare provider.
 * **Appointment Time** (`appointment_time`, time, required: false): Select a time for your appointment with the healthcare provider.
 * **Patient Name** (`patient_name`, text, required: false): Enter your name.

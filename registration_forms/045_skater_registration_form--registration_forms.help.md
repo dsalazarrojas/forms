@@ -43,7 +43,7 @@ To complete this form, please follow the steps below:
 * **Skater Height** (9, number, required/optional): Enter your height in meters.
 * **Skater Weight** (10, number, required/optional): Enter your weight in kilograms.
 * **Skater Gender** (11, text, required/optional): Select your gender from the options provided.
-* **Skating Experience** (12, select_one, required/optional): Indicate whether you have skating experience ("True", "False", or "Not Sure").
+* **Skating Experience** (12, select_one, required/optional): Indicate whether you have skating experience (Yes, No, or "Not Sure").
 * **Emergency Contact Name** (13, text, required/optional): Enter the name of your emergency contact.
 * **Emergency Contact Phone** (14, text, required/optional): Enter your emergency contact's phone number.
 * **Emergency Contact Relationship** (15, text, required/optional): Specify your relationship with your emergency contact (e.g., parent, guardian, spouse, etc.).

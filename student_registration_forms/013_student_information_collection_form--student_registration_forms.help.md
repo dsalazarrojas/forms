@@ -29,7 +29,7 @@ To complete this form, follow these steps:
 * **Student Grade Level** (Student, Select One, *): Select your student's grade level from the given options.
 * **Teacher ID** (Teacher, Number, *): Enter a unique teacher ID number.
 * **Teacher Grade Level** (Optional, Select One): Select your teacher's grade level from the given options.
-* **Student Attendance** (Optional, Select Multiple): Select whether your student attends school regularly (True), or not (False).
+* **Student Attendance** (Optional, Select Multiple): Select whether your student attends school regularly (Yes), or not (No).
 * **Teacher Attendance** (Optional, Select Multiple): Select whether your teacher attends school regularly (Yes), or not (No).
 * **Student Progress** (Optional, Select Multiple): Select your student's current progress (Excellent, Good, Fair).
 * **Teacher Progress** (Optional, Select Multiple): Select your teacher's current progress (Excellent, Good, Fair).

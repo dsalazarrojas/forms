@@ -75,7 +75,7 @@ To complete this survey, please follow these steps:
 	+ Within 6 Months
 	+ Just Browsing
 * **Interested in New Boat** (21): Select whether you are interested in purchasing a new boat.
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Evaluation Experience** (22): Rate your experience with our evaluation process.

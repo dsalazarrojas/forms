@@ -67,7 +67,7 @@ This form is designed to help us better understand your consultancy service need
 	+ To Be Determined
 * **Decision Makers Involved** (`decision_makers`, text, optional): List the people involved in the decision-making process.
 * **Have You Used Consultants Before** (`previous_consulting`, select_one, optional): Select if you have prior consultancy experience.
-	+ True
+	+ Yes
 	+ False
 * **Previous Consulting Experience** (`previous_experience`, text, optional): Describe your past experience with consultants.
 * **Key Stakeholders** (`stakeholders`, text, optional): List key people who should be involved.

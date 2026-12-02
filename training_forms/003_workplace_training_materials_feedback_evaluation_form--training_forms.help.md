@@ -49,7 +49,7 @@ This field is required to choose the training facilitator.
 	* This field is optional.
 10. **Evaluate if training objectives were met**:
 	* Select one of the following options (id: 12) for whether the training objectives were met:
-		+ True
+		+ Yes
 		+ False
 		+ Maybe
 11. **Rate the training materials usefulness**:
@@ -64,15 +64,15 @@ This field is required to choose the training facilitator.
 		+ Not likely
 13. **Evaluate if the training materials were worth the cost**:
 	* Select one of the following options (id: 15) to evaluate if the training materials were worth the cost:
-		+ True
+		+ Yes
 		+ False
 14. **Evaluate if the training materials improved performance**:
 	* Select one of the following options (id: 16) to evaluate if the training materials improved performance:
-		+ True
+		+ Yes
 		+ False
 15. **Would you recommend the training materials?**:
 	* Select one of the following options (id: 17) to determine if you would recommend the training materials:
-		+ True
+		+ Yes
 		+ False
 16. **Leave suggestions for improvement**:
 	* In the "Training Materials Suggestions" field (id: 18), provide any suggestions or ideas for improving the training materials.
@@ -125,7 +125,7 @@ This field is required to choose the training facilitator.
 	* Provide any additional comments or feedback about the training materials relevance.
 * **Training Objectives Met (id: 12)**
 	* Select one of the following options for whether the training objectives were met:
-		+ True
+		+ Yes
 		+ False
 		+ Maybe
 * **Training Materials Usefulness (id: 13)**
@@ -140,15 +140,15 @@ This field is required to choose the training facilitator.
 		+ Not likely
 * **Training Materials Worth the Cost (id: 15)**
 	* Select one of the following options to evaluate if the training materials were worth the cost:
-		+ True
+		+ Yes
 		+ False
 * **Training Materials Improved Performance (id: 16)**
 	* Select one of the following options to evaluate if the training materials improved performance:
-		+ True
+		+ Yes
 		+ False
 * **Would Recommend (id: 17)**
 	* Select one of the following options to determine if you would recommend the training materials:
-		+ True
+		+ Yes
 		+ False
 * **Training Materials Suggestions (id: 18)**
 	* Provide any suggestions or ideas for improving the training materials.

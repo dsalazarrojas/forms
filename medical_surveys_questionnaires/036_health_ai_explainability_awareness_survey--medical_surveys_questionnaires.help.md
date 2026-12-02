@@ -71,11 +71,11 @@ This survey is designed to gauge your awareness and attitudes towards AI explain
   - Cost
   - Others
 * **Have you ever asked a healthcare provider about the explainability of AI recommendations?** (`page_12`, `select_one`, required: true): Select the option that best describes your experience:
-  - True
+  - Yes
   - False
   - Not Sure
 * **Do you have a better understanding of AI explainability since taking this survey?** (`page_13`, `select_one`, required: true): Select the option that best describes your experience:
-  - True
+  - Yes
   - False
   - Not Sure
 * **What do you expect from healthcare providers regarding explainability?** (`page_14`, `select_multiple`, required: false): Choose the options that describe your expectations from healthcare providers:
@@ -107,7 +107,7 @@ This survey is designed to gauge your awareness and attitudes towards AI explain
   - Others
   - Not recommended
 * **Would you like to receive a copy of this report for your own personal use?** (`page_19`, `select_one`, required: false): Select the option that best describes your desire:
-  - True
+  - Yes
   - False
   - Not Sure
 

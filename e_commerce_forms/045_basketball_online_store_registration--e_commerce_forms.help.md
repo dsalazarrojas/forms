@@ -33,11 +33,11 @@ This form is designed to collect customer registration information for the Baske
 *   **State/Province** (`state_province`, `text`, required): Enter your state or province.
 *   **Postal Code** (`postal_code`, `text`, required): Enter your postal code.
 *   **Country** (`country`, `text`, required): Enter your country of residence.
-*   **Billing Address Same as Shipping?** (`billing_same`, `select_one`, optional): If your billing address is the same as your shipping address, select "True".
+*   **Billing Address Same as Shipping?** (`billing_same`, `select_one`, optional): If your billing address is the same as your shipping address, select Yes.
 *   **Billing Address (if different)** (`billing_address`, `text`, optional): Enter your billing address if it is different from your shipping address.
 *   **Preferred Payment Method** (`payment_method`, `select_one`, required): Choose your preferred payment method, such as credit card, debit card, PayPal, or bank transfer.
 *   **Basketball Product Interests** (`product_interests`, `select_multiple`, optional): Select all the types of basketball products you are interested in.
-*   **Sign up for Newsletters and Promotions** (`newsletter_signup`, `select_one`, optional): Select "True" to sign up for newsletters and promotions.
+*   **Sign up for Newsletters and Promotions** (`newsletter_signup`, `select_one`, optional): Select Yes to sign up for newsletters and promotions.
 *   **Agree to Terms and Conditions** (`terms_agreement`, `select_one`, required): Select "I Agree" to confirm that you have read and agree to our terms and conditions.
 *   **Agree to Privacy Policy** (`privacy_policy`, `select_one`, required): Select "I Agree" to confirm that you have read and agree to our privacy policy.
 *   **Confirm Accuracy of Information** (`registration_confirmation`, `select_one`, required): Select "I Confirm" to confirm that all the information you provided is accurate.

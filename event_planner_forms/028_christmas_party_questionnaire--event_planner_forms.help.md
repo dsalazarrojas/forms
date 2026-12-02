@@ -18,7 +18,7 @@ The Christmas Party Questionnaire is designed to collect information about your 
 	+ Probably yes
 	+ Maybe
 	+ Probably not
-	+ False
+	+ No
 * **What type of entertainment interests you most? (Select all that apply):** Choose all that apply:
 	+ Live music or DJ
 	+ Games and competitions
@@ -61,7 +61,7 @@ The Christmas Party Questionnaire is designed to collect information about your 
 * **Are you bringing any guests? (Optional):** Enter the number of guests you will bring.
 * **Accessibility or Special Needs (Optional):** Enter any accessibility or special needs information.
 * **Do you need transportation assistance? (Optional):** Select one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **What would make this party special for you? (Optional):** Enter any ideas or suggestions.

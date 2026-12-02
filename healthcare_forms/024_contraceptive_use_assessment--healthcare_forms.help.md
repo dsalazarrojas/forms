@@ -19,7 +19,7 @@ To complete this form, simply fill out each page with the required information. 
 	+ Divorced
 	+ Widowed
 * **Sexually Active** (`sexually_active`, select_one, \*): Choose how you answer to this question:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Prefer not to answer
 * **Pregnancy Intention** (`pregnancy_intention`, select_one, \*): Choose your intention:
@@ -28,7 +28,7 @@ To complete this form, simply fill out each page with the required information. 
 	+ Unsure
 	+ Not applicable
 * **Current Contraceptive Use** (`current_contraceptive_use`, select_one, \*): Choose how you currently use contraception:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Not applicable
 * **Current Method** (`current_method`, select_one, optional): Choose your current method:

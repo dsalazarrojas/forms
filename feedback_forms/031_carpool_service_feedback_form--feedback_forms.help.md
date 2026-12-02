@@ -42,7 +42,7 @@ This form is designed to collect feedback from carpool users about their experie
 
 ### 9.  **Was the Route Efficient?**
     *   Choose whether the route taken was efficient.
-    *   Select from the options provided: True, False, Needs Improvement
+    *   Select from the options provided: Yes, No, Needs Improvement
 
 ### 10. **Overall Comfort of the Ride**
     *   Rate the overall comfort of the ride, considering factors like temperature, music, and seating.

@@ -40,7 +40,7 @@ The AI In Medicine Symposium Registration form is designed to collect informatio
 * **Emergency contact phone** (`emergency_phone`, phone, optional): Optional.
 * **How you heard about the symposium** (`how_heard`, select_one, optional): Choose Social media, Colleague recommendation, Medical journal, Conference website, Previous attendee, Professional association, Other.
 * **Special requests or accommodations** (`special_requests`, text, optional): Any additional needs we should be aware of.
-* **Marketing consent** (`marketing_consent`, select_one, optional): Choose True, False.
+* **Marketing consent** (`marketing_consent`, select_one, optional): Choose Yes, No.
 * **Additional comments or questions** (`additional_comments`, text, optional): Any other information you'd like to share.
 
 Note: All fields with `required` set to `true` are essential to complete. Please ensure you fill in all required fields accurately to allow us to provide a personalized experience for you.</thinking>

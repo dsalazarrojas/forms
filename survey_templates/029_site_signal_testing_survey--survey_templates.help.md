@@ -30,20 +30,20 @@ To complete this form, simply go through the questions and select the most accur
 * **How often do you manually turn off your Wi-Fi and use cellular data?** (`pages_11`, `select_one`, `required`):
 	+ Choose the option that best describes how often you turn off your Wi-Fi and use cellular data. The options are: always, often, sometimes, never.
 * **Do you use your device while traveling or commuting?** (`pages_12`, `select_one`, `required`):
-	+ Choose the option that best describes your travel habits. The options are: True, False.
+	+ Choose the option that best describes your travel habits. The options are: Yes, No.
 * **Do you use your device in an area with poor signal?** (`pages_13`, `select_one`, `required`):
-	+ Choose the option that best describes your usage habits in areas with poor signal. The options are: True, False.
+	+ Choose the option that best describes your usage habits in areas with poor signal. The options are: Yes, No.
 * **Do you experience a weak signal when using your device in an area with poor signal?** (`pages_14`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal in areas with poor signal. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal in areas with poor signal. The options are: Yes, No.
 * **Do you experience a weak signal when using your device indoors?** (`pages_15`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device indoors. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device indoors. The options are: Yes, No.
 * **Do you experience a weak signal when using your device outdoors?** (`pages_16`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device outdoors. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device outdoors. The options are: Yes, No.
 * **Do you experience a weak signal when using your device near a window or on a balcony?** (`pages_17`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device near a window or on a balcony. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device near a window or on a balcony. The options are: Yes, No.
 * **Do you experience a weak signal when using your device near a metal object or reflective surface?** (`pages_18`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device near a metal object or reflective surface. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device near a metal object or reflective surface. The options are: Yes, No.
 * **Do you experience a weak signal when using your device on a different floor or elevation?** (`pages_19`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device on a different floor or elevation. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device on a different floor or elevation. The options are: Yes, No.
 * **Do you experience a weak signal when using your device in a different location or environment?** (`pages_20`, `select_one`, `required`):
-	+ Choose the option that best describes your experience with a weak signal when using your device in a different location or environment. The options are: True, False.
+	+ Choose the option that best describes your experience with a weak signal when using your device in a different location or environment. The options are: Yes, No.

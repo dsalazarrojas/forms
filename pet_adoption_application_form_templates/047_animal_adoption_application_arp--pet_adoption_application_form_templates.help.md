@@ -71,7 +71,7 @@ This section is a note and is intended to be read by the user to understand what
 * Label: **Do you currently have other pets?**
 * Type: select_one
 * Hint: Choose one of the options below.
-* Explanation: Please select whether you currently have other pets from the options: 'True', 'False'.
+* Explanation: Please select whether you currently have other pets from the options: Yes, No.
 
 ### Details of Current Pets (Optional)
 * Label: **Details of Current Pets**

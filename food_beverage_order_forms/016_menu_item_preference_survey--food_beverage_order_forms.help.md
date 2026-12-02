@@ -51,7 +51,7 @@ To complete this form, follow these steps:
 	+ With Family
 	+ With Colleagues
 * **Do you usually dine out?** (`menu_item_preference_survey_form_11`, `select_one`, not required): Select if you usually dine out:
-	+ True
+	+ Yes
 	+ False
 * **How many people do you usually dine with?** (`menu_item_preference_survey_form_12`, `select_one`, not required): Choose the number of people you usually dine with:
 	+ 1
@@ -59,7 +59,7 @@ To complete this form, follow these steps:
 	+ 3-5
 	+ 6-10
 * **Do you like to dine in?** (`menu_item_preference_survey_form_13`, `select_one`, not required): Select if you like to dine in:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually prefer to dine?** (`menu_item_preference_survey_form_14`, `select_one`, not required): Select how often you prefer to dine:
 	+ Often
@@ -71,34 +71,34 @@ To complete this form, follow these steps:
 	+ $51-100
 	+ More than $100
 * **Do you usually order food online?** (`menu_item_preference_survey_form_16`, `select_one`, not required): Select if you usually order food online:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually order food delivery?** (`menu_item_preference_survey_form_17`, `select_one`, not required): Select if you usually order food delivery:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually order food pickup?** (`menu_item_preference_survey_form_18`, `select_one`, not required): Select if you usually order food pickup:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine at home?** (`menu_item_preference_survey_form_19`, `select_one`, not required): Select if you usually dine at home:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine with family?** (`menu_item_preference_survey_form_20`, `select_one`, not required): Select if you usually dine with family:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine with children?** (`menu_item_preference_survey_form_21`, `select_one`, not required): Select if you usually dine with children:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine with pets?** (`menu_item_preference_survey_form_22`, `select_one`, not required): Select if you usually dine with pets:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine with service animals?** (`menu_item_preference_survey_form_23`, `select_one`, not required): Select if you usually dine with service animals:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine on weekends?** (`menu_item_preference_survey_form_24`, `select_one`, not required): Select if you usually dine on weekends:
-	+ True
+	+ Yes
 	+ False
 * **Do you usually dine on holidays?** (`menu_item_preference_survey_form_25`, `select_one`, not required): Select if you usually dine on holidays:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

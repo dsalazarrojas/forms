@@ -15,11 +15,11 @@ To complete this form, follow these steps:
 * **Preferred Work Time**: Select the time of day you prefer to work. Options: 06:00, 07:00, 08:00, 09:00, etc.
 * **Scheduling Constraints**: Check the box next to any time slots that you are not available to work during. Options: Early Morning (06:00-08:00), Late Morning (08:00-12:00), Afternoon (12:00-17:00), etc.
 * **Dispatchers I Report To**: Select which dispatchers you report to. Options: First, Second, Both, None.
-* **Breaks**: Choose whether you take breaks or not. Options: True, False.
+* **Breaks**: Choose whether you take breaks or not. Options: Yes, No.
 * **Available Days**: Select the days you are available to work. Options: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
 * **Available Times**: Select the times you are available to work. Options: 06:00, 07:00, 08:00, 09:00, etc.
 * **Additional Comments**: Enter any additional comments or notes about your availability.
-* **Available**: Choose whether you are available to work or not. Options: True, False.
+* **Available**: Choose whether you are available to work or not. Options: Yes, No.
 * **Notes**: Enter any additional notes or comments about your availability.
 
 ## Tips

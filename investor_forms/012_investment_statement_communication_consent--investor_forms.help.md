@@ -12,7 +12,7 @@ To complete this form, please follow these steps:
 4. Choose your preferred method of contact ("Phone", "Email", or "Text").
 5. Select whether you would like to receive email notifications for new investment statements ("True" or "False").
 6. If desired, you can also specify a second contact method or phone number.
-7. Optionally, you can choose to receive email content ("True" or "False") if you select email as your contact method.
+7. Optionally, you can choose to receive email content (Yes or No) if you select email as your contact method.
 8. Enter any additional contact information you may want to provide.
 9. Enter your phone number.
 

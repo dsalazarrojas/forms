@@ -51,7 +51,7 @@ This form is used to report and document safety gear failures, which is crucial 
 * **Corrective Action Due Date** (`corrective_action_due_date`):
 	+ This field should be filled with the date the corrective action is due.
 * **Corrective Actions Completed** (`corrective_actions_completed`):
-	+ This field should be selected from the available options (None, 'True').
+	+ This field should be selected from the available options (None, Yes).
 * **Corrective Action Closed Date** (`corrective_action_closed_date`):
 	+ This field should be filled with the date the corrective action was closed.
 * **Incident Cause Analysis** (`incident_cause_analysis`):

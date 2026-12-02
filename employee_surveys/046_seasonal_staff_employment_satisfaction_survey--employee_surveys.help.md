@@ -36,7 +36,7 @@ This form is designed to collect feedback from seasonal staff members on their e
 	+ Dissatisfied
 * **Overall Satisfaction** (`overall_satisfaction`, number, optional): Enter your overall satisfaction score on a scale of 1-5.
 * **Would you recommend this job to a friend or family member?** (`recommendation`, select_one, optional):
-	+ True
+	+ Yes
 	+ False
 * **Comments** (`comments`, text, optional): Share any additional comments or suggestions.
 * **Suggestions** (`suggestions`, text, optional): Provide any suggestions for improvement.
@@ -50,7 +50,7 @@ This form is designed to collect feedback from seasonal staff members on their e
 * **Pay** (`pay`, text, optional): Describe your compensation or pay rate.
 * **Benefits** (`benefits`, text, optional): List any benefits you received.
 * **Is feedback important?** (`feedback_important`, select_multiple, optional):
-	+ True
+	+ Yes
 	+ False
 * **How often is feedback given?** (`feedback_frequency`, select_multiple, optional):
 	+ Often

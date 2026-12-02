@@ -39,7 +39,7 @@ Rate your satisfaction with the current software tools provided to you. Please s
 
 ### Unmet software needs
 **(Are there software tools you need that are not currently available or licensed?)** (<name>, required: true)
-Indicate if you need any software tools that are not currently available or licensed. Please select one of the options: True, False, or Not sure.
+Indicate if you need any software tools that are not currently available or licensed. Please select one of the options: Yes, No, or Not sure.
 
 ### Software tools needed
 **(If yes, please list the software tools you need)** (<name>, required: false)

@@ -17,7 +17,7 @@ Please see above for step-by-step instructions on how to complete this form.
 	+ Environmental
 	+ Chemical
 * **Health Condition** (5, select one, **required**): Indicate whether you have a health condition:
-	+ True
+	+ Yes
 	+ False
 * **Evaluation Date** (6, date, **required**): Enter the date of this evaluation.
 * **Evaluation Time** (7, time, **required**): Enter the time of this evaluation.

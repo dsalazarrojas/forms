@@ -17,12 +17,12 @@ To complete this form, please follow these steps:
 * **Contact Address** (`contact_address`, text, optional): Enter your contact address if you want the agency to contact you there.
 * **Date** (`date`, date, optional): Select the date on which you are consenting to the release of your information.
 * **Time** (`time`, time, optional): Select the time on which you are consenting to the release of your information.
-* **Permission to Share** (`permission_to_share`, select_one, optional): Select 'True' if you are willing to share your photo and information with the agency, or 'False' if you are not.
+* **Permission to Share** (`permission_to_share`, select_one, optional): Select Yes if you are willing to share your photo and information with the agency, or No if you are not.
 * **Permission to Publish** (`permission_to_publish`, select_multiple, optional): Select the platforms on which you want your photo to be published (On Social Media, On Print Media, or On Digital Media).
 * **Note** (`note`, note, optional): Enter any additional comments or notes you have regarding your consent.
 * **Email** (`email`, email, optional): Enter your email address if you want the agency to contact you.
 * **Phone** (`phone`, text, optional): Enter your phone number if you want the agency to contact you.
-* **Photo Permission** (`photo_permission`, select_one, optional): Select 'True' if you are willing to have your photo taken, or 'False' if you are not.
+* **Photo Permission** (`photo_permission`, select_one, optional): Select Yes if you are willing to have your photo taken, or No if you are not.
 * **Photo Release** (`photo_release`, select_multiple, optional): Select the type of photo release you want (Publicly or Privately).
 * **Consent Type** (`consent_type`, select_one, optional): Select the type of consent you are giving (General or Specific).
 * **Release Date** (`release_date`, date, optional): Select the date on which you want your information to be released.

@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **Description** (`event_description`, select_one, required: false): Select a brief description of the event or figure.
 	+ Options: The American Revolution, The French Revolution, The Civil War, The Battle of Gettysburg, The Battle of Iwo Jima
 * **Correct Answer** (`correct_answer`, select_one, required: false): Select the correct answer to the given question.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Reason** (`reason_answer`, text, required: false): Provide a brief explanation for your answer.
 * **Additional Comments** (`additional_comments`, text, required: false): Enter any additional comments or information you would like to provide.
 * **Correct Answer Date** (`correct_answer_date`, date, required: false): Enter the date of the correct answer.

@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ Satellite site
 	+ Home delivery request
 * **Consent to share contact** (`consent_to_share_contact`, required, select_one):
-	+ True
+	+ Yes
 	+ False
 * **Additional comments** (`additional_comments`, optional, text): Add any additional information about your needs or preferences.
 

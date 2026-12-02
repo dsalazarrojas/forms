@@ -3,7 +3,7 @@
 This form is a checklist designed to help athletes assess their skills in various gymnastics moves. It asks the athlete to confirm whether they have mastered each skill or are unsure about it.
 
 ## How To Complete This Form
-To complete this form, simply select the corresponding answer for each gymnastics skill from the options provided. You can select "I am not sure" if you are unsure about a particular skill, "False" if you have not mastered it, or "True" if you have successfully performed it.
+To complete this form, simply select the corresponding answer for each gymnastics skill from the options provided. You can select "I am not sure" if you are unsure about a particular skill, No if you have not mastered it, or Yes if you have successfully performed it.
 
 ## Field-by-Field Explanation
 

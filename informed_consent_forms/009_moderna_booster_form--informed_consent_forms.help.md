@@ -26,11 +26,11 @@ To complete the form, follow these steps:
 ### Phone
 * **Phone** (`Phone`, text, optional): Enter your phone number for easy contact.
 ### Are you interested in the Moderna booster?
-* **Are you interested in the Moderna booster?** (`interested_in_moderna_booster`, select_one, optional): Select 'True' if you are interested in the Moderna booster.
+* **Are you interested in the Moderna booster?** (`interested_in_moderna_booster`, select_one, optional): Select Yes if you are interested in the Moderna booster.
 ### Are you interested in the Pfizer booster?
-* **Are you interested in the Pfizer booster?** (`interested_in_pfizer_booster`, select_one, optional): Select 'True' if you are interested in the Pfizer booster.
+* **Are you interested in the Pfizer booster?** (`interested_in_pfizer_booster`, select_one, optional): Select Yes if you are interested in the Pfizer booster.
 ### Are you interested in the Johnson & Johnson booster?
-* **Are you interested in the Johnson & Johnson booster?** (`interested_in_johnson_johnson_booster`, select_one, optional): Select 'True' if you are interested in the Johnson & Johnson booster.
+* **Are you interested in the Johnson & Johnson booster?** (`interested_in_johnson_johnson_booster`, select_one, optional): Select Yes if you are interested in the Johnson & Johnson booster.
 ### Date of Birth
 * **Date of Birth** (`date_of_birth`, date, optional): Enter your Date of Birth in mm/dd/yyyy format.
 ### Time of Birth

@@ -54,7 +54,7 @@ To complete this form, follow these steps:
 	+ Yes - internal security
 	+ Yes - external security
 	+ Yes - both
-	+ False
+	+ No
 * **Was Law Enforcement Notified?** (id: 33, type: select_one, required: false): Select whether law enforcement was notified from the options provided:
 	+ Yes - called
 	+ Yes - report filed

@@ -9,7 +9,7 @@ The Aerospace Component Inspection Form is designed to gather information about 
 4. Determine if the component meets dimensional specifications and select the corresponding option (e.g., Within Tolerance, Minor Deviation, Major Deviation, Out of Specification).
 5. Conduct a corrosion assessment and select the corresponding option (e.g., None, Light, Moderate, Heavy, Severe).
 6. Document any visible damage to the component.
-7. If applicable, perform an operational test and select the corresponding option (e.g., True, False).
+7. If applicable, perform an operational test and select the corresponding option (e.g., Yes, No).
 8. Record the results of any functional tests performed.
 9. Enter any critical measurements taken during the inspection.
 10. Determine if the component complies with all applicable requirements and select the corresponding option (e.g., Fully Compliant, Conditionally Compliant, Non-compliant, Requires Further Assessment).
@@ -37,7 +37,7 @@ The Aerospace Component Inspection Form is designed to gather information about 
 * **Dimensional Compliance**: Determine if the component meets dimensional specifications and select the corresponding option (e.g., Within Tolerance, Minor Deviation, Major Deviation, Out of Specification).
 * **Corrosion Assessment**: Conduct a corrosion assessment and select the corresponding option (e.g., None, Light, Moderate, Heavy, Severe).
 * **Damage Identification**: Document any visible damage to the component.
-* **Operational Test Performed**: If applicable, select the corresponding option (e.g., True, False).
+* **Operational Test Performed**: If applicable, select the corresponding option (e.g., Yes, No).
 * **Test Results**: Enter the results of any functional tests performed.
 * **Measurement Data**: Enter any critical measurements taken during the inspection.
 * **Compliance Verification**: Determine if the component complies with all applicable requirements and select the corresponding option (e.g., Fully Compliant, Conditionally Compliant, Non-compliant, Requires Further Assessment).

@@ -54,7 +54,7 @@ The Gifted Student Assessment Questionnaire is used to collect demographic infor
 
 *   This question is asking for your current disability status.
 *   Please select all that apply:
-	+ True
+	+ Yes
 	+ False
 *   For example: True
 

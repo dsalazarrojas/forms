@@ -42,7 +42,7 @@ To complete this form, please follow the steps below:
     + Yes
     + No
 * **Medication Status** (14, Select One, Optional): Choose whether you are taking medication for your medical condition:
-    + True
+    + Yes
     + False
 * **Sleep Schedule** (15, Select Multiple, Optional): Choose how frequently you follow a sleep schedule from the following options:
     + Yes

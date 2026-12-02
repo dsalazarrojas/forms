@@ -76,13 +76,13 @@ To complete this form, please follow these steps:
 * **Program Expectations** (`program_expectations`, `text`, required): Describe your expectations from the program.
 * **Financial Agreement** (`financial_agreement`, `select_one`, required): Confirm your understanding of the payment terms:
 	+ Yes, I Agree
-	+ False
+	+ No
 * **Cancellation Policy** (`cancellation_policy`, `select_one`, required): Confirm your understanding of the cancellation policy:
 	+ Yes, I Understand
-	+ False
+	+ No
 * **HIPAA Acknowledgment** (`hipaa_acknowledgment`, `select_one`, required): Confirm your understanding of your HIPAA rights:
 	+ Yes, I Acknowledge
-	+ False
+	+ No
 * **Client Signature** (`client_signature`, `text`, required): Type your full name as your signature.
 * **Signature Date** (`signature_date`, `date`, required): Enter the date of intake.
 

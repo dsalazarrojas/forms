@@ -37,8 +37,8 @@ inputSchema:
       hint: Contact with confirmed case in past 14 days
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 6
@@ -68,8 +68,8 @@ inputSchema:
       hint: Administer first aid and notify parents
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: signature_name

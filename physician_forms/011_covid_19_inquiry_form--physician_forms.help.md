@@ -40,7 +40,7 @@ To complete this form, follow the instructions below:
 * **Preferred Method of Contact** (required): Choose one of the following options to describe your preferred method of contact.
 * **Best Time to Contact** (optional): Enter a preferred time for contact.
 * **Consent to Share Information** (required): Check the box to allow medical staff to share your information.
-* **Receive Updates** (optional): Choose **True** or **False** to allow us to send you updates about COVID-19.
+* **Receive Updates** (optional): Choose **Yes** or **No** to allow us to send you updates about COVID-19.
 * **Submission Date** (required): The date and time when this form is submitted.
 
 Note: The **Submission Date** field is automatically populated with the current date and time.

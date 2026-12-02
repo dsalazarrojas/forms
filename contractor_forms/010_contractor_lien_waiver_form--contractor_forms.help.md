@@ -45,7 +45,7 @@ This guide will walk you through the process of completing the Contractor Lien W
 * **Authorized Signer Title** (`authorized_signer_title`, text, \*): Enter the title or position of the person signing.
 * **Signature Date** (`signature_date`, date, \*): Enter the date of signing.
 * **Notary Required** (`notary_required`, select one): Select if this form requires notarization:
-	+ True
+	+ Yes
 	+ False
 * **Witness Name** (`witness_name`, text): Enter the name of the witness if applicable.
 * **Additional Comments** (`additional_comments`, text): Enter any other relevant information.

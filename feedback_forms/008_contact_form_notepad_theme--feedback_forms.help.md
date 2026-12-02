@@ -9,7 +9,7 @@ To complete the form, follow these steps:
 4.  For "Topic of feedback", enter a short description of what the feedback is about.
 5.  The "Feedback type" field allows you to choose how you want to categorize your feedback. The options include "Website", "Product", "Service", or "Other".
 6.  In the "Message" field, describe your feedback in as much detail as possible.
-7.  The "Allow publication" field is optional, and if you select "True", it means we may use your anonymized feedback for marketing purposes.
+7.  The "Allow publication" field is optional, and if you select Yes, it means we may use your anonymized feedback for marketing purposes.
 8.  Lastly, in "Preferred response method" select how you would like us to respond, via email, phone, or no response at all.
 
 Each field is essential for us to understand the nature and context of the feedback you are providing. Here are the explanations for each field in more detail:

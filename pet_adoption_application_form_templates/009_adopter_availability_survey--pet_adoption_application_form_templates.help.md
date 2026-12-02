@@ -66,7 +66,7 @@ This form is designed to gather information about your availability and preferen
 * **15. Please Summarize Your Typical Weekly Schedule**: In this text field, briefly describe your typical weekly schedule.
 * **16. Average Hours Pet Would Be Alone per Day**: If applicable, provide the average hours the pet would be alone per day.
 * **17. Do You Have Backup Care Available?**: Select if you have backup care available for your pet.
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **18. Can You Adjust Your Schedule for Pet Needs?**: Select how flexible you are with your schedule for pet care.
@@ -77,4 +77,4 @@ This form is designed to gather information about your availability and preferen
 	+ Yes, always
 	+ Yes, most times
 	+ Sometimes
-	+ False
+	+ No

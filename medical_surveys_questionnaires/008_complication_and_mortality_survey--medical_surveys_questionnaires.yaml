@@ -181,8 +181,8 @@ inputSchema:
       hint: Was patient readmitted within 30 days
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: true
     - id: 19
@@ -191,8 +191,8 @@ inputSchema:
       hint: Is a root cause analysis needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Under Review
       required: true
     - id: 20

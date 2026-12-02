@@ -21,14 +21,14 @@ To register for the marathon, please follow these steps:
 * **t shirt color** (select_multiple): Select your preferred t shirt color(s) from the available options.
 * **Finisher T-shirt Options**:
   * **finisher_tshirt_option1** (select_one): Indicate if you want a finisher t shirt.
-  * **finisher_tshirt_option2** (select_one): Choose if you want a finisher t shirt with the True option.
+  * **finisher_tshirt_option2** (select_one): Choose if you want a finisher t shirt with the Yes option.
   * **finisher_tshirt_option3** (select_one): Choose if you want a finisher t shirt with the Maybe option.
   * **finisher_tshirt_option4** (select_one): Choose if you want a finisher t shirt with the Yes, Please option.
   * **finisher_tshirt_option5** (select_one): Choose if you want a finisher t shirt with the No Thank You option.
   * **finisher_tshirt_option6** (select_one): Choose if you want a finisher t shirt with the Unsure option.
   * **finisher_tshirt_option7** (select_one): Choose if you want a finisher t shirt with the No Preference option.
   * **finisher_tshirt_option8** (select_one): Choose if you want a finisher t shirt with the Not Interested option.
-  * **finisher_tshirt_option9** (select_one): Choose if you want a finisher t shirt with the False option.
+  * **finisher_tshirt_option9** (select_one): Choose if you want a finisher t shirt with the No option.
   * **finisher_tshirt_option10** (select_one): Choose if you want a finisher t shirt with the Unknown option.
   * **finisher_tshirt_option11** (select_one): Choose if you want a finisher t shirt with the Other option.
 

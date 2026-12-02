@@ -21,10 +21,10 @@ This form is designed to gather feedback from attendees of an open house event h
 * **What time did you leave the open house?** (`open_house_check_out_form_4`, time, required): Provide the exact time you left the open house. Please use 24-hour format (HH:MM).
 * **What did you like most about this open house?** (`open_house_check_out_form_5`, text, required): Share what you enjoyed or appreciated about the open house.
 * **Did you like the layout of the house?** (`open_house_check_out_form_6`, select_one, required): Please select one of the provided options about the house's layout.
-	+ True
+	+ Yes
 	+ False
 * **Were you able to see a house that you are considering purchasing?** (`open_house_check_out_form_7`, select_one, required): Select one of the provided options regarding your interest in purchasing a house.
-	+ True
+	+ Yes
 	+ False
 * **How likely are you to work with this real estate agent again?** (`open_house_check_out_form_8`, select_multiple, required): Select all the options that represent your likelihood of working with the agent again. 
 	+ Very Likely
@@ -32,14 +32,14 @@ This form is designed to gather feedback from attendees of an open house event h
 	+ Not Likely
 	+ Not Likely At All
 * **Would you like to have your contact information recorded for future follow-up?** (`open_house_check_out_form_9`, select_one, required): Please select one of the provided options regarding your preference to record your contact information.
-	+ True
+	+ Yes
 	+ False
 * **How long did you spend at the open house?** (`open_house_check_out_form_10`, number, required): Provide the number of minutes you spent at the open house.
 * **Would you like to receive a follow-up call or email after the open house?** (`open_house_check_out_form_11`, select_one, required): Please select one of the provided options about receiving follow-up communication.
-	+ True
+	+ Yes
 	+ False
 * **Did you find the open house helpful in your home buying or selling process?** (`open_house_check_out_form_12`, select_one, required): Select one of the provided options regarding the helpfulness of the open house.
-	+ True
+	+ Yes
 	+ False
 * **Did you visit the open house with any other people?** (`open_house_check_out_form_14`, text, required): If you did not visit alone, list the names of the people you visited with.
 * **Email** (`open_house_check_out_form_15`, email, optional): If you would like to provide your email address for future follow-up, enter it here.

@@ -30,7 +30,7 @@ To complete this form, please follow these steps:
 * **Length of Stay** (`duration`, number, required): Enter the length of your stay.
 * **Reflection** (`reflection`, text, required): Provide a detailed reflection on your experience.
 * **Evaluation Form** (`evaluation_form`, text, optional): If necessary, fill in any evaluation forms or comments.
-* **Would you recommend this experience?** (`recommendation`, select_one, optional): Select whether you would recommend this experience (True, False, Unsure).
+* **Would you recommend this experience?** (`recommendation`, select_one, optional): Select whether you would recommend this experience (Yes, No, Unsure).
 * **Participant Name** (`participant_name`, text, required): Enter your name.
 * **Participant Email** (`participant_email`, email, required): Enter your email address.
 * **Participant Phone** (`participant_phone`, text, required): Enter your phone number.

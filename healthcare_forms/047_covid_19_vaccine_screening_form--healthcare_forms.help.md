@@ -19,15 +19,15 @@ This form is designed to collect information about your medical status and histo
 * **Are you an essential worker** (`essential_worker`, `select_one`, required): Answer "True" if you are an essential worker, otherwise answer "False".
 * **Are you 65 years of age or older** (`vulnerable_age`, `select_one`, required): Answer "True" if you are 65 years of age or older, otherwise answer "False".
 * **Do you have a high-risk medical condition** (`high_risk_condition`, `select_one`, required): Answer "True" if you have a high-risk medical condition such as diabetes, heart disease, chronic lung disease, obesity, or immunocompromised, otherwise answer "False" or "Unsure".
-* **If yes, describe your condition** (`condition_description`, `text`, optional): If you answered "True" to the previous question, describe your high-risk medical condition.
+* **If yes, describe your condition** (`condition_description`, `text`, optional): If you answered Yes to the previous question, describe your high-risk medical condition.
 * **-- Health Screening --** (`health_section`, `note`, required): This section is a reminder of the health-related questions.
 * **Currently experiencing COVID-19 symptoms** (`current_symptoms`, `select_one`, required): Answer "True" if you are currently experiencing COVID-19 symptoms such as fever, cough, shortness of breath, otherwise answer "False".
 * **Tested positive for COVID-19 in past 3 months** (`positive_test_recent`, `select_one`, required): Answer "True" if you tested positive for COVID-19 in the past 3 months, otherwise answer "False" or "Unsure".
 * **Do you have a fever today** (`fever_today`, `select_one`, required): Answer "True" if you have a fever today, otherwise answer "False".
-* **Temperature if fever present** (`temperature_check`, `number`, optional): If you answered "True" to the previous question, enter your current body temperature.
+* **Temperature if fever present** (`temperature_check`, `number`, optional): If you answered Yes to the previous question, enter your current body temperature.
 * **-- Medications and Allergies --** (`medications_section`, `note`, required): This section is a reminder of the medication and allergy-related questions.
 * **Allergies to vaccine or components** (`vaccine_allergies`, `select_one`, required): Answer "True" if you have allergies to the vaccine or its components, otherwise answer "False" or "Unsure".
-* **Describe allergies** (`allergy_details`, `text`, optional): If you answered "True" to the previous question, describe your allergies.
+* **Describe allergies** (`allergy_details`, `text`, optional): If you answered Yes to the previous question, describe your allergies.
 * **History of severe allergic reaction or anaphylaxis** (`severe_reaction_history`, `select_one`, required): Answer "True" if you have a history of severe allergic reaction or anaphylaxis, otherwise answer "False".
 * **Currently on blood thinners or anticoagulants** (`blood_thinners`, `select_one`, required): Answer "True" if you are on blood thinners or anticoagulants, otherwise answer "False".
 * **-- Immune Status --** (`immunocompromised_section`, `note`, required): This section is a reminder of the immune status-related questions.
@@ -37,10 +37,10 @@ This form is designed to collect information about your medical status and histo
 * **Are you breastfeeding** (`breastfeeding`, `select_one`, required): Answer "True" if you are breastfeeding, otherwise answer "False" or "Not Applicable".
 * **-- Vaccination History --** (`vaccination_history_section`, `note`, required): This section is a reminder of the vaccination history-related questions.
 * **Previously received COVID-19 vaccine** (`prior_covid_vaccine`, `select_one`, required): Answer "True" if you previously received the COVID-19 vaccine, otherwise answer "False".
-* **Number of prior doses** (`prior_doses`, `number`, optional): If you answered "True" to the previous question, enter the number of doses you previously received.
-* **Vaccine type received** (`prior_vaccine_type`, `text`, optional): If you answered "True" to the previous question, enter the type of vaccine you previously received.
+* **Number of prior doses** (`prior_doses`, `number`, optional): If you answered Yes to the previous question, enter the number of doses you previously received.
+* **Vaccine type received** (`prior_vaccine_type`, `text`, optional): If you answered Yes to the previous question, enter the type of vaccine you previously received.
 * **Any adverse reactions to prior vaccine** (`prior_reaction`, `select_one`, required): Answer "True" if you experienced any adverse reactions to the prior vaccine, otherwise answer "False" or "Not Applicable".
-* **Describe reaction** (`prior_reaction_description`, `text`, optional): If you answered "True" to the previous question, describe your reaction.
+* **Describe reaction** (`prior_reaction_description`, `text`, optional): If you answered Yes to the previous question, describe your reaction.
 * **Screening Conclusion** (`conclusion_section`, `note`, optional): This section is a reminder of the form's purpose.
 * **Eligible for COVID-19 Vaccination** (`eligible_for_vaccine`, `select_one`, optional): This will be determined by the screener based on your answers.
 * **Screener Name** (`screener_name`, `text`, optional): This is for the screener's signature or name.

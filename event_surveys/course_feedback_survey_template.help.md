@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 	+ Advanced Topics
 	+ Q&A Panel
 * **Was the course event well organized?**: Answer this question with one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Somewhat
 * **How likely are you to attend a similar course again?**: Rate your likelihood of attending a similar course again on a scale from 1 (Not likely) to 4 (Very likely).

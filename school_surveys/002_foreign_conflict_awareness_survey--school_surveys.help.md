@@ -61,7 +61,7 @@ To complete this form, follow these steps:
 	+ None
 	+ Unsure
 * **Should the United States get involved in this conflict?** (`international_involvement`, select_multiple, not required): Decide whether the United States should get involved:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do you support or oppose United States involvement in this conflict?** (`us_support`, select_multiple, not required): Decide whether you support or oppose United States involvement:

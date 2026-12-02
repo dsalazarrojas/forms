@@ -30,7 +30,7 @@ To complete this form, please follow these steps:
 * **Delivery Format** (`delivery_format`, `select_one`, required): Choose your preferred delivery format: In-Person, Virtual, Hybrid, or No Preference.
 * **Policy Topics of Interest** (`policy_review_topics`, `select_multiple`, required): Select the policy topics that interest you.
 * **Experience with Expense Policies** (`policy_experience`, `select_one`, required): Choose your experience level with expense policies: Beginner, Intermediate, Advanced, or Expert.
-* **Budget Responsibility** (`budget_responsibility`, `select_one`, optional): If you manage budgets, choose 'True', 'False', or 'Partial Responsibility'.
+* **Budget Responsibility** (`budget_responsibility`, `select_one`, optional): If you manage budgets, choose Yes, No, or 'Partial Responsibility'.
 * **Special Accommodations** (`special_needs`, `text`, optional): If you have any special accommodations, such as accessibility needs, please describe them.
 * **Learning Goals** (`learning_goals`, `text`, optional): If you have specific learning goals, please describe them.
 * **Additional Attendees from Company** (`additional_attendees`, `number`, optional): If there are other attendees from your company, indicate how many.

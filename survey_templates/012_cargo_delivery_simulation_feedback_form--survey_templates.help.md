@@ -20,7 +20,7 @@ This form is designed to collect feedback on the cargo delivery simulation exper
 * **How effectively did your team handle simulation challenges?** (`problem_solving`, number, required): Rate the effectiveness of problem-solving from 1 (not effective) to 5 (very effective).
 * **Rate the simulation tools and technology used** (`tools_and_tech`, number, required): Rate the quality of simulation tools and technology from 1 (poor) to 5 (excellent).
 * **What was the biggest challenge you faced during the simulation?** (`biggest_challenge`, text, required): Describe the biggest challenge you faced during the simulation.
-* **Would you like to participate in similar simulations in the future?** (`future_simulation_interest`, select_one, required): Choose your interest in participating in similar simulations from the provided options (True, False, Maybe).
+* **Would you like to participate in similar simulations in the future?** (`future_simulation_interest`, select_one, required): Choose your interest in participating in similar simulations from the provided options (Yes, No, Maybe).
 * **Overall rating of the simulation experience** (`overall_rating`, number, required): Rate your overall experience from 1 (poor) to 5 (excellent).
 
 Note: All fields marked as required must be completed for the form to be considered valid.

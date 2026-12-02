@@ -43,7 +43,7 @@ This form is used to assess an individual's olfactory (smell) abilities and expe
 	+ Sweet
 	+ Sour
 * **anosmia** (`anosmia`, `select_one`, required: false): Indicate whether you have difficulty smelling:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown/other (please specify)
 * **age** (`age`, `number`, required: false): Enter your age.
@@ -73,7 +73,7 @@ This form is used to assess an individual's olfactory (smell) abilities and expe
 	+ Other (please specify)
 * **other_condition_description** (`other_condition_description`, `text`, required: false): Enter a description of your other condition if selected.
 * **follow_up** (`follow_up`, `select_one`, required: false): Indicate whether you will follow up with further assessment or action:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown/other (please specify)
 * **follow_up_date** (`follow_up_date`, `date`, required: false): Enter the date you will follow up if selected.

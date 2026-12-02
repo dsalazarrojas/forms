@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 	* If applicable, provide a date for the treatment plan, such as a surgery or follow-up appointment.
 5. **Page 5: Consent**
 	* Select one or both options for the consent:
-		+ True
+		+ Yes
 		+ False
 	* This field indicates your consent or lack thereof for the treatment or procedure.
 6. **Page 6: Medical Provider Information (Optional)**
@@ -44,7 +44,7 @@ To complete this form, follow these steps:
 - **Consent**:
 	* This field indicates your consent or lack thereof for the treatment or procedure.
 	* You can select one or both options:
-		+ True
+		+ Yes
 		+ False
 - **Medical Provider Information**:
 	* This field is for providing any relevant information about your healthcare provider.

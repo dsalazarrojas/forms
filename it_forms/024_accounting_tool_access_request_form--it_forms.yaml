@@ -55,8 +55,8 @@ inputSchema:
       hint: Has manager approved this request
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: manager_name
@@ -85,8 +85,8 @@ inputSchema:
       hint: Has user completed required training
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: additional_notes

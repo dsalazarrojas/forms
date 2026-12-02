@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 * **Client Name** (`client_name`, text, optional): Please enter your full name.
 * **Contact Method** (`contact_method`, select multiple, optional): Choose how you'd like to be contacted: by phone, email, or in-person.
 * **Contact Details** (`contact_details`, text, optional): If you'd like to provide additional contact information, please enter it here. For example, if you'd rather not be contacted by phone or email, you can specify an alternative contact method in this field.
-* **Consent Given** (`consent_given`, select one, optional): Indicate whether you consent to proceed with the lash extension service. Please respond with "True" or "False".
+* **Consent Given** (`consent_given`, select one, optional): Indicate whether you consent to proceed with the lash extension service. Please respond with Yes or No.
 * **Lash Type** (`lash_type`, select multiple, optional): Select the type of lash extension you're interested in: Classic, Hybrid, or Volume.
 * **Lash Material** (`lash_material`, select multiple, optional): Choose the material you prefer for your lash extensions: Synthetic, Natural, or Combination.
 * **Lash Length** (`lash_length`, text, optional): Specify the desired length of your lash extensions.

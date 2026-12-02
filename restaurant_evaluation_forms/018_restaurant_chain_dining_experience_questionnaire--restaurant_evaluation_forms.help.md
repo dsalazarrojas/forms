@@ -36,7 +36,7 @@ To complete this form, simply follow these steps:
   - Fair
   - Poor
 - **Will Visit Again** (`will_visit_again`, select_one): Indicate if you will visit the restaurant again.
-  - True
+  - Yes
   - False
   - Undecided
 - **Recommendations** (`recommendations`, note): Provide any recommendations for the restaurant.

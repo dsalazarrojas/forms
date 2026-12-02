@@ -81,7 +81,7 @@ To complete this form, follow these steps:
 
 * **Would you recommend this caregiver to others?** (`would_recommend`): Choose whether you would recommend the caregiver to others. Options are:
 	+ Yes, highly
-	+ True
+	+ Yes
 	+ Neutral
 	+ False
 	+ No, would not recommend

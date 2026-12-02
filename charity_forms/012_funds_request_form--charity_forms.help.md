@@ -42,7 +42,7 @@ To complete this form, please fill out all the required fields and provide accur
 * **Submitter Name**: This field is to collect the name of the person submitting.
 ### Status of Submission
 * **Status of Submission**: This field is to track if the submission is true or false.
-  Please select one of the provided options: True, False.
+  Please select one of the provided options: Yes, No.
 
 ## Tips
 Please ensure that all fields are filled out accurately to prevent errors in the submission process. If you have any questions, please contact the relevant contact person.

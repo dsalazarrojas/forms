@@ -39,7 +39,7 @@ To complete this form, please follow these steps:
   This question is to gauge the level of satisfaction with the doctors in the emergency department.
 * **Were All Safety Procedures Properly Followed? (<code>patient_safety_procedure</code>):** 
   + Select one of the following options:
-    - True
+    - Yes
     - False
   This question is to determine if all safety procedures were followed during your visit.
 * **What Was Your Overal Experience Of The Hospital? (<code>hospital_environment</code>):** 

@@ -15,15 +15,15 @@ Site Details is a text field where you can enter relevant site information such 
 * **Site Access Instructions**
 Please provide clear and concise instructions for accessing the site, including entry points, parking information, and security protocols.
 * **Site Access Restrictions**
-Select the current access restrictions for the site. Options include "True" for restricted access or "False" for unrestricted access.
+Select the current access restrictions for the site. Options include Yes for restricted access or No for unrestricted access.
 * **Safety Hazards**
-Choose all safety hazards that apply from the dropdown list. Options include "True" for each hazard type such as fire risk, chemical exposure, etc.
+Choose all safety hazards that apply from the dropdown list. Options include Yes for each hazard type such as fire risk, chemical exposure, etc.
 * **Other Safety Hazards**
 If there are other safety hazards not listed, enter them here in the text field.
 * **Site Conditions**
 Enter a description of the site's current condition, including any environmental concerns or obstacles.
 * **Site Equipment**
-Select the types of equipment currently on-site. Options include "True" for each equipment type such as cranes, excavators, etc.
+Select the types of equipment currently on-site. Options include Yes for each equipment type such as cranes, excavators, etc.
 * **Other Equipment**
 If there are other equipment not listed, enter them here in the text field.
 * **Weather**

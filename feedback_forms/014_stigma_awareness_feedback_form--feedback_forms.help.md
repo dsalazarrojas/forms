@@ -30,20 +30,20 @@ To complete this form, follow these steps:
 * **Program Locations** (`12`, `text`, `required: false`): Enter your school or program location.
 * **Program Duration** (`13`, `number`, `required: false`): Enter the number of days/weeks/months/years you've been in our program.
 * **Stigma Perceptions** (`14`, `select_multiple`, `required: false`): Answer the questions about your stigma perceptions:
-	+ True
+	+ Yes
 	+ False
 	+ Other (please specify)
 * **Program Questions** (`15`, `text`, `required: false`): Describe your thoughts on our program.
 * **Program Questions Hint** (`16`, `text`, `required: false`): This is for additional guidance and context for the question above.
 * **Program Support Questions** (`17`, `select_multiple`, `required: false`): Answer the questions about our program support:
-	+ True
+	+ Yes
 	+ False
 	+ Other (please specify)
 * **Program Support Questions Hint** (`18`, `text`, `required: false`): This is for additional guidance and context for the question above.
 * **Program Support** (`19`, `select_one`, `required: false`): Answer the question: "Is our program support helpful?"
 * **Program Support Hint** (`20`, `text`, `required: false`): This is for additional guidance and context for the question above.
 * **User Mental Health** (`21`, `select_one`, `required: false`): Answer the question:
-	+ True
+	+ Yes
 	+ False
 	+ Other (please specify)
 * **User Mental Health Hint** (`22`, `text`, `required: false`): This is for additional guidance and context for the question above.

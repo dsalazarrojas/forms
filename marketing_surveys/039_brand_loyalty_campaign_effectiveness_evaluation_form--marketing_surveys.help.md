@@ -63,7 +63,7 @@ This form is designed to gather feedback from customers on their experiences wit
 	+ Definitely
 	+ Probably
 	+ Maybe
-	+ 'False'
+	+ No
 * **Date** (`eval_dt`, **date**, required: true): Provide the date you're completing the form.
 
 ## Tips

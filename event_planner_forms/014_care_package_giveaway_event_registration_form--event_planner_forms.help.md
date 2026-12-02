@@ -73,7 +73,7 @@ This form is designed to collect information from potential volunteers for a car
 	+ Required: false
 * **Transportation Needed**: If you need transportation assistance, select this option.
 	+ Type: select_one
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 	+ Required: true
 * **Background Check Status**: If a background check is required for your role, select this option.
 	+ Type: select_one
@@ -87,11 +87,11 @@ This form is designed to collect information from potential volunteers for a car
 	+ Required: true
 * **Liability Waiver**: Confirm that you understand and agree to the event's liability waiver.
 	+ Type: select_one
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 	+ Required: true
 * **Photo Release Authorization**: Confirm that you allow photos to be used for promotional purposes.
 	+ Type: select_one
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 	+ Required: true
 * **Referral Source**: Select how you heard about this event.
 	+ Type: select_one

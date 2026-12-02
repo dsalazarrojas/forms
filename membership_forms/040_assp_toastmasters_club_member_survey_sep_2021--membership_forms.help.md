@@ -46,7 +46,7 @@ To complete this form, simply follow the steps below:
 	+ Dissatisfied
 	+ Very dissatisfied
 * **Would you be interested in attending special workshops or training sessions** (`workshop_interest`, select_one, optional): Select your interest level. Options are:
-	+ True
+	+ Yes
 	+ definitely
 	+ possibly
 	+ False
@@ -67,11 +67,11 @@ To complete this form, simply follow the steps below:
 	+ Rarely
 	+ Never
 * **Are you currently paired with a mentor** (`mentor_assignment`, select_one, optional): Select if you have an assigned mentor. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Not interested
 * **Would you be interested in a mentoring program** (`mentoring_interest`, select_one, optional): Select if you'd like to participate in mentoring. Options are:
-	+ True
+	+ Yes
 	+ as a mentee
 	+ as a mentor
 	+ as both

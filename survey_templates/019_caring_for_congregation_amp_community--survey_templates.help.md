@@ -45,10 +45,10 @@ To complete this form, follow these steps:
 * **Brief description of skills or resources you can offer** (`Skills Description`, `text`, optional): Describe your skills or resources in a few sentences.
 
 ### Connection
-* **Are you a member of this congregation?** (`Congregation Status`, `select_one`, required): Choose from the options: 'True', 'False', 'Regular Attendee', 'Visiting'.
+* **Are you a member of this congregation?** (`Congregation Status`, `select_one`, required): Choose from the options: Yes, No, 'Regular Attendee', 'Visiting'.
 
 ### Mailing List
-* **Would you like to be added to our mailing list?** (`Connection Interest`, `select_one`, required): Choose from the options: 'True', 'False'.
+* **Would you like to be added to our mailing list?** (`Connection Interest`, `select_one`, required): Choose from the options: Yes, No.
 
 ### Referral Source
 * **How did you hear about this program?** (`Referral Source`, `text`, optional): Provide details on how you were introduced to the program.
@@ -57,4 +57,4 @@ To complete this form, follow these steps:
 * **Any other comments or prayer requests?** (`Additional Comments`, `text`, optional): Share any additional thoughts or requests you have.
 
 ### Privacy Confirmation
-* **I agree to have my information shared with the relevant parish team** (`Privacy Confirmation`, `select_one`, required): Choose from the options: 'True', 'False'.
+* **I agree to have my information shared with the relevant parish team** (`Privacy Confirmation`, `select_one`, required): Choose from the options: Yes, No.

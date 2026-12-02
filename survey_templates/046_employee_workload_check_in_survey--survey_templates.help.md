@@ -24,7 +24,7 @@ The "Employee Workload Check In Survey" is a tool for employees to report their 
 	+ Never
 * **How many hours have you worked in the last 7 days?** (`4`, number, optional): This field asks for the total number of hours you have worked in the last 7 days.
 * **Does your team have enough capacity?** (`5`, select_one, optional): This field asks if your team has enough capacity to complete their tasks. Please select from the options:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ 'Unsure'
 * **How often do you feel your workload is managed?** (`6`, select_one, optional): This field asks how often you feel your workload is managed. Please select from the options:

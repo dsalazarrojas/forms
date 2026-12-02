@@ -47,7 +47,7 @@ To complete this form, follow these steps:
 * **Set Number** (`set_number`, text, optional): Enter the set number.
 * **Edition** (`edition`, text, optional): Enter the edition of the card.
 * **Price** (`price`, select_one, optional): Select the price of the card from the available options (Below Market, Market, Above Market).
-* **Sold** (`sold`, select_one, optional): Select whether the card is sold or not (True, False).
+* **Sold** (`sold`, select_one, optional): Select whether the card is sold or not (Yes, No).
 * **Sold Price** (`sold_price`, number, optional): Enter the sold price of the card, if applicable.
 * **Photo Main** (`photo_main`, text, optional): Enter the URL of the card's main image.
 * **Photo Back** (`photo_back`, text, optional): Enter the URL of the card's back image.

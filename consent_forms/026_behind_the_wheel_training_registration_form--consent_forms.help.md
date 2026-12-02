@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
   - Suspended
   - Other
 * **Permit/License Number** (`permit_number`, `text`, optional): If applicable, enter your driver's license or permit number.
-* **Prior Driving Instruction** (`prior_instruction`, `select_one`, optional): If you have prior driving instruction, select "True". Otherwise, select "False".
+* **Prior Driving Instruction** (`prior_instruction`, `select_one`, optional): If you have prior driving instruction, select Yes. Otherwise, select No.
 * **Estimated Hours of Driving Experience** (`hours_experience`, `select_one`, optional): Select your estimated hours of driving experience: 
   - None
   - 1-10 hours

@@ -45,7 +45,7 @@ The Report Antisemitism Incident form is designed to collect incident reports re
 ### **Follow-up Information** (<incident_followup>)
 
 *   Select whether follow-up is necessary:
-    *   True
+    *   Yes
     *   False
 *   If follow-up is necessary, please indicate the next steps or actions to be taken.
 

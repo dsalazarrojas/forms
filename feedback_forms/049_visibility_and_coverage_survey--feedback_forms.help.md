@@ -30,7 +30,7 @@ The "Visibility And Coverage Survey" is a form designed to gather feedback and i
 		- Extremely highly covered
 * **Have you ever used this product/service before?**:
 	+ **Have you ever used this product/service before?** (`question4`, select_one, optional): Please select one of the following options:
-		- True
+		- Yes
 		- False
 * **What feedback do you have about our product/service?**:
 	+ **What feedback do you have about our product/service?** (`feedback`, text, optional): Please provide any feedback or suggestions you have about our product or service.

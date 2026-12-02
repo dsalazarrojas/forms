@@ -59,4 +59,4 @@ To complete this form, follow these steps:
 * **witness_signature_date** (Date, optional): Fill in the witness signature date.
 * **witness_signature_time** (Time, optional): Fill in the witness signature time.
 * **rider_waiver** (Select One, optional): Select one of the options to acknowledge the risks associated with horse riding.
-* **rider_agreed** (Select Multiple, optional): If you have any doubts or have not agreed to the terms, select "False".
+* **rider_agreed** (Select Multiple, optional): If you have any doubts or have not agreed to the terms, select No.

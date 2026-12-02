@@ -53,7 +53,7 @@ To complete this form, follow these steps:
 
 ### Quiz Completed (<label>: Quiz Completed)
 • **Quiz Completed (Quiz Completed, select_one, not required)**: Indicate whether you have completed the quiz or not.
-	+ True
+	+ Yes
 	+ False
 
 ### Quiz Comments (<label>: Quiz Comments)

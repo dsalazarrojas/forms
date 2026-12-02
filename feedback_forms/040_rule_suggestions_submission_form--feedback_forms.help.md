@@ -12,7 +12,7 @@ The Rule Suggestions Submission Form is designed to collect feedback and rule su
 
 ## Field-by-Field Explanation
 
-* **Submit Rule Suggestion** (`rule_suggestion_submit`, select_one): Choose the option "True" to submit a rule suggestion or "False" to cancel your submission.
+* **Submit Rule Suggestion** (`rule_suggestion_submit`, select_one): Choose the option Yes to submit a rule suggestion or No to cancel your submission.
 * **Description** (`rule_suggestion_description`, text): Please provide a detailed description of your rule suggestion or feedback.
 * **Category** (`submitter_category`, select_one): Select the category that best fits your rule suggestion or feedback.
 * **Name** (`submitter_name`, text): Enter your name as it should be displayed on the submitted suggestion.

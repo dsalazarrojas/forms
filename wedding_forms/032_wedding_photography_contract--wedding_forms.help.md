@@ -109,11 +109,11 @@ This form is designed for wedding photographers to collect necessary details and
 * **Contract Renewal**: Indicate whether the contract needs to be renewed or not.
 	+ Required: Yes
 	+ Type: Select Multiple
-	+ Options: True, False
+	+ Options: Yes, No
 * **Contract Cancellation**: Indicate whether the contract needs to be cancelled or not.
 	+ Required: Yes
 	+ Type: Select Multiple
-	+ Options: True, False
+	+ Options: Yes, No
 * **Signature**: The client's signature validates the agreement.
 	+ Required: Yes
 	+ Type: Text

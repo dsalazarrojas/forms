@@ -25,10 +25,10 @@ To complete this form, follow these steps:
 * **Event Name** (`event_name`, text, required): Specify the name of the charity event.
 * **Event Date** (`event_date`, date, required): Provide the date the event occurred.
 * **Event Location** (`event_location`, text, required): Indicate the location of the event.
-* **Complaint Category** (`complaint_category`, select_one, required): Choose from the options: Financial mismanagement, Volunteer mistreatment, Safety concerns, False advertising, Discrimination or harassment, Poor organization, Misuse of funds, Other.
+* **Complaint Category** (`complaint_category`, select_one, required): Choose from the options: Financial mismanagement, Volunteer mistreatment, Safety concerns, No advertising, Discrimination or harassment, Poor organization, Misuse of funds, Other.
 * **Detailed Description** (`complaint_description`, text, required): Provide a detailed account of what happened.
 * **Individuals Involved** (`individuals_involved`, text, optional): List the names or roles of those involved.
-* **Witnesses** (`witnesses`, select_one, required): Choose from the options: True, False.
+* **Witnesses** (`witnesses`, select_one, required): Choose from the options: Yes, No.
 * **Witness Contact Information** (`witness_contacts`, text, optional): If available, provide witness contact information.
 * **Evidence Available** (`evidence_available`, select_one, required): Choose from the options: Yes I will provide, Yes but cannot share, No evidence.
 * **Previous Complaints** (`previous_complaints`, select_one, required): Choose from the options: Yes to the organization, Yes to authorities, No this is first.
@@ -36,4 +36,4 @@ To complete this form, follow these steps:
 * **Desired Resolution** (`desired_resolution`, text, required): Specify the outcome you seek.
 * **Urgency Level** (`urgency_level`, select_one, required): Choose from the options: Not urgent, Somewhat urgent, Urgent, Very urgent.
 * **Anonymous Option** (`anonymous_option`, select_one, required): Choose from the options: Yes keep anonymous, No identity can be shared.
-* **Follow-up Contact** (`follow_up_contact`, select_one, required): Choose from the options: True, False.
+* **Follow-up Contact** (`follow_up_contact`, select_one, required): Choose from the options: Yes, No.

@@ -63,7 +63,7 @@ inputSchema:
       options:
       - Yes - Complete
       - Partially Complete
-      - 'False'
+      - 'No'
       required: true
     - id: 9
       name: lien_waivers_collected
@@ -73,7 +73,7 @@ inputSchema:
       options:
       - Yes - All collected
       - Most collected - Remainder tracked
-      - 'False'
+      - 'No'
       required: true
     - id: 10
       name: certificate_of_occupancy_obtained
@@ -81,7 +81,7 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Pending final inspection
       - N/A
       required: true
@@ -98,7 +98,7 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Final cleaning scheduled
       required: true
     - id: 13
@@ -107,7 +107,7 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Equipment still on site
       required: true
     - id: 14
@@ -116,8 +116,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A
       required: true
     - id: 15
@@ -133,7 +133,7 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Final calculations pending
       required: true
     - id: 17
@@ -142,8 +142,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: section_project_feedback
@@ -172,8 +172,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: submission_date

@@ -25,7 +25,7 @@ This form is used to collect background information from individuals who wish to
 * **Have you ever been convicted of a felony or misdemeanor?** (`has_criminal_convictions`, select_one, required): Select "True" if you have been convicted of a felony or misdemeanor.
 * **Do you have any pending criminal charges against you?** (`has_pending_charges`, select_one, required): Select "True" if you have any pending criminal charges against you.
 * **Have you ever been found to have abused or neglected a child or vulnerable adult by any government or regulatory agency?** (`has_regulatory_findings`, select_one, required): Select "True" if you have been found to have abused or neglected a child or vulnerable adult.
-* **If you answered Yes to any above, provide details** (`detailed_disclosure_text`, text, optional): If you answered "True" to any of the previous questions, provide additional details about the incidents in this field.
+* **If you answered Yes to any above, provide details** (`detailed_disclosure_text`, text, optional): If you answered Yes to any of the previous questions, provide additional details about the incidents in this field.
 * **List all states you have lived in during the last 5 years** (`residency_history_last_5`, text, required): List all states you have lived in during the last 5 years.
 * **I authorize the release of background information for this application** (`authorization_to_release_bid`, select_one, required): Select "I authorize" to release your background information for this application.
 * **I certify that the information provided is true and complete** (`truthfulness_certification_bid`, select_one, required): Select "I certify" to confirm that the information provided is true and complete.

@@ -19,9 +19,9 @@ To complete this form, please follow these steps:
 * **Skin Condition** (`skin_condition`, select_multiple, optional): Select all skin conditions that apply, such as 'Acne', 'Fine lines and wrinkles', or 'Rosacea'.
 * **Medical Condition** (`medical_condition`, text, optional): Enter any relevant medical conditions that may impact the treatment.
 * **Medical History** (`medical_history`, text, optional): Enter any relevant medical history that may impact the treatment.
-* **Allergies** (`allergies`, select_one, optional): If the client has any allergies, select 'True'. Otherwise, select 'False'.
-* **Consent** (`consent`, select_one, optional): If the client has given consent for the treatment, select 'True'. Otherwise, select 'False'.
-* **Medical Supervision** (`medical_supervision`, select_one, optional): If the client requires medical supervision, select 'True'. Otherwise, select 'False'.
+* **Allergies** (`allergies`, select_one, optional): If the client has any allergies, select Yes. Otherwise, select No.
+* **Consent** (`consent`, select_one, optional): If the client has given consent for the treatment, select Yes. Otherwise, select No.
+* **Medical Supervision** (`medical_supervision`, select_one, optional): If the client requires medical supervision, select Yes. Otherwise, select No.
 * **Medical Supervision Reason** (`medical_supervision_reason`, text, optional): Enter the reason for the medical supervision.
 * **Medical Supervision Note** (`medical_supervision_note`, note, optional): Enter any additional notes about the medical supervision.
 * **Contact Info** (`contact_info`, text, optional): Enter the client's contact information.

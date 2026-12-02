@@ -23,7 +23,7 @@ This form template is designed to help parents create a handbook for their child
 *   **Review and Sign** (`review_information`, date, optional): This field is for the date when the parent handbook needs to be reviewed and signed.
 *   **Parent Information** (`parent_information`, text, optional): This field is for the parent to input their information.
 *   **Signature** (`signature`, note, optional): This field is for the parent's signature.
-*   **Additional Pages** (`additional_pages`, select_one, optional): If this is a multi-page form, select 'True'.
+*   **Additional Pages** (`additional_pages`, select_one, optional): If this is a multi-page form, select Yes.
 *   **File Upload** (`file_upload`, text, optional): This field is for uploading any files. 
 
 ## Tips

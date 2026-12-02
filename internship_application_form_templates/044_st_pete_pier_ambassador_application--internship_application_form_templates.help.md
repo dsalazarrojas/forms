@@ -32,7 +32,7 @@ To complete this form, please fill out all required fields and make sure to doub
 	+ Other (Please specify)
 * **Select Interests Other** (`select_interests_other`, text, optional): If you selected "Other" above, provide a brief description of your interests.
 * **Have you uploaded your documents?** (`upload_documents`, select_one, required): Choose one of the following:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Upload Documents Other** (`upload_documents_other`, text, optional): If you selected "Other" above, provide a description of your documents.
 * **Notes** (`note`, note, optional): Enter any additional information you'd like to share with us.

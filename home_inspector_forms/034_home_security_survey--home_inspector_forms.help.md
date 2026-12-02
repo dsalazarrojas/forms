@@ -20,7 +20,7 @@ Please follow these steps to complete the form:
 * **Vulnerable Areas**: Describe the areas in the home that are vulnerable to security risks.
 * **Security Measures**: Indicate if there are any security measures in place to prevent security risks. These options are:
 	+ Are there any security measures in place to prevent security risks?
-	+ True
+	+ Yes
 	+ False
 * **Comments**: Add any comments or suggestions for improvement.
 * **Assigned Tool**: Select the tool or equipment used for the inspection.

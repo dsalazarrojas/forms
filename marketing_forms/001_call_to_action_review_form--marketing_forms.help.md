@@ -85,7 +85,7 @@ The "Call To Action Review Form" is a crucial tool for our team to evaluate and 
     +   Somewhat effective
     +   Very effective
 *   **Would you recommend this CTA approach to others** (`would_recommend`, select_one, optional): Choose yes or no, or maybe.
-    +   'True'
+    +   Yes
     +   'False'
     +   Maybe
 *   **Additional Comments** (`additional_comments`, text, optional): Any other feedback you'd like to share.

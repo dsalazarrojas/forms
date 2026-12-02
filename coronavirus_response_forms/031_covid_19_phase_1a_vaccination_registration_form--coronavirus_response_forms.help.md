@@ -25,14 +25,14 @@ The purpose of this form is to collect information about the individual's eligib
 * **Healthcare Facility Name (if applicable)** (`healthcare_facility`, `text`, optional): If applicable, enter the name of the healthcare facility where you work.
 * **Known Allergies** (`known_allergies`, `text`, required): List any known allergies you have.
 * **Do you have Chronic Health Conditions?** (`chronic_conditions`, `select_one`, required): Answer with:
-	+ False
+	+ No
 	+ True
 * **Are you Immunocompromised?** (`immunocompromised`, `select_one`, required): Answer with:
-	+ False
+	+ No
 	+ True
 	+ Unsure
 * **Have you received COVID-19 Vaccine Before?** (`previous_covid_vaccine`, `select_one`, required): Answer with:
-	+ False
+	+ No
 	+ True
 * **Vaccine Preference (if available)** (`preferred_vaccine`, `select_one`, optional): Choose from:
 	+ No preference
@@ -40,7 +40,7 @@ The purpose of this form is to collect information about the individual's eligib
 	+ Moderna
 	+ Johnson & Johnson
 * **I certify that I meet Phase 1A Eligibility Criteria** (`certify_eligibility`, `select_one`, required): Answer with:
-	+ True
+	+ Yes
 * **Registration Date** (`registration_date`, `date`, required): Select the date you are registering for the vaccination.
 
 This guide provides step-by-step instructions and explanations for each field to help users complete the form accurately and efficiently.

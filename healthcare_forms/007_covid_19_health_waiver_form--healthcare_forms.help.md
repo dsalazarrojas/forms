@@ -42,14 +42,14 @@ To complete this form, please follow these steps:
 * **Current medications**: Enter any medications you are currently taking.
 * **Are you currently pregnant or breastfeeding?** (Select one of the options):
 	+ Not applicable
-	+ False
+	+ No
 	+ Yes, pregnant
 	+ Yes, breastfeeding
 * **I have read and received information about the COVID-19 vaccine**: Select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **I understand the potential benefits and risks**: Select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **I waive any liability and accept responsibility for my health decision**: Select one of the options:
 	+ Accept

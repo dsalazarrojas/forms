@@ -16,7 +16,7 @@ This form is designed to help customer service representatives create a suggeste
 * **Reply Subject** (`reply_subject`): Enter a brief subject for the reply.
 * **Reply Body** (`reply_body`): Enter a detailed message to be sent to the customer. This field is optional.
 * **Preferred Contact Method** (`preferred_contact_method`): Select how the reply should be sent to the customer, e.g. "Email", "Phone", or "Text".
-* **Send Reply** (`send_reply`): Indicate whether to send the reply to the customer. Options include "True" and "False".
+* **Send Reply** (`send_reply`): Indicate whether to send the reply to the customer. Options include Yes and No.
 * **Preferred Language** (`preferred_language`): Select the language of the reply, e.g. "English", "Espanol", or "Francais". This field is optional, but if left blank, the language will default to "English".
 * **Other Language** (`other_language`): Enter a language other than the options listed, if desired.
 * **Flag for Duplicate** (not visible in the form): Set a flag to indicate whether a reply is already being processed or has been sent. 

@@ -55,7 +55,7 @@ To complete this form, please follow these steps:
 * **Current medications affecting healing** (`medications`, text, optional): List any medications that may affect the healing process.
 
 ### Do you have any active skin conditions?
-* **Do you have any active skin conditions?** (`skin_conditions`, select_one, required): Select one of the provided options: True; False.
+* **Do you have any active skin conditions?** (`skin_conditions`, select_one, required): Select one of the provided options: Yes; No.
 
 ### Are you currently pregnant or nursing?
 * **Are you currently pregnant or nursing?** (`pregnancy`, select_one, required): Select one of the provided options: Yes, pregnant; Yes, nursing; False.

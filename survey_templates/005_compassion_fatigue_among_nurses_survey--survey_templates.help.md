@@ -30,7 +30,7 @@ This form consists of 10 questions, each designed to gather specific information
 	+ Lack of support
 * **Coping Strategies** (`8`, `text`, required: false): Briefly describe the strategies you use to cope with stress and compassion fatigue.
 * **Do You Have Access to Mental Health Support at Work?** (`9`, `select_one`, required: true): Select whether you have access to mental health support at work:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Suggestions for Organizational Support** (`10`, `text`, required: false): If you have any suggestions on how your organization could improve nurse wellbeing, please include them in the text field.

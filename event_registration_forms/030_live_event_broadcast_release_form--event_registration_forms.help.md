@@ -21,7 +21,7 @@ This form is designed to collect information about live events for release to th
 ## Field-by-Field Explanation
 
 * **Participant Name** (`participant_name`, text, required): Enter your name as the participant in the event.
-* **Do you grant permission to prophets to broadcast your voice?** (`broadcast_permission`, select_multiple, optional): If you grant permission, select "True", otherwise select "False".
+* **Do you grant permission to prophets to broadcast your voice?** (`broadcast_permission`, select_multiple, optional): If you grant permission, select Yes, otherwise select No.
 * **Event ID** (`event_id`, number, required): Enter the unique identifier for the event.
 * **Event Title** (`event_title`, text, required): Enter the title of the event.
 * **Release Type** (`release_type`, select_one, optional): Choose whether the event is Live, Archived, or VOD.

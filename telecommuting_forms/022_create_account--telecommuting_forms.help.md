@@ -22,10 +22,10 @@ To complete this form, follow these steps:
 - **Verify Password** (`password_verification`, select_one, required): Confirm the password you entered.
 - **Role** (`role`, select_one, required): Choose your role within the platform ("Regular user" or "Admin").
 - **Confirm User Role** (`confirm_user_role`, select_one, required): Confirm your chosen role.
-- **Other Confirmatory Question 1** (`other_confirmatory_question_1`, select_one, optional): Answer with "True" or "False" according to your knowledge.
-- **Other Confirmatory Question 2** (`other_confirmatory_question_2`, select_one, optional): Answer with "True" or "False" according to your knowledge.
-- **Other Confirmatory Question 3** (`other_confirmatory_question_3`, select_one, optional): Answer with "True" or "False" according to your knowledge.
-- **Other Confirmatory Question 4** (`other_confirmatory_question_4`, select_one, optional): Answer with "True" or "False" according to your knowledge.
+- **Other Confirmatory Question 1** (`other_confirmatory_question_1`, select_one, optional): Answer with Yes or No according to your knowledge.
+- **Other Confirmatory Question 2** (`other_confirmatory_question_2`, select_one, optional): Answer with Yes or No according to your knowledge.
+- **Other Confirmatory Question 3** (`other_confirmatory_question_3`, select_one, optional): Answer with Yes or No according to your knowledge.
+- **Other Confirmatory Question 4** (`other_confirmatory_question_4`, select_one, optional): Answer with Yes or No according to your knowledge.
 
 ## Tips
 - Double-check your input for accuracy, especially the email verification step.

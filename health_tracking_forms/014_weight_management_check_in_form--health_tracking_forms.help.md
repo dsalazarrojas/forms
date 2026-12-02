@@ -24,9 +24,9 @@ This form is designed to help you track your progress and habits related to weig
 * **Exercise Level** (`exercise_level`, `select_one`, required: false): Choose your current exercise level, options are Beginner, Intermediate, or Advanced.
 * **Sleep** (`sleep`, `number`, required: false): Enter how many hours of sleep you get in a day.
 * **Water Intake** (`water_intake`, `number`, required: false): Enter your daily water intake in ounces.
-* **Medications** (`medication`, `select_multiple`, required: false): Check if you are taking any medications. Options are None, True.
-* **Supplements** (`supplements`, `select_multiple`, required: false): Check if you are taking any supplements. Options are None, True.
-* **Food/Diet** (`food_diet`, `select_multiple`, required: false): Check if you are following a specific food or diet. Options are None, True.
+* **Medications** (`medication`, `select_multiple`, required: false): Check if you are taking any medications. Options are None, Yes.
+* **Supplements** (`supplements`, `select_multiple`, required: false): Check if you are taking any supplements. Options are None, Yes.
+* **Food/Diet** (`food_diet`, `select_multiple`, required: false): Check if you are following a specific food or diet. Options are None, Yes.
 * **Note** (`note`, `note`, required: false): Add any notes about your progress or challenges.
 * **Email** (`email`, `email`, required: false): Enter your email address if you want to receive any follow-up information.
 * **Phone** (`phone`, `text`, required: false): Enter your phone number if you want to receive any follow-up calls.

@@ -21,7 +21,7 @@ To complete this form, please follow these steps:
 	+ Somewhat Clear
 	+ Very Clear
 * **Are Your Objectives Documented in Writing** (id: 7, label: Are Your Objectives Documented in Writing, type: select_one, required: true): Indicate if you've formalized your goals in writing.
-	+ True
+	+ Yes
 	+ Partially
 	+ False
 * **Do You Have Timelines for Your Objectives** (id: 8, label: Do You Have Timelines for Your Objectives, type: select_one, required: true): Rate the level of detail in your timelines for your objectives. Options:

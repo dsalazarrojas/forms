@@ -48,8 +48,8 @@ inputSchema:
       hint: Permission to audio or video record
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: publish_permissions
@@ -57,8 +57,8 @@ inputSchema:
       hint: Consent for public use of recordings
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
       name: retention_period

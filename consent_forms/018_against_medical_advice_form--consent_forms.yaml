@@ -44,8 +44,8 @@ inputSchema:
       hint: Confirm patient received explanation of risks
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: alternatives_offered
@@ -53,8 +53,8 @@ inputSchema:
       hint: Document alternatives discussed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: witness_name

@@ -45,7 +45,7 @@ This form is designed to collect essential information from customers who wish t
 	+ Evening (6pm-10pm)
 	+ Anytime
 * **Insurance coverage required** (`insurance_required`, `select_one`, required): Indicate whether insurance coverage is required for the haul:
-	+ True
+	+ Yes
 	+ False
 * **Vehicle type** (`vehicle_type`, `select_one`, optional): If applicable, select the type of vehicle you'll be using for the haul:
 	+ Truck

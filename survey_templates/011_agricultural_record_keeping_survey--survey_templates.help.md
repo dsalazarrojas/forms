@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 	+ Select all that apply.
 	+ This field helps us understand the challenges you face in keeping accurate records.
 * **Interest in Training**: Would you like to learn better methods?
-	+ Select from the options: True, False, or Maybe.
+	+ Select from the options: Yes, No, or Maybe.
 * **Preferred Training Format**: How do you learn best?
 	+ Select from the options: In-person Workshop, Online Webinar, One-on-one Coaching, or Self-paced Video Tutorials.
 

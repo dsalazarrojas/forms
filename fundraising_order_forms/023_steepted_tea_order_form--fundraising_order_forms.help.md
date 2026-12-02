@@ -27,6 +27,6 @@ The Steepted Tea Order Form is a tool designed to help us gather information abo
 - **Do you want to join our newsletter?** (`newsletter_subscription`, `checkbox`, required/optional): If you'd like to stay updated on our latest tea news, please select "Option A" or "Option B".
 - **What is your order date?** (`order_date`, `date`, required/optional): Please provide your order date in the format "YYYY-MM-DD".
 - **What is your contact phone number?** (`phone_number`, `number`, required/optional): Share your contact phone number with us. This helps us stay in touch.
-- **Are you a member of our loyalty program?** (`loyalty_membership`, `select_one`, required/optional): If you're a part of our loyalty program, please select "True". Otherwise, choose "False".
+- **Are you a member of our loyalty program?** (`loyalty_membership`, `select_one`, required/optional): If you're a part of our loyalty program, please select Yes. Otherwise, choose No.
 
 Please take a moment to review each field carefully, and don't hesitate to reach out if you have any questions or need further clarification.

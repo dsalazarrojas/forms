@@ -31,8 +31,8 @@ To complete this form, follow these steps:
 * **Vehicle originality level** (`vehicle_originality`, `select_one`, optional): Select the originality level of the vehicle (Stock Original, Modified, Heavily Customized, Restomod, Replica).
 * **Entry category** (`entry_category`, `select_one`, required): Select the category of the vehicle (Classic Cars, Muscle Cars, Imports, Low Riders, Trucks, Motorcycles, Hot Rods, Stock, Custom, Specialty, Open Class).
 * **Vehicle age/era category** (`age_group_category`, `select_one`, optional): Select the age/era category of the vehicle (Pre-1950, 1950-1960, 1961-1970, 1971-1980, 1981-1990, 1991-2000, 2001-2010, 2011-Present, Mixed).
-* **Participate in judging?** (`judging_participation`, `select_one`, optional): Choose whether to participate in judging (True, False).
-* **Is this your first time at this show?** (`first_time_participant`, `select_one`, optional): Choose whether it's your first time at the show (True, False, Not Sure).
+* **Participate in judging?** (`judging_participation`, `select_one`, optional): Choose whether to participate in judging (Yes, No).
+* **Is this your first time at this show?** (`first_time_participant`, `select_one`, optional): Choose whether it's your first time at the show (Yes, No, Not Sure).
 * **Entry fee amount** (`entry_fee`, `number`, required): Enter the entry fee amount.
 * **Payment method** (`payment_method`, `select_one`, required): Select the payment method (Credit Card, Check, Cash, PayPal, Online Payment).
 * **Additional information or comments** (`additional_information`, `text`, optional): Provide any additional information or comments about the vehicle.

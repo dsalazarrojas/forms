@@ -25,6 +25,6 @@ To complete the form, please follow these steps:
 * **Department** (`department`, text, required/optional): Indicate your departmental affiliation.
 * **Reporting Access** (`reporting_access`, select_multiple, required/optional): Choose whether you have access to treasury reporting by selecting one of the options "Yes" or "No".
 * **Reporting Methods** (`reporting_methods`, select_multiple, required/optional): Choose which methods you have access to for reporting by selecting one of the options "Yes" or "No".
-* **Consent** (`consent`, select_one, required/optional): Confirm your consent to access treasury reporting by selecting "True" or "False".
+* **Consent** (`consent`, select_one, required/optional): Confirm your consent to access treasury reporting by selecting Yes or No.
 * **Consent Date** (`consent_date`, date, required/optional): If you are granting consent, enter the date you are granting consent.
 * **Notes** (`notes`, note, required/optional): Provide any additional notes or comments about your reporting access.

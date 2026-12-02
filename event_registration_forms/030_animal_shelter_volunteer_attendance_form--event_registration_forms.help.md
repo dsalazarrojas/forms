@@ -44,12 +44,12 @@ To complete this form, follow these steps:
 * **Supervisor Name** (optional): If a staff member supervised you, enter their name.
 * **Location of Service** (required): Select the location where you worked.
 * **Were There Any Issues or Concerns** (required): Select "True" if you encountered any issues or concerns.
-* **Please Describe Issues** (optional): If you selected "True", provide a brief description of the issues.
+* **Please Describe Issues** (optional): If you selected Yes, provide a brief description of the issues.
 * **Notable Accomplishments** (optional): Enter any special accomplishments you achieved.
-* **Did You Complete Any Training Today** (optional): Select "True" if you completed any training.
-* **Training Details** (optional): If you selected "True", provide a brief description of the training.
-* **Did You Use Any Special Supplies** (optional): Select "True" if you used any special supplies.
-* **Supplies Details** (optional): If you selected "True", list the supplies you used.
+* **Did You Complete Any Training Today** (optional): Select Yes if you completed any training.
+* **Training Details** (optional): If you selected Yes, provide a brief description of the training.
+* **Did You Use Any Special Supplies** (optional): Select Yes if you used any special supplies.
+* **Supplies Details** (optional): If you selected Yes, list the supplies you used.
 * **Is Follow-up Action Needed** (required): Select "Yes - Urgent", "Yes - Routine", or "False" depending on the situation.
 * **Follow-up Details** (optional): If you selected "Yes - Urgent" or "Yes - Routine", provide a brief description of the follow-up details.
 * **Any Feedback or Suggestions** (optional): Enter any feedback or suggestions you have.

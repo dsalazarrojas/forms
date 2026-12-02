@@ -13,7 +13,7 @@ To complete this form, follow these steps:
 6. (Optional) Specify any **Accommodation Requirements**: If you have any specific needs or requirements, such as dietary restrictions or accessibility needs, please describe them.
 7. Confirm your **Payment Status**: If you have already paid the fee, select "Paid". If you would like to receive an invoice, select "Invoice". If you would like to request a waiver, select "Waiver requested".
 8. Provide your **Emergency Contact**: If you would like someone to contact in case of an emergency, please provide their name and phone number.
-9. (Optional) Grant **Consent for Photos**: If you agree to allow photos to be taken during the training, select "True". If you would like to opt-out, select "False".
+9. (Optional) Grant **Consent for Photos**: If you agree to allow photos to be taken during the training, select Yes. If you would like to opt-out, select No.
 10. Submit your form by selecting the current date.
 
 ## Field-by-Field Explanation
@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ "Invoice" if you would like to receive an invoice
 	+ "Waiver requested" if you would like to request a waiver
 * **Emergency Contact** (`emergency_contact`, text, optional): If you would like someone to contact in case of an emergency, please provide their name and phone number.
-* **Consent for Photos** (`consent_for_photos`, select_one, optional): Select "True" if you agree to allow photos to be taken during the training, and "False" if you would like to opt-out.
+* **Consent for Photos** (`consent_for_photos`, select_one, optional): Select Yes if you agree to allow photos to be taken during the training, and No if you would like to opt-out.
 * **Submission Date** (`submission_date`, date, required): This is the date and time when the form is submitted.
 
 Note: Please ensure that all required fields are completed accurately and completely to ensure a successful registration process.

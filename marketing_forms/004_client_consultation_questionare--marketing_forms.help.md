@@ -21,11 +21,11 @@ To complete this form, follow these steps:
 * **Business Website URL** (`website_url`, `text`, optional): If you have a website, enter the URL here.
 * **What are your current marketing challenges?** (`current_challenges`, `text`, required): Describe your current marketing challenges.
 * **-- Services Interested In --** (`section_services`, `note`, optional): Select all areas of marketing you are interested in. This field is a note, so you can enter as many or as few options as you like.
-* **Interested in Search Engine Optimization (SEO)?** (`seo_services`, `select_one`, optional): Select 'True' if you are interested in SEO, 'False' otherwise.
-* **Interested in Social Media Management?** (`social_media_mgmt`, `select_one`, optional): Select 'True' if you are interested in Social Media Management, 'False' otherwise.
-* **Interested in Content Marketing?** (`content_marketing`, `select_one`, optional): Select 'True' if you are interested in Content Marketing, 'False' otherwise.
-* **Interested in PPC Advertising?** (`ppc_advertising`, `select_one`, optional): Select 'True' if you are interested in PPC Advertising, 'False' otherwise.
-* **Interested in Email Marketing?** (`email_marketing`, `select_one`, optional): Select 'True' if you are interested in Email Marketing, 'False' otherwise.
+* **Interested in Search Engine Optimization (SEO)?** (`seo_services`, `select_one`, optional): Select Yes if you are interested in SEO, No otherwise.
+* **Interested in Social Media Management?** (`social_media_mgmt`, `select_one`, optional): Select Yes if you are interested in Social Media Management, No otherwise.
+* **Interested in Content Marketing?** (`content_marketing`, `select_one`, optional): Select Yes if you are interested in Content Marketing, No otherwise.
+* **Interested in PPC Advertising?** (`ppc_advertising`, `select_one`, optional): Select Yes if you are interested in PPC Advertising, No otherwise.
+* **Interested in Email Marketing?** (`email_marketing`, `select_one`, optional): Select Yes if you are interested in Email Marketing, No otherwise.
 * **Monthly Marketing Budget** (`monthly_budget`, `number`, optional): Enter your monthly marketing budget in USD.
 * **Please describe your target audience** (`target_audience`, `text`, optional): Describe your target audience.
 * **What metrics will define success for this project?** (`success_metrics`, `text`, optional): Define what metrics will measure the success of this project.

@@ -17,7 +17,7 @@ This survey is designed to help cafes understand their customers' preferences an
 *   **Main safety concerns**: Select all the safety concerns that you have about visiting the cafe. Options are Social distancing, Cleanliness, Mask policy, and Capacity limits.
 *   **Preferred services after reopening**: Choose the services you would prefer after the cafe reopens. Options are Dine in, Takeaway, and Delivery.
 *   **Preferred operating hours**: This field is for you to specify your preferred operating hours. You can enter your preferred hours, e.g., morning, afternoon, or evening.
-*   **Interest in menu changes**: Check if you would like to see new items introduced on the menu. Options are 'True' and 'False'.
+*   **Interest in menu changes**: Check if you would like to see new items introduced on the menu. Options are Yes and No.
 *   **Feedback on safety measures**: This is a field for you to provide detailed feedback and suggestions on how the cafe can improve their safety measures.
 *   **Would you like updates by email**: If you would like to receive updates from the cafe, please enter your email address.
 

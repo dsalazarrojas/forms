@@ -24,7 +24,7 @@ This form is designed to gather information on the dietary habits of urban areas
 	+ Walk
 * **How do you spend most of your free time?** (`5`, `text`, required): Please enter a brief description of how you usually spend your free time.
 * **Do you have access to clean drinking water?** (`6`, `select_multiple`, required): Please select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **How do you usually get your food?** (`7`, `select_multiple`, required): Please select all that apply:
 	+ Restaurant
@@ -32,27 +32,27 @@ This form is designed to gather information on the dietary habits of urban areas
 	+ Home cooking
 * **How much time do you spend cooking?** (`8`, `number`, required): Please enter the number of hours spent cooking per day.
 * **Do you have access to a refrigerator?** (`9`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **What is your income level?** (`10`, `select_multiple`, required): Please select all that apply:
 	+ Low
 	+ Medium
 	+ High
 * **Do you have a car?** (`11`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **How many hours do you have free time?** (`12`, `number`, required): Please enter the number of hours you have free time per day.
 * **Do you exercise regularly?** (`13`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **What is your age?** (`14`, `number`, required): Please enter your age.
 * **Do you work at home?** (`15`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **How many hours do you watch TV daily?** (`16`, `number`, required): Please enter the number of hours you watch TV per day.
 * **How many people live with you?** (`17`, `number`, required): Please enter the number of people living with you.
 * **Do you have a car?** (`18`, `select_one`, required): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 
 Please answer this form carefully and honestly, and let us know if you have any questions or need assistance.

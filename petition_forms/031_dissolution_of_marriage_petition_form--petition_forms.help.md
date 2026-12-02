@@ -54,42 +54,42 @@ To complete this form, please follow these steps:
 	+ Enter the amount of the divorce payout, if applicable.
 * **Child Support** (<name>: child_support, <type>: select_one, required: false)
 	+ Select whether child support is required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Property Division** (<name>: property_division, <type>: select_multiple, required: false)
 	+ Select whether property division is required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Debt Burden** (<name>: debt_burden, <type>: select_multiple, required: false)
 	+ Select whether debt burden is required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Financial Info** (<name>: financial_info, <type>: select_multiple, required: false)
 	+ Select whether financial information is required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Other Expenses** (<name>: other_expenses, <type>: select_multiple, required: false)
 	+ Select whether other expenses are required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Property Info** (<name>: property_info, <type>: select_multiple, required: false)
 	+ Select whether property information is required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Financial Assets** (<name>: financial_assets, <type>: select_multiple, required: false)
 	+ Select whether financial assets are required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Financial Liabilities** (<name>: financial_liabilities, <type>: select_multiple, required: false)
 	+ Select whether financial liabilities are required:
-		- True
+		- Yes
 		- False
 		- Unknown
 * **Signature** (<name>: signature, <type>: note, required: false)
@@ -109,7 +109,7 @@ To complete this form, please follow these steps:
 		- Both
 * **Form Comments** (<name>: form_comments, <type>: select_multiple, required: false)
 	+ Select whether there are any comments or additional information:
-		- True
+		- Yes
 		- False
 		- Unknown
 

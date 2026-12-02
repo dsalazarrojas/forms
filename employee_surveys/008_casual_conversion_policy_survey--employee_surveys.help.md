@@ -16,7 +16,7 @@ The Casual Conversion Policy Survey is designed to gather information and feedba
 	+ Fixed term
 	+ Permanent
 * **Awareness of conversion policy** (`awareness_of_policy`, select_one, required): Please indicate your level of awareness:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Unsure
 * **Clarity of eligibility criteria** (`clarity_of_criteria`, select_one, required): How clear were the conversion criteria to you?
@@ -30,10 +30,10 @@ The Casual Conversion Policy Survey is designed to gather information and feedba
 * **Barriers to conversion** (`barriers_to_conversion`, text, optional): If you faced any obstacles, please list them:
 * **Suggestions for improvement** (`suggestions_for_improvement`, text, optional): Share practical ideas to improve the process:
 * **Willing to discuss** (`willing_to_discuss`, select_one, optional): Are you willing to discuss further with an HR representative?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Submit anonymously** (`anonymous_submission`, select_one, optional): Select this option if you want to withhold your name:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Additional comments** (`additional_comments`, text, optional): Any further observations or comments:
 

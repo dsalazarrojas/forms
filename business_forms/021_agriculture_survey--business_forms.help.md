@@ -19,6 +19,6 @@ The Agriculture Survey form is designed to collect information from businesses i
 * **Use of technology** (5, select_multiple, Optional): Indicate which technologies you are currently using in your operations. This can be Mobile apps, Mechanization, Soil sensors, Irrigation systems, or other technologies.
 * **Number of employees** (6, number, Optional): Approximately how many full and part-time staff members your business has.
 * **Estimated annual turnover** (7, number, Optional): Your approximate total income for the year, in local currency.
-* **Willingness to participate** (8, select_one, Optional): Indicate your willingness to participate in trainings or pilots. This can be True, False, or Maybe.
+* **Willingness to participate** (8, select_one, Optional): Indicate your willingness to participate in trainings or pilots. This can be Yes, No, or Maybe.
 * **Preferred contact method** (9, select_one, Optional): Select the best way for us to contact you, whether by Email, Phone, or In-person.
 * **Additional comments** (10, text, Optional): Add any further information that you think would be helpful for us to know.

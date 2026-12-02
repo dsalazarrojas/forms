@@ -45,7 +45,7 @@ To complete this survey, simply fill out the form with your answers and feedback
 	+ Definitely yes
 	+ Probably yes
 	+ Not sure
-	+ False
+	+ No
 * **May we contact you for further feedback or case studies?* (select_one)**: Choose how you'd like to be contacted for further feedback or case studies.
 	+ Yes, my email is below
 	+ No, keep it anonymous

@@ -20,7 +20,7 @@ The Fitness Studio Social Post Consent Form is used to collect client-specific s
 
 ## Field-by-Field Explanation
 * **Client Name** (`client_name`, text, required): Enter the client's name as it appears in our records.
-* **Photo Consent** (`photo_consent`, select_one, optional): Check "True" to indicate you consent to the use of your photo in social media posts, or "False" if you do not.
+* **Photo Consent** (`photo_consent`, select_one, optional): Check Yes to indicate you consent to the use of your photo in social media posts, or No if you do not.
 * **Email** (`email`, email, required): Enter your email address for contact purposes.
 * **Phone** (`phone`, text, required): Enter your phone number for contact purposes.
 * **Social Media** (`social_media`, select_multiple, optional): Select the social media platforms where you agree to be posted.

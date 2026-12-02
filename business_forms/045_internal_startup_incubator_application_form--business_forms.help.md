@@ -51,10 +51,10 @@ This form is designed to gather information from startups applying to the intern
 	+ Networking
 	+ Marketing
 * **Have you had support from us before?** (select one):
-	+ True
+	+ Yes
 	+ False
 * **Follow-up Call** (select one):
-	+ True
+	+ Yes
 	+ False
 * **Next Steps** (text): Provide any additional information or next steps you'd like to discuss.
 * **Comments** (text): Add any additional comments or questions you have.

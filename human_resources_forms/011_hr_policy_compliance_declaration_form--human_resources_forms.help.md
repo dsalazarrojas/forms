@@ -14,7 +14,7 @@ To complete this form, follow the steps below:
 * **Signature Date** (`signature_date`, date, optional): Enter the date you sign this declaration.
 * **Employee Email** (`employee_email`, email, optional): Enter your employee email address.
 * **Employee Phone** (`employee_phone`, text, optional): Enter your employee phone number.
-* **I Agree** (`i_agree`, select_one, optional): Select 'True' if you understand and agree with the HR policies, 'False' if you do not, or 'maybe' if you're unsure.
+* **I Agree** (`i_agree`, select_one, optional): Select Yes if you understand and agree with the HR policies, No if you do not, or 'maybe' if you're unsure.
 * **Additional Comments** (`additional_comments`, note, optional): If you have any additional comments or concerns, please type them in this field.
 
 ## Tips

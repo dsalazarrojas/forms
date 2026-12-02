@@ -64,7 +64,7 @@ To fill out the form correctly, please follow these steps:
 	+ Building Conditions
 	+ All Topics
 * **Allow Follow-Up Contact About Your Feedback** (`follow_up_contact`, `select_one`, `required`): Decide whether you allow follow-up contact:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Only Email
 	+ Only Phone

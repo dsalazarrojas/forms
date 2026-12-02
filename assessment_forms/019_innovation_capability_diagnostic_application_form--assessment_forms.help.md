@@ -47,7 +47,7 @@ To complete this form, please follow these steps:
 * **Label**: contact_details_4
 * **Hint**: null
 * **Type**: select_one
-* **Options**: True, False
+* **Options**: Yes, No
 * **Purpose**: Please select whether you have a driver's license.
 
 * **Page 6: Contact Details (Page 6)**

@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 - **Purpose**: <label>Purpose</label> (text, optional): Describe the reason you need to access the institutional data.
 - **Duration**: <label>Duration</label> (number, optional): Select how long you would like to have access to the data. Please select from the following options:
   * [insert duration options, e.g., 1 week, 1 month, 6 months, 1 year]
-- **Consent**: <label>Consent</label> (select one, optional): Indicate whether you consent to the terms and conditions of data access. Please select 'True' or 'False' to indicate your consent.
+- **Consent**: <label>Consent</label> (select one, optional): Indicate whether you consent to the terms and conditions of data access. Please select Yes or No to indicate your consent.
 - **Additional Notes**: <label>Additional Notes</label> (text, optional): Add any additional information that might be helpful for your data access request.
 - **Assigned Tool**: <label>Assigned Tool</label> (text, optional): Select an assigned tool to access the data. This will be assigned to you after completing this form.
 

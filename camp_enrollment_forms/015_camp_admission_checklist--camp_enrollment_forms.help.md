@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 *   **Emergency Contact Phone** (`emergency_contact`, text, required): Enter the phone number of the emergency contact person.
 *   **Medical Conditions** (`medical_conditions`, text, optional): If the camper has any medical conditions or allergies, list them here.
 *   **Medications to be Administered** (`medications`, text, optional): If the camper is taking any medications, specify them and their dosage schedules.
-*   **Parent Guardian Consent Signed** (`consent_signed`, select_one, required): Confirm that consent has been signed for the camper's participation. Options: 'True' or 'False'.
+*   **Parent Guardian Consent Signed** (`consent_signed`, select_one, required): Confirm that consent has been signed for the camper's participation. Options: Yes or No.
 *   **Authorized Pickup Persons** (`pickup_authorized_persons`, text, required): List the names and relationships of any authorized persons for pickup.
 *   **Dietary Restrictions** (`dietary_restrictions`, text, optional): If the camper has any food restrictions or special diets, specify them here.
 *   **Special Needs or Accommodations** (`special_needs`, text, optional): If the camper requires any special support during the camp, note it here.

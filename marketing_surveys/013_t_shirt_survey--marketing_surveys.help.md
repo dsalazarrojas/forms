@@ -39,7 +39,7 @@ To complete this form, simply follow these steps:
 	+ This field is required: No
 * **Customer Interest**: This field is a note field where you can provide any additional information about your interests.
 * **Would you buy this t-shirt?**: This field is a select one field where you can answer yes or no to whether you would buy a T-Shirt based on the information provided.
-	+ Options: True, False
+	+ Options: Yes, No
 	+ This field is required: No
 * **Why no?**: This field is a text field where you can provide a brief explanation if you answered "no" to the previous question.
 * **Customer Comments**: This field is a text field where you can provide any comments or feedback about the T-Shirt survey.

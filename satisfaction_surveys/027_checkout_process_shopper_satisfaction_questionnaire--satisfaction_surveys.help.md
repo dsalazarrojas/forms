@@ -47,14 +47,14 @@ This form is designed to gather feedback from customers about their experience w
 	+ Poor
 	+ N/A
 * **Did you experience any technical errors?** (Select One, Required):
-	+ True
+	+ Yes
 	+ False
 * **Describe any errors or frustrations** (Text, Optional): If you experienced technical errors, describe them here.
 * **Any features missing from our checkout?** (Text, Optional): Share any additional comments or suggestions you may have.
 * **Likelihood to Recommend** (Number, Required): Rate how likely you are to recommend this shop to others based on your checkout experience (0-10 scale).
 * **Additional Comments** (Text, Optional): Share any additional comments or suggestions you may have.
 * **May we contact you for more details?** (Select One, Optional):
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

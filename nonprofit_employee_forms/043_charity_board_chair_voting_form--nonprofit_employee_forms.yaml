@@ -51,8 +51,8 @@ inputSchema:
       hint: are you voting by proxy for another member
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
       name: eligibility_confirmed
@@ -60,8 +60,8 @@ inputSchema:
       hint: confirm you meet voting eligibility requirements
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: comments

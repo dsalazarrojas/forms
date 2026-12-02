@@ -38,7 +38,7 @@ To complete this form, please follow these steps:
 * **List Current Medications and Dosages** (`medications_list`, text, optional): If you are taking medications, list them and their dosages here.
 * **Allergies** (`allergies`, select_one, required): Select "Yes" if you have any allergies, and select the type of allergy you have.
 * **Please describe your allergies** (`allergy_details`, text, optional): If you have allergies, describe them in detail.
-* **Surguries** (`surgeries`, select_one, optional): Answer "True" or "False" if you have had any surgeries.
+* **Surguries** (`surgeries`, select_one, optional): Answer Yes or No if you have had any surgeries.
 * **Please describe surgeries and dates** (`surgery_details`, text, optional): If you have had surgeries, describe them and include the date(s) you had them.
 * **Family Medical History** (`family_medical_history`, note, optional): Select the medical conditions that apply to your family history, and add any other conditions not listed.
 * **Do you have family history of medical conditions?** (`family_conditions`, select_multiple, optional): Select all that apply.

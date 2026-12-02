@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 * **Last Name** (`form_last_name`, text, optional): Enter the last name of the peer you are evaluating.
 * **Rating** (`form_rating`, number, optional): Rate the peer's performance or behavior using the provided scale. (Note: This field is intended to measure performance or behavior, but the specific scale is not defined in the provided YAML. It's assumed to be a standard 1-5 or 1-10 scale.)
 * **Comment** (`form_comment`, text, optional): Add any comments or suggestions for improvement.
-* **Recommend** (`form_recommend`, select_one, optional, 'True' or 'False'): Indicate if you would recommend the peer for a specific opportunity or role.
+* **Recommend** (`form_recommend`, select_one, optional, Yes or No): Indicate if you would recommend the peer for a specific opportunity or role.
 * **Email** (`form_email`, email, optional): Enter your email address for contact purposes.
 * **Phone** (`form_phone`, text, optional): Enter your phone number for contact purposes.
 * **Date** (`form_date`, date, optional): Select a date that's relevant to the evaluation.

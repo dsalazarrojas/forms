@@ -82,7 +82,7 @@ The Client Feedback Form is designed to gather feedback from clients about their
 * **Was the Problem Resolved? (18)** (`problem_resolution`, `select_one`, ): Select whether the problem was resolved.
 	+ Yes, Completely
 	+ Yes, Partially
-	+ False
+	+ No
 	+ Not Applicable
 * **How Likely Are You to Return? (19)** (`likely_to_return`, `select_one`, *): Select how likely you are to return to us.
 	+ Very Likely

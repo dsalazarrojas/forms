@@ -50,7 +50,7 @@ This form is designed to gather information about your preferences regarding con
 	+ Clinic
 	+ Brand website
 * **Willingsness to try new colors** (`willingness_to_try_new_colors`, `select_one`, required: true): Choose how willing you are to try new lens colors:
-	+ True
+	+ Yes
 	+ Maybe
 	+ False
 * **Price sensitivity** (`price_sensitivity`, `select_one`, required: false): Indicate how sensitive you are to price when choosing lenses:

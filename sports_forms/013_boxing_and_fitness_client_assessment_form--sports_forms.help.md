@@ -33,7 +33,7 @@ This form is a crucial part of the onboarding process at the gym, and it's essen
 	+ Expert (3+ years)
 * **Previous Injuries** (`injuries_history`, `text`, **optional**): List any prior injuries you've experienced.
 * **History of Head Injuries or Concussions** (`head_injury_history`, `select_one`, **required**): Please answer this question carefully:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Current Medications** (`medication_use`, `text`, **optional**): List any current prescriptions or supplements you're taking.

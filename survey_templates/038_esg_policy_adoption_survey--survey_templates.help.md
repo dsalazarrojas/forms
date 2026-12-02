@@ -15,7 +15,7 @@ This form is designed to collect data on the ESG policy adoption by an individua
 * **Company** (Page 1, Label: company): Enter your company name.
 * **Position** (Page 1, Label: position): Enter your job title or position within your company.
 * **Department** (Page 1, Label: department): Enter the department or team you belong to.
-* **ESG Policy** (Page 2, Label: esg_policy): This question has two options: "True" or "False". Please answer according to whether your company has implemented an ESG policy.
+* **ESG Policy** (Page 2, Label: esg_policy): This question has two options: Yes or No. Please answer according to whether your company has implemented an ESG policy.
 * **ESG Policy Details** (Page 2, Label: esg_policy_details): Provide any additional details about your company's ESG policy.
 * **Policy Adoption** (Page 3, Label: policy_adoption): Select the level of implementation of ESG policy within your company, which can be Not Implemented, Partially Implemented, or Fully Implemented.
 * **Feedback** (Page 3, Label: feedback): Enter any additional feedback or comments about your company's ESG policy implementation.

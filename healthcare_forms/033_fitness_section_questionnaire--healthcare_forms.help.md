@@ -13,7 +13,7 @@ To complete this form, please follow these steps:
 ## Field-by-Field Explanation
 
 * **Health Lifestyle** (`health_lifestyle`, text, optional): This field asks about your overall health lifestyle habits.
-* **Do you smoke** (`health_lifestyle`, select_one, optional): This question asks whether you smoke or not. If you do, please select "True" and provide the number of cigarettes you smoke per day.
+* **Do you smoke** (`health_lifestyle`, select_one, optional): This question asks whether you smoke or not. If you do, please select Yes and provide the number of cigarettes you smoke per day.
 * **Do you follow a particular diet** (`health_lifestyle`, select_multiple, optional): This question asks if you follow a specific diet. Select all the diets that apply to you.
 * **How many hours do you usually sleep per day** (`sleep_duration`, number, optional): This field asks about your sleep habits. Please enter the number of hours you usually sleep per day.
 * **How often do you exercise** (`exercise_frequency`, select_one, optional): This question asks about your physical activity level. Select the frequency that best applies to you.

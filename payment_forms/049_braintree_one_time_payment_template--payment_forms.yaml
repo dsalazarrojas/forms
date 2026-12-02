@@ -178,7 +178,7 @@ inputSchema:
       hint: Is billing address same as above
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No, different address
       required: false
     - id: 21
@@ -204,7 +204,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I authorize
-      - 'False'
+      - 'No'
       required: true
     - id: 24
       name: terms_accepted
@@ -240,8 +240,8 @@ inputSchema:
       hint: Receive promotional communications
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 28
       name: special_instructions

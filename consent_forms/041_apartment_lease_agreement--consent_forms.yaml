@@ -257,8 +257,8 @@ inputSchema:
       hint: Smoking policy
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Outside only
       required: true
     - id: 34
@@ -269,7 +269,7 @@ inputSchema:
       options:
       - Yes, with permission
       - Yes, without permission
-      - 'False'
+      - 'No'
       required: true
     - id: 35
       name: maintenance_section
@@ -342,7 +342,7 @@ inputSchema:
       options:
       - Yes, with penalty
       - Yes, without penalty
-      - 'False'
+      - 'No'
       - Case by case
       required: true
     - id: 45

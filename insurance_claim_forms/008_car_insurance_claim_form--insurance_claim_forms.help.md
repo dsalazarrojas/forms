@@ -55,6 +55,6 @@ The Car Insurance Claim Form is designed to collect information necessary for pr
 * **Description of vehicle damage** (`vehicle_damage`, text, *required*): Describe the damage to your vehicle.
 * **Estimated repair cost** (`estimated_repair_cost`, number, *optional*): Enter an estimated repair cost for your vehicle.
 * **Was another party involved?** (`other_party_involved`, select_one, *required*): Choose whether another party was involved in the accident:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure

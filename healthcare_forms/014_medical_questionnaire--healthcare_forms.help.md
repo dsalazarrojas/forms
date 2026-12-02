@@ -17,7 +17,7 @@ To complete the medical_questionnaire form, follow the steps below:
 * **Medical History** (`medical_history`, `text`, required: false): Please describe any significant medical events or conditions you have experienced in the past.
 
 ### Medical History (Page 2)
-* **Have you taken any medication in the last 24 hours?** (`medical_questionnaire_1`, `select_one`, required: false): Choose the option that best describes your current medication usage status. If you have taken any medication, select 'True'. Otherwise, select 'False'.
+* **Have you taken any medication in the last 24 hours?** (`medical_questionnaire_1`, `select_one`, required: false): Choose the option that best describes your current medication usage status. If you have taken any medication, select Yes. Otherwise, select No.
 * **Do you have any medical conditions?** (`medical_conditions`, `select_multiple`, required: false): Choose all medical conditions that apply to you, such as diabetes or allergies.
 * **Do you take any prescription medications?** (`prescription_medications`, `select_multiple`, required: false): Select all medications you are currently taking under prescription.
 * **Do you take any supplements?** (`supplements`, `select_multiple`, required: false): Choose all supplements you are currently taking.

@@ -12,7 +12,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **Audio Quality** (`audio_quality`, select_multiple, optional): Choose one or more of the options that best describe the audio quality of the recording. Select "Good", "Poor", or leave blank if not applicable.
-* **Time Synchronized** (`time_synchronized`, select_one, optional): Choose one of the options "True", "False", or "Not Applicable" based on whether the recording is synchronized in time.
+* **Time Synchronized** (`time_synchronized`, select_one, optional): Choose one of the options Yes, No, or "Not Applicable" based on whether the recording is synchronized in time.
 * **Sound Volume** (`sound_volume`, select_multiple, optional): Select one or more of the options that best describe the sound volume of the recording. Choose "High", "Medium", "Low", or "Not Applicable".
 * **Audio Clarity** (`audio_clarity`, select_multiple, optional): Choose one or more of the options that best describe the audio clarity of the recording. Select "Clear", "Distorted", or "Not Applicable".
 * **Background Noise** (`background_noise`, select_multiple, optional): Choose one or more of the options that best describe the background noise of the recording. Select "Low", "Medium", or "High".

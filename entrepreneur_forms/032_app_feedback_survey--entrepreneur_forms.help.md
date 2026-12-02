@@ -24,4 +24,4 @@ The purpose of this survey is to gather user feedback on your experience with ou
 * **What is the best feature of the app?** (`best_feature`, text, Required): Please enter the feature you think is the best about the app.
 * **What is the worst feature of the app?** (`worst_feature`, text, Optional): Please enter the feature you think is the worst about the app. (Note: This question is optional)
 * **Do you use any competitor apps?** (`competitor_apps`, text, Optional): If yes, please enter the names of the competitor apps you use.
-* **Would you be willing to participate in a brief user interview?** (`interview_willingness`, select_one, Required): Please select if you are willing to participate in a brief user interview. The options are True and False.
+* **Would you be willing to participate in a brief user interview?** (`interview_willingness`, select_one, Required): Please select if you are willing to participate in a brief user interview. The options are Yes and No.

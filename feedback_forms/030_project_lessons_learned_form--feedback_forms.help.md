@@ -56,11 +56,11 @@ To complete this form, follow these steps:
 	+ Team Member
 ### 16. Manager (project_leads_manager)
 • **Manager** (`project_leads_manager`, `select_one`, required/optional): Please select whether the project leads have a manager:
-	+ True
+	+ Yes
 	+ False
 ### 17. PMOS Manager (pmos_manager)
 • **PMOS Manager** (`pmos_manager`, `select_one`, required/optional): Please select whether PMOS has a manager:
-	+ True
+	+ Yes
 	+ False
 ### 18. Organisation (project_leads_organisation)
 • **Organisation** (`project_leads_organisation`, `text`, required/optional): Please provide the organisation of the project leads.

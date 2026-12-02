@@ -19,7 +19,7 @@ To complete this form, simply fill out each field according to the instructions 
 - **Wedding Party Count** (`wedding_party_count`, number, required/optional): This field asks you to enter the count of the wedding party.
 - **Wedding Party Type** (`wedding_party_type`, select_multiple, required/optional): This field asks you to select the type of wedding party (bride, groom, family, friends, other).
 - **Wedding Party Attendees** (`wedding_party_attendees`, select_multiple, required/optional): This field asks you to select whether the wedding party will attend the wedding.
-- **Wedding Party Special Services** (`wedding_party_special_services`, select_multiple, required/optional): This field asks you to select whether the wedding party will require any special services (True, False).
+- **Wedding Party Special Services** (`wedding_party_special_services`, select_multiple, required/optional): This field asks you to select whether the wedding party will require any special services (Yes, No).
 - **Wedding Services** (`wedding_services`, select_multiple, required/optional): This field asks you to select the services required for the wedding (flowers, music, transportation, photography).
 - **Ceremony Details** (`ceremony_details`, text, required/optional): This field is for any additional details about the ceremony.
 - **Reception Details** (`reception_details`, text, required/optional): This field is for any additional details about the reception.

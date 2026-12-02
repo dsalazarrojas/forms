@@ -22,7 +22,7 @@ This form is used to record the terms of an arbitration agreement between two pa
 *   **Waiver of Appeal Rights** (`appeal_waiver`, select_one, required): Select "True" to waive your right to appeal the arbitration decision.
 *   **Date of Release** (`release_date`, date, required): This field is for the date on which you are releasing your rights to participate in arbitration.
 *   **Witness Name (if applicable)** (`witness_signature_name`, text, optional): If a witness is present, this field is for their name.
-*   **Legal Counsel Attestation** (`legal_counsel_attestation`, select_one, optional): Select "True" if a legal counsel has reviewed this release; otherwise, select "False" or "Not Applicable".
+*   **Legal Counsel Attestation** (`legal_counsel_attestation`, select_one, optional): Select Yes if a legal counsel has reviewed this release; otherwise, select No or "Not Applicable".
 
 ## Tips
 

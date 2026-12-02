@@ -51,11 +51,11 @@ This form is designed to gather data from potential participants for an academic
 		+ Weekends
 * **Have you participated in a research study before?** (`previous_participation`, `select_one`, required):
 	+ Select whether you have previous experience as a participant:
-		+ True
+		+ Yes
 		+ False
 * **How did you hear about this study?** (`discovery_source`, `text`, optional):
 	+ Enter a brief description of how you found out about this study.
 * **Do you consent to being contacted for future studies?** (`consent_to_contact`, `select_one`, required):
 	+ Select whether you consent to be contacted for future studies:
-		+ True
+		+ Yes
 		+ False

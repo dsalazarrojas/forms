@@ -18,7 +18,7 @@ This form is designed to gather information from patients on their demographics,
   * Student
   * Other (Please specify in the field below)
 - **I declare my interest and intent to receive the COVID-19 vaccine**: Please select one of the options to express your interest in receiving the vaccine.
-  * True
+  * Yes
   * I am interested
   * False (if you are undecided)
 - **Previous Vaccine Dose Status**: Please select your previous vaccine dose status.
@@ -33,11 +33,11 @@ This form is designed to gather information from patients on their demographics,
   * Essential Worker
   * None
 - **I certify that the information provided in this declaration is true**: Please select the truth status of your declaration.
-  * True
+  * Yes
   * I certify
 - **Date of Declaration**: Enter the date on which you are filling out this form.
 - **I agree to my data being processed for vaccination scheduling**: Please select your agreement status.
-  * True
+  * Yes
   * I agree
 - **Electronic Signature (Type Full Name)**: A required field where you enter your full name as it appears on your identification documents for signature purposes.
 

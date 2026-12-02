@@ -25,7 +25,7 @@ This form is used to collect feedback from the community on the "Community Healt
 	+ 35 to 54
 	+ 55 and over
 * **Have you attended the program** (`attended_program`, select_one, required): Select "True" if you have participated in the program:
-	+ True
+	+ Yes
 	+ False
 * **Overall satisfaction level** (`satisfaction_level`, select_one, required): Rate your experience:
 	+ Very satisfied
@@ -36,10 +36,10 @@ This form is used to collect feedback from the community on the "Community Healt
 * **Most helpful component** (`most_helpful_component`, text, optional): This is where you can share which part of the program was most helpful to you. Write as much or as little as you like.
 * **Suggested improvements** (`suggested_improvements`, text, optional): Share any ideas you have for improving the program. This is an opportunity to provide detailed feedback.
 * **Would you recommend this program** (`recommend_to_others`, select_one, required): Let us know if you would recommend the program:
-	+ True
+	+ Yes
 	+ False
 * **Additional comments** (`additional_comments`, text, optional): Use this field to provide any other thoughts or comments on the program.
 * **Contact for follow up** (`contact_for_follow_up`, email, optional): If you'd like to be contacted for further discussion, provide your email address here.
 * **Consent to share feedback anonymously** (`consent_to_share`, select_one, required): Agree to share your responses anonymously for reporting purposes:
-	+ True
+	+ Yes
 	+ False

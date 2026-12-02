@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 
 ### 5. Communication
 * **Send Email** (select one, optional): Choose whether to send an email to the customer.
-  - 'True'
+  - Yes
   - 'False'
 * **Sent Email** (select one, optional): If sending an email, indicate if it was sent or not.
   - 'Sent'

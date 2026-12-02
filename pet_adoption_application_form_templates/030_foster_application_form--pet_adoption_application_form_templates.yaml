@@ -82,8 +82,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: medical_condition
@@ -93,7 +93,7 @@ inputSchema:
       type: select_one
       options:
       - None
-      - 'True'
+      - 'Yes'
       required: true
     - id: 11
       name: medication
@@ -101,8 +101,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 12
       name: emergency_contact
@@ -124,8 +124,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 15
       name: pet_return_reason
@@ -140,8 +140,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 17
       name: veterinary_clinic
@@ -176,6 +176,6 @@ inputSchema:
       hint: null
       type: radio
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

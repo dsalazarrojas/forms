@@ -15,7 +15,7 @@ This form is designed to collect information about your fitness and health habit
 	+ Fair
 	+ Bad
 * **Physical Education Participation** (`physical_education_participation`, select_multiple, optional): Indicate how often you participate in physical education:
-	+ True
+	+ Yes
 	+ False
 	+ Rarely
 	+ Never
@@ -31,7 +31,7 @@ This form is designed to collect information about your fitness and health habit
 	+ Fair
 	+ Bad
 * **Physical Education Classes** (`physical_education_classes`, select_multiple, optional): Indicate how often you attend physical education classes:
-	+ True
+	+ Yes
 	+ False
 	+ Rarely
 	+ Never

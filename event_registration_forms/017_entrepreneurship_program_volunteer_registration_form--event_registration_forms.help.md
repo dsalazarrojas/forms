@@ -26,4 +26,4 @@ To complete this form, follow these steps:
 - **email** (`7`, `email`, required): Enter your email address to contact you.
 - **contact_phone** (`8`, `text`, optional): Enter your phone number for us to contact you.
 - **note** (`9`, `note`, optional): Provide any additional information about yourself.
-- **confirmation** (`10`, `select_multiple`, optional): Confirm that you are willing to participate in the program by selecting 'True'.
+- **confirmation** (`10`, `select_multiple`, optional): Confirm that you are willing to participate in the program by selecting Yes.

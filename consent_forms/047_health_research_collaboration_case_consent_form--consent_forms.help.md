@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 * **Contact Number** (`id: 3`, text, optional): Enter your 10-digit mobile number for additional contact.
 * **Research Institution** (`id: 4`, text, required): Specify the institution associated with your research project.
 * **Research Project** (`id: 5`, select_one, optional): Indicate if your research project is related to health research (Yes/No).
-* **Consent Status** (`id: 6`, select_one, optional): Select your consent status, which can be True, False, or Refused.
+* **Consent Status** (`id: 6`, select_one, optional): Select your consent status, which can be Yes, No, or Refused.
 
 ## Tips
 - Please ensure that you provide accurate and up-to-date information in the form.

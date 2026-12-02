@@ -24,7 +24,7 @@ To complete this form, please follow these steps:
     *   Option 4
     *   Option 5
 *   **Would you like to see more designs?** (Select Multiple): This question is asking if you would like to see more designs for our planters. Please select all that apply:
-    *   True
+    *   Yes
     *   False
     *   Maybe
 *   **Do you like any of these options?** (Select One): This question is asking if you have any preferences among the provided options. Please select one:
@@ -55,7 +55,7 @@ To complete this form, please follow these steps:
     *   Evening
 *   **Do you have any other feedback?** (Text): This question is asking for any additional feedback or comments.
 *   **Do you want to take the survey again?** (Select One): This question is asking if you want to take the survey again in the future. Please select:
-    *   True
+    *   Yes
     *   False
 *   **What time do you call?** (Time): This question is asking for the time you usually call us. Please use the 24-hour format HH:MM.
 *   **Email** (Email): This question is asking for your email address so we can contact you.
@@ -64,14 +64,14 @@ To complete this form, please follow these steps:
     *   Afternoon
     *   Evening
 *   **Do you have any more time?** (Select Multiple): This question is asking if you have any more time for us. Please select all that apply:
-    *   True
+    *   Yes
     *   False
 *   **Time** (Time): This question is asking for the time you usually spend on our website. Please use the 24-hour format HH:MM.
 *   **Do you like our store hours?** (Select One): This question is asking if you like our store hours. Please select:
-    *   True
+    *   Yes
     *   False
 *   **Do you have a preferred time?** (Select One): This question is asking if you have a preferred time to visit us. Please select:
-    *   True
+    *   Yes
     *   False
 
 ## Tips

@@ -19,7 +19,7 @@ This form is designed to collect feedback and evaluation of food products from c
 * **Price** (Number): Enter the actual price you paid for the product.
 * **Nutrition** (Select One): Choose the option that best describes the product's nutritional content (e.g., Low, High, Balanced).
 * **Overall Satisfaction** (Number): Choose the number that best represents your overall satisfaction with the product (e.g., 1-10).
-* **Product Recommendation** (Select Multiple): Choose all the options that apply to whether you would recommend the product (e.g., True, False, Maybe).
+* **Product Recommendation** (Select Multiple): Choose all the options that apply to whether you would recommend the product (e.g., Yes, No, Maybe).
 * **Rating** (Number): Enter a number that represents your rating of the product (e.g., 1-10).
 * **Additional Comments** (Note): Enter any additional comments or suggestions you have for the product.
 * **Email** (Email): Enter your email address for follow-up or further communication.
@@ -28,8 +28,8 @@ This form is designed to collect feedback and evaluation of food products from c
 * **Age** (Number): Enter your age for demographic analysis (optional but recommended for research purposes).
 * **Gender** (Select One): Choose the option that best describes your gender.
 * **Location** (Text): Enter your location for geographic analysis (optional but recommended for research purposes).
-* **Product Purchased** (Select Multiple): Choose all the options that apply to whether you purchased the product (e.g., True, False).
-* **Product Wanted** (Select One): Choose the option that best describes why you purchased the product (e.g., True, False).
+* **Product Purchased** (Select Multiple): Choose all the options that apply to whether you purchased the product (e.g., Yes, No).
+* **Product Wanted** (Select One): Choose the option that best describes why you purchased the product (e.g., Yes, No).
 * **Purchased From** (Select One): Choose the option that best describes where you purchased the product (e.g., Online, Store, Other).
 * **Purchase Date** (Date): Enter the date you purchased the product.
 * **Purchase Time** (Time): Enter the time you purchased the product.

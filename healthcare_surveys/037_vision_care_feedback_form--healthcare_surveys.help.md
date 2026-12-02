@@ -11,7 +11,7 @@ The Vision Care Feedback Form is a tool used to collect patient feedback and sug
 * **What was the reason for your visit?** (`question_1`, `text`, optional): This question allows us to understand the purpose of your visit.
 * **How would you rate your overall satisfaction with your visit?** (`question_2`, `select_one`, optional): Rate your satisfaction with this question, choosing from the options: Excellent, Good, Neutral, Fair, Poor.
 * **What could we do better?** (`question_3`, `text`, optional): Share your thoughts on how we could improve our services.
-* **Were your expectations met?** (`question_4`, `select_multiple`, optional): Answer 'True' or 'False' to indicate whether your expectations were met.
+* **Were your expectations met?** (`question_4`, `select_multiple`, optional): Answer Yes or No to indicate whether your expectations were met.
 * **How likely are you to recommend this clinic?** (`question_5`, `select_one`, optional): Choose from the options: Extremely likely, Likely, Not likely, Not likely at all.
 * **How can we contact you for follow-up?** (`question_6`, `text`, optional): Enter your email address or phone number so we can reach out to you.
 * **How would you rate the staff's professionalism?** (`question_7`, `select_one`, optional): Rate the staff from Excellent to Poor.
@@ -22,7 +22,7 @@ The Vision Care Feedback Form is a tool used to collect patient feedback and sug
 * **Phone number?** (`question_12`, `text`, optional): Enter your phone number for follow-up contact.
 * **How long did you wait in the waiting area?** (`question_13`, `number`, optional): Enter the number of minutes you waited in the waiting area.
 * **How long did you wait in the exam room?** (`question_14`, `number`, optional): Enter the number of minutes you waited in the exam room.
-* **Were you given a treatment plan?** (`question_15`, `select_multiple`, optional): Answer 'True' or 'False' to indicate whether you were given a treatment plan.
+* **Were you given a treatment plan?** (`question_15`, `select_multiple`, optional): Answer Yes or No to indicate whether you were given a treatment plan.
 * **Was the doctor friendly?** (`question_16`, `select_one`, optional): Rate the doctor from Extremely friendly to Not friendly at all.
 * **Was the nurse friendly?** (`question_17`, `select_one`, optional): Rate the nurse from Extremely friendly to Not friendly at all.
 * **Was the clinic clean?** (`question_18`, `select_one`, optional): Rate the clinic from Extremely clean to Extremely dirty.
@@ -30,5 +30,5 @@ The Vision Care Feedback Form is a tool used to collect patient feedback and sug
 * **How long did you stay in the clinic?** (`question_20`, `number`, optional): Enter the number of minutes you stayed in the clinic.
 * **Was the parking easy to access?** (`question_21`, `select_one`, optional): Rate the parking access from Extremely easy to Extremely difficult.
 * **Was the parking lot clean?** (`question_22`, `select_one`, optional): Rate the parking lot from Extremely clean to Extremely dirty.
-* **Were you provided with a copy of your records?** (`question_23`, `select_one`, optional): Answer 'True' or 'False' to indicate whether you were given a copy of your records.
+* **Were you provided with a copy of your records?** (`question_23`, `select_one`, optional): Answer Yes or No to indicate whether you were given a copy of your records.
 * **Any other comments?** (`question_25`, `text`, optional): Share any additional comments or suggestions you have.</thinking>

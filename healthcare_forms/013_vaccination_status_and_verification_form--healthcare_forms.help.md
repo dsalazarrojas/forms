@@ -35,4 +35,4 @@ To complete this form, follow these steps:
 *   **comments** (`user_input_comments`, note): Provide any additional information about the vaccination or verification process.
 *   **email** (`user_input_email`, email): Enter the email address of the individual.
 *   **phone** (`user_input_phone`, text): Enter the phone number of the individual.
-*   **has_taken_additional_vaccination** (`user_input_repeated_vaccination`, select_one): Indicates if the individual has taken additional vaccinations. Choose one of the options: "True", "False", or "Unknown".
+*   **has_taken_additional_vaccination** (`user_input_repeated_vaccination`, select_one): Indicates if the individual has taken additional vaccinations. Choose one of the options: Yes, No, or "Unknown".

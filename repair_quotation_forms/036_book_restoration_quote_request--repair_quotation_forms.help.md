@@ -34,7 +34,7 @@ To complete this form, follow the steps below:
 * **Desired Completion Date** (Optional, Date): Enter the date you'd like the work completed.
 * **Estimated Budget Range** (Optional, Select One): Select your expected budget range (Under $100, $100-$250, $250-$500, $500-$1000, Over $1000, No Budget Limit).
 * **Restoration Goals** (Required, Select Multiple): Select the restoration goals you have (Stabilize Condition, Improve Appearance, Make Readable, Preserve for Display, Increase Value, Full Restoration).
-* **Has This Book Been Restored Before** (Optional, Select One): Select if this book has been restored before (True, False, Not Sure).
+* **Has This Book Been Restored Before** (Optional, Select One): Select if this book has been restored before (Yes, No, Not Sure).
 * **Previous Restoration Notes** (Optional, Text): Describe any previous restoration work done on the book.
 * **How Did You Hear About Us** (Optional, Select One): Select how you found our services (Search Engine, Social Media, Referral, Library Recommendation, Website, Other).
 * **Additional Comments** (Optional, Text): Any other information you'd like to share with us.

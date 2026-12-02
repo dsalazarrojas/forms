@@ -20,7 +20,7 @@ The Case Assignment Meeting Registration form is used to gather participant info
 * **Mode of Participation** (required): Select the mode of participation that suits you best (In-person, Virtual (Zoom or Teams), or Hybrid).
 * **Current Active Case Load** (required): Enter the number of active cases you are currently assigned to.
 * **Areas of Expertise** (required): Select all areas of expertise that apply to your work (Legal, Medical, Finance, Social Work, Technical, Admin).
-* **Are you available to take on new cases?** (required): Select one of the options: True, Limited, or False.
+* **Are you available to take on new cases?** (required): Select one of the options: Yes, Limited, or No.
 * **Preparatory Questions** (optional): Please use this section to ask any questions you may have about the meeting or the cases.
 * **Specific Types of Cases you are interested in** (optional): List any specific case types you are interested in.
 * **Do you need access to specific case files before the meeting?** (required): Select Yes or No.

@@ -84,7 +84,7 @@ To complete this form, follow these steps:
 * **Overall Safety Compliance** (`overall_compliance`, select_one, required): Confirm the final safety compliance status.
 	+ Options: Fully Compliant, Substantially Compliant, Partially Compliant, Non-Compliant
 * **Follow-Up Required** (`follow_up_required`, select_one, required): Confirm if a follow-up is needed.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Follow-Up Date** (`follow_up_date`, date, optional): Enter the scheduled date for follow-up verification.
 * **Verifier Signature** (`verifier_signature`, text, required): Enter the signature of the verifier.
 * **Safety Manager Signature** (`safety_manager_signature`, text, required): Enter the signature of the safety manager.

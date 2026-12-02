@@ -16,10 +16,10 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 	+ Management
 	+ Support
 * **Have you completed the security quiz in the last 6 months?** (`quiz_completed`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Password Manager** (`password_manager`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Password Manager Tool** (`password_manager_tool`, select_multiple, optional):
 	+ LastPass
@@ -27,10 +27,10 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 	+ KeePass
 	+ Dashlane
 * **Do you use Last 2FA?** (`last_2fa`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you rotate your passwords?** (`password_rotation`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **How often do you rotate your passwords?** (`password_rotation_frequency`, select_one, optional):
 	+ Daily
@@ -40,19 +40,19 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 * **What is the average length of your password?** (`password_length`, number, optional):
 	+ (please enter a number)
 * **Have you received phishing training?** (`phishing_training`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Have you ever fallen victim to phishing attacks?** (`phishing_attacks`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Have you received security training?** (`security_training`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Have you attended a security conference?** (`security_conference`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you have a security buddy?** (`security_buddy`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Security Buddy Name** (`security_buddy_name`, text, optional): (only if you have a security buddy)
 * **When was last your password updated?** (`last_password_update`, date, optional):
@@ -60,7 +60,7 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 * **How strong is your password?** (`password_strength`, number, optional):
 	+ (please enter a number between 1-10)
 * **How often is your password expire?** (`password_expiration`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **How often is your password expire?** (`password_expiration_frequency`, select_one, optional):
 	+ Daily
@@ -70,10 +70,10 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 * **When was your password manager last updated?** (`password_manager_last_updated`, date, optional):
 	+ (please enter a date in the format MM/DD/YYYY)
 * **Last Password Changed?** (`password_last_change`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you follow the security policy of our company?** (`security_policy`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Password Manager Password** (`password_manager_password`, select_multiple, optional):
 	+ LastPass
@@ -81,7 +81,7 @@ This form is a quiz to assess your cyber security practices as an employee. Plea
 	+ KeePass
 	+ Dashlane
 * **Two Factor Authentication?** (`two_factor_authentication`, select_one, optional):
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **How many security questions do you have?** (`security_questions`, select_one, optional):
 	+ 1

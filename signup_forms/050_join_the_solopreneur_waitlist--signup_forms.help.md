@@ -22,11 +22,11 @@ The "join_the_solopreneur_waitlist" form is designed for users to join the Solop
 
 ### Page 2: 
 * **Manage data collection for**: Confirm your understanding and consent for data collection for your business. This field is required and will determine how we collect and use information about your business. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Payment terms**: Confirm your understanding and agreement with the payment terms. This field is required and will help us ensure clear communication and expectations. Options include:
 	+ I understand and agree
-	+ 'False'
+	+ No
 * **Payment terms**: Enter any additional comments or questions about the payment terms. This field is not required, but it is recommended to ensure clarity and understanding.
 * **IBAN**: Enter your International Bank Account Number for receiving payments. This field is not required, but it is recommended for smoother payment processing.
 * **Account**: Enter your account details for receiving payments. This field is not required, but it is recommended for faster payment processing.

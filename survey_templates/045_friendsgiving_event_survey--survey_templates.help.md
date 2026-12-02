@@ -12,9 +12,9 @@ To complete this form, simply select the relevant options for each question and 
 * **Comments** (`form_3`, `text`, required: false): Share any additional comments or thoughts you have about the event. This is a free-text field where you can write as much or as little as you'd like.
 * **What did you enjoy most about the event?** (`form_4`, `text`, required: false): Describe what you enjoyed most about the event.
 * **What did you enjoy least about the event?** (`form_5`, `text`, required: false): Describe what you enjoyed least about the event.
-* **Would you attend the same event again?** (`form_6`, `select_one`, required: false): Choose one of the following options: True, False, or Undecided.
+* **Would you attend the same event again?** (`form_6`, `select_one`, required: false): Choose one of the following options: Yes, No, or Undecided.
 * **How likely are you to recommend this event?** (`form_7`, `select_one`, required: false): Choose one of the following options: Very Likely, Somewhat Likely, Not Likely.
-* **Will you attend next year's Friendsgiving Event?** (`form_8`, `select_one`, required: false): Choose one of the following options: True, False, or Undecided.
+* **Will you attend next year's Friendsgiving Event?** (`form_8`, `select_one`, required: false): Choose one of the following options: Yes, No, or Undecided.
 
 ## Tips
 - Make sure to answer all the questions to help us understand your thoughts and opinions about the event.

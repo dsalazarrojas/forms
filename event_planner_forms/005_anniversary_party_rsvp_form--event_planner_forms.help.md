@@ -35,7 +35,7 @@ This form is designed to help us know who will be attending and their preference
 * **Meal Preference** (id: 10, select_one, optional): Select your preferred entree.
 * **Beverage Preference** (id: 11, select_one, optional): Select what you would like to drink.
 * **Song Requests** (id: 12, text, optional): Let us know any songs you would like to hear during the celebration.
-* **Transportation Assistance Needed** (id: 13, select_one, optional): If you need help with transportation, select "True".
+* **Transportation Assistance Needed** (id: 13, select_one, optional): If you need help with transportation, select Yes.
 * **Accessibility Requirements** (id: 14, text, optional): Provide any special needs you may have.
 * **Gift Status** (id: 15, select_one, optional): Let us know if you have already sent a gift or plan to send one.
 * **Memory to Share** (id: 16, select_one, optional): Select whether you would like to share a memory during the celebration.

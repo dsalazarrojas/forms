@@ -39,7 +39,7 @@ This survey is designed to collect feedback from students who have taken an acry
   - Required: false
 - **Would you take an advanced course? (9)**: Indicate your interest in taking an advanced course:
   - Type: select_one
-  - Options: 'True', 'False', Maybe
+  - Options: Yes, No, Maybe
   - Required: true
 - **Practice Note (10)**: Add any additional comments or suggestions:
   - Type: note

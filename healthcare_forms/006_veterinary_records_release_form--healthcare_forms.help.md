@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 
 * **pet_owner** (`pet_owner`, Text, Optional): Enter the name and contact information for the pet owner.
 * **veterinary_practice** (`veterinary_practice`, Text, Optional): Enter the name of the veterinary practice that currently holds the medical records for the pet.
-* **transfer_authorization** (`transfer_authorization`, Select, Optional): Select "True" if the transfer of medical records is authorized.
+* **transfer_authorization** (`transfer_authorization`, Select, Optional): Select Yes if the transfer of medical records is authorized.
 * **transfer_date** (`transfer_date`, Date, Optional): Enter the date of the transfer of medical records.
 * **transfer_time** (`transfer_time`, Time, Optional): Enter the time of the transfer of medical records.
 * **medical_records** (`medical_records`, Select Multiple, Optional): Indicate which medical records are being transferred (All, Some, or None).

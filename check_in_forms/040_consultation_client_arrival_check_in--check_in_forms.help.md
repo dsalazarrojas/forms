@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 * **Arrival time** (`arrival_time`, time, optional): This field is for recording the actual arrival time of the client, if different from the scheduled appointment time.
 * **Service requested** (`service_requested`, text, optional): This field is for a brief description of the consultation service being provided.
 * **Check in staff** (`check_in_staff`, text, optional): This field is for recording the name of the staff member handling the check-in.
-* **Waivers signed** (`waivers_signed`, select_one, optional): This field is for confirming whether waivers were signed during the check-in process. Please select "True" to indicate that waivers were signed and "False" otherwise.
+* **Waivers signed** (`waivers_signed`, select_one, optional): This field is for confirming whether waivers were signed during the check-in process. Please select Yes to indicate that waivers were signed and No otherwise.
 
 ## Tips
 * Ensure that the client's name is spelled correctly.

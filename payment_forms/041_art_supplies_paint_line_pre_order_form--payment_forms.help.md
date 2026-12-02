@@ -107,7 +107,7 @@ To complete this form, follow these steps:
   * (id: 26, <text>): Enter any special instructions or notes.
 * **Terms Accepted**
   * (id: 27, <select_one>): Confirm that you've read and agreed to the terms and conditions:
-    + True
+    + Yes
     + False
 
 ## Tips

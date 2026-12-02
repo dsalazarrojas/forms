@@ -37,5 +37,5 @@ The Care Facility Evaluation Form is designed to provide a structured evaluation
 	+ Poor
 * **Recommendations** (`Recommendations`, `text`, optional): Provide any necessary follow-up or improvements.
 * **Follow up required** (`Follow up required`, `select_one`, required): Flag for follow-up inspection:
-	+ True
+	+ Yes
 	+ False

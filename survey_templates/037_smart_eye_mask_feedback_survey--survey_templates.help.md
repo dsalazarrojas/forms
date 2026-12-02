@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **How does the mask fit?** (`mask_size_fits`, `select_multiple`, **optional**): Choose multiple options that describe the fit (Too small, Just right, Too large, Too tight).
 * **How difficult is the breathing?** (`breathing_difficulty`, `select_one`, **optional**): Choose an option that describes your difficulty with breathing (Very difficult, Somewhat difficult, Neutral, Easy, Very easy).
 * **How does the mask fit your face shape?** (`face_shape_difficulty`, `select_one`, **optional**): Choose an option that describes how well the mask fits your face shape (Very difficult, Somewhat difficult, Neutral, Easy, Very easy).
-* **Would you recommend this mask?** (`overall_recommendation`, `select_one`, **optional**): Choose an option that describes your recommendation (True, False, Undecided).
+* **Would you recommend this mask?** (`overall_recommendation`, `select_one`, **optional**): Choose an option that describes your recommendation (Yes, No, Undecided).
 * **Do you have any suggestions for improvement?** (`improvement_suggestions`, `note`, **optional**): Provide any suggestions you have for improving the mask.
 * **Do you have any comments?** (`comments`, `note`, **optional**): Provide any comments or feedback you have about the mask.
 * **How did you hear about this mask?** (`how_did_you_hear`, `select_multiple`, **optional**): Choose multiple options that describe how you heard about the mask (Social Media, Ad, Online search, Friend/family, Other).
@@ -34,6 +34,6 @@ To complete this form, follow these steps:
 * **How satisfied are you with the service?** (`satisfaction_with_service`, `number`, **optional**): Rate your satisfaction with the service, on a scale from 1 to 10.
 * **How satisfied are you with the product?** (`satisfaction_with_product`, `number`, **optional**): Rate your satisfaction with the product, on a scale from 1 to 10.
 * **How much overall value do you get from this mask?** (`overall_value`, `number`, **optional**): Rate the overall value you get from the mask, on a scale from 1 to 10.
-* **Would you recommend this mask?** (`would_you_recommend`, `select_one`, **optional**): Choose an option that describes your recommendation (True, False, Undecided).
+* **Would you recommend this mask?** (`would_you_recommend`, `select_one`, **optional**): Choose an option that describes your recommendation (Yes, No, Undecided).
 * **Why didn't you recommend this mask?** (`why_didnt_recommend`, `note`, **optional**): Provide any reasons why you didn't recommend the mask.
 * **Do you have any additional comments?** (`additional_comments`, `note`, **optional**): Provide any additional comments or feedback you have about the mask.

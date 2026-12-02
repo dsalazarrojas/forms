@@ -17,7 +17,7 @@ To complete this form, simply fill out each field with the requested information
   - Workplace injury
   - Other (please specify)
 - **Other Compliance Issue** (`compliance_issue_other`, text, required/optional): If you selected "Other" as the compliance issue type, describe the issue in the space provided.
-- **Did the participant attend the compliance talk?** (`participant_attended`, select one, required/optional): If you were present during the toolbox talk, choose "True". If you were not present, choose "False".
+- **Did the participant attend the compliance talk?** (`participant_attended`, select one, required/optional): If you were present during the toolbox talk, choose Yes. If you were not present, choose No.
 - **Comments** (`comments`, text, required/optional): Provide any additional comments or feedback you have about the toolbox talk.
 - **Supervisor's Signature** (`supervisor_signature`, text, required/optional): The supervisor's signature is required to validate your submission.
 - **Participant's Signature** (`participant_signature`, text, required/optional): Your signature is required to confirm that you have provided accurate and honest information.

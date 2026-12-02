@@ -21,11 +21,11 @@ To complete this form, follow these steps:
 * **Symptoms**: 
   * **Symptoms** (`symptoms`, select_multiple, optional): Select all the symptoms you are experiencing, such as Fever, Cough, Sore Throat, etc.
 * **Travel History**: 
-  * **Travel History** (`travel_history`, select_one, optional): If you have traveled recently, select "True".
+  * **Travel History** (`travel_history`, select_one, optional): If you have traveled recently, select Yes.
 * **Exposure History**: 
-  * **Exposure History** (`exposure_history`, select_one, optional): If you have had close contact with someone who has been exposed to COVID-19, select "True".
+  * **Exposure History** (`exposure_history`, select_one, optional): If you have had close contact with someone who has been exposed to COVID-19, select Yes.
 * **Contact History**: 
-  * **Contact History** (`contact_history`, select_one, optional): If you have had close contact with someone who has been exposed to COVID-19, select "True".
+  * **Contact History** (`contact_history`, select_one, optional): If you have had close contact with someone who has been exposed to COVID-19, select Yes.
 * **Symptoms Duration**: 
   * **Symptoms Duration** (`symptoms_duration`, select_one, optional): Select the duration of your symptoms from the options provided, such as Less than 24 hours, 24 to 48 hours, etc.
 * **Symptoms Onset**: 

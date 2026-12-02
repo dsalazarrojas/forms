@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 * **Sample Request Time** (`sample_request_time`, `time`, required: false): Enter the desired time for the sample collection.
 * **Sample Color** (`color_request`, `select_multiple`, required: false): Select all the colors that you are interested in (Light Brown, Dark Brown, Pastel Pink, Neon Pink, Red, Blue, Green, and Purple).
 * **Number of Samples** (`number_of_samples`, `number`, required: false): Enter the number of samples you need.
-* **Follow-up Request** (`follow_up_request`, `select_one`, required: false): Check the option that best describes your follow-up request (True, False, Maybe Later).
+* **Follow-up Request** (`follow_up_request`, `select_one`, required: false): Check the option that best describes your follow-up request (Yes, No, Maybe Later).
 * **Notes** (`notes`, `note`, required: false): Leave a note if you have any additional comments or requests.
 
 ## Tips

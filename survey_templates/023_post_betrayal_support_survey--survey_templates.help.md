@@ -29,7 +29,7 @@ To complete the form, follow these steps:
 
 * **Currently seeing a therapist or counselor?**
   - This question is to gather information about your current involvement with counseling. Select one option that best describes your situation.
-  - Options: True, False, Undecided
+  - Options: Yes, No, Undecided
   - Required: No
 
 * **How often would you like to meet with a counselor?**
@@ -38,7 +38,7 @@ To complete the form, follow these steps:
 
 * **Currently seeing a coach or mentor?**
   - This question is to understand your current involvement with coaching. Select one option that best describes your situation.
-  - Options: True, False, Undecided
+  - Options: Yes, No, Undecided
   - Required: No
 
 * **How often would you like to meet with a coach or mentor?**
@@ -47,7 +47,7 @@ To complete the form, follow these steps:
 
 * **Currently part of a peer support group?**
   - This question is to gather information about your involvement with a peer support group. Select one option that best describes your situation.
-  - Options: True, False
+  - Options: Yes, No
   - Required: No
 
 * **How often do you plan to meet with a peer support group?**

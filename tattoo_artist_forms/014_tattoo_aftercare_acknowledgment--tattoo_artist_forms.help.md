@@ -25,7 +25,7 @@ To complete this form, follow these steps:
 	+ Client has read and understood the aftercare instructions
 	+ Client has signed and returned the aftercare instructions
 	+ Client has received a copy of the aftercare instructions
-* **Client Has Understood** (`client_has_understood`, select_one, optional): Select 'True' to confirm that you have read and understood the aftercare instructions.
+* **Client Has Understood** (`client_has_understood`, select_one, optional): Select Yes to confirm that you have read and understood the aftercare instructions.
 
 ## Tips
 - Make sure to carefully read and understand the aftercare instructions before proceeding.

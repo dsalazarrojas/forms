@@ -58,9 +58,9 @@ inputSchema:
       hint: Are you likely to vote in the upcoming election
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Unsure
-      - 'False'
+      - 'No'
       required: true
     - id: 7
       name: information_sources
@@ -87,8 +87,8 @@ inputSchema:
       hint: May the campaign contact you for more information
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: additional_comments

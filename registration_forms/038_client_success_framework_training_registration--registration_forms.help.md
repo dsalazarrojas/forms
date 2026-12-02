@@ -40,7 +40,7 @@ To complete this form, follow these steps:
 ### **Current Client Success Challenges** (current_challenges, text, optional): Enter any current client success challenges you are facing.
 ### **Number of Team Members Attending** (team_attending, number, optional): Enter the number of team members attending this training (if applicable).
 ### **Prior Training Experience with Us** (prior_trainings, select_one, optional): Indicate if you have taken our training before:
-	* True
+	* Yes
 	* False
 ### **Any Special Requirements or Accommodations** (additional_requirements, text, optional): Enter any special requirements or accommodations you may need.
 ### **I Agree to the Training Terms and Conditions** (agree_terms, select_one, required): Select to agree to the training terms and conditions:

@@ -23,7 +23,7 @@ This form is used to collect information from patients who have declined the COV
 * **Benefits of vaccination have been explained** (`benefits_discussed`, select_one, required): Select 'True' if you understand the benefits of getting vaccinated.
 * **All questions were answered to my satisfaction** (`questions_answered`, select_one, required): Select 'True' if all your questions were answered to your satisfaction.
 * **This is an informed voluntary decision** (`informed_decision`, select_one, required): Select 'Yes, I confirm' if this is an informed decision.
-* **Would reconsider vaccination in the future** (`future_reconsideration`, select_one, optional): Select 'True' if you might reconsider getting vaccinated in the future.
+* **Would reconsider vaccination in the future** (`future_reconsideration`, select_one, optional): Select Yes if you might reconsider getting vaccinated in the future.
 * **Patient Signature** (`signature`, text, required): Type your full name as electronic signature.
 * **Witness Name** (`witness_name`, text, required): Enter the name of the healthcare provider or witness who is signing this form.
 * **Witness Signature** (`witness_signature`, text, required): Type the witness's full name as electronic signature.

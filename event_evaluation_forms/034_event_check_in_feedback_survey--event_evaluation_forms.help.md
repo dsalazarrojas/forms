@@ -25,4 +25,4 @@ To complete this form, follow the steps below:
 *   **What could we improve?** (`event_check_in_improvement`, text, optional): This field asks you to provide any suggestions on how we could improve the event. Your feedback will help us identify areas for improvement and make the event better in the future.
 
 ### Would you like to be contacted?
-*   **Would you like to be contacted?** (`event_check_in_contact`, select_multiple, optional): This field asks you if you would like to be contacted for follow-up. If you select "True", we will contact you for further discussion or to share event updates.
+*   **Would you like to be contacted?** (`event_check_in_contact`, select_multiple, optional): This field asks you if you would like to be contacted for follow-up. If you select Yes, we will contact you for further discussion or to share event updates.

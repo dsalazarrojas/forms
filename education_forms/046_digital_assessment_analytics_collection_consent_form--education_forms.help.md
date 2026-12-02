@@ -16,7 +16,7 @@ To complete this form, simply follow these steps:
 ## Field-by-Field Explanation
 
 * **digital_assessment_analytics_collection** (`digital_assessment_analytics_collection`, text, optional): This field is used to ask the user if they consent to collect their digital assessment analytics data. Please answer yes or no.
-* **consent_to_collect** (`consent_to_collect`, select one, optional): Please select "True" if you give consent to collect your data and "False" if you do not. 
+* **consent_to_collect** (`consent_to_collect`, select one, optional): Please select Yes if you give consent to collect your data and No if you do not. 
 * **contact_info** (`contact_info`, text, optional): This field is used to capture user contact information so we can get in touch with them. Please enter your name, company, and/or other relevant contact information.
 * **email** (`email`, email, optional): If you want us to contact you via email, please enter your email address here.
 * **phone_number** (`phone_number`, text, optional): If you want us to contact you via phone, please enter your phone number here.

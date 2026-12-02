@@ -23,8 +23,8 @@ inputSchema:
       hint: Check if this issue requires immediate attention
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 4
       name: category_select
@@ -80,8 +80,8 @@ inputSchema:
       hint: Check if the reporter is available for follow-up
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
       name: submitter_type
@@ -115,8 +115,8 @@ inputSchema:
       hint: Check if this issue is urgent
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 15
       name: is_escalate
@@ -124,8 +124,8 @@ inputSchema:
       hint: Check if this issue requires escalation
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 16
       name: follow_up_from_submitter
@@ -133,6 +133,6 @@ inputSchema:
       hint: Check if this issue requires follow-up from the submitter
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

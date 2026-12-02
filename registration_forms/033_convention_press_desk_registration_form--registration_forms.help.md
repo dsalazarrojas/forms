@@ -87,7 +87,7 @@ The Convention Press Desk Registration Form is a crucial tool for journalists, m
 *   **Will you attend press conferences** (`press_conference_attendance`, select_one, required): Choose "True" if you plan to attend press conferences.
 *   **Do you need a press kit** (`press_kit_needed`, select_one, required): Choose "Yes - Digital", "Yes - Physical", or "False" if you need a press kit.
 *   **Do you need photo access** (`photo_access_required`, select_one, required): Choose "True" if you need photo access.
-*   **Do you need broadcast access** (`broadcast_access_required`, select_one, optional): Choose "True" if you need broadcast access.
+*   **Do you need broadcast access** (`broadcast_access_required`, select_one, optional): Choose Yes if you need broadcast access.
 *   **Recent Relevant Articles** (`recent_articles`, text, optional): If you have recent articles published, enter their links.
 *   **Online Portfolio URL** (`portfolio_url`, text, optional): If you have an online portfolio, enter its URL.
 *   **Professional Social Media Handles** (`social_media_handles`, text, optional): List your professional social media handles.

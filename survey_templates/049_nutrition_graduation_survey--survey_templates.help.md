@@ -44,7 +44,7 @@ To complete this form, follow these steps:
 	+ Provide any recommendations for the program.
 * **Follow up Plan** (`follow_up_plan`, `select_multiple`, required: false):
 	+ Choose if you have a follow-up plan for the program.
-	+ Options: True, False, Maybe, N/A.
+	+ Options: Yes, No, Maybe, N/A.
 * **Graduate Survey** (`graduate_survey`, `text`, required: false):
 	+ Describe your experience with the program.
 * **Contact Info** (`graduate_contact`, `text`, required: false):

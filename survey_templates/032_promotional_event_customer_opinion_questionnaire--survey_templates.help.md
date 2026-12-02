@@ -17,7 +17,7 @@ To complete this form, please fill in the required and optional fields based on 
 	+ Poor
 	+ Very Poor
 * **Recommend Event** (`recommend_event`, select_multiple, optional): If you would recommend this event, please select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Email** (`email`, email, optional): If you want to be contacted for follow-up questions or to receive more information about future events, please provide your email address.
 * **Phone** (`phone`, text, optional): If you would like to provide your phone number for follow-up questions or to receive more information, please enter it here.

@@ -27,7 +27,7 @@ To complete the form accurately, please follow these steps:
 * **Primary concerns** (text, required): A description of the main symptoms or difficulties prompting the consultation.
 * **Duration of symptoms** (text, optional): How long the symptoms have been present.
 * **Current medications** (text, optional): Any medications the patient is taking, including dose and frequency.
-* **Family history of ADHD** (select_one, optional): Select 'True' if a family history of ADHD is known, 'False' otherwise, or 'Unknown' if not known.
+* **Family history of ADHD** (select_one, optional): Select Yes if a family history of ADHD is known, No otherwise, or 'Unknown' if not known.
 * **Previous evaluations or diagnoses** (text, optional): A summary of any prior testing or diagnoses.
 * **Screening scale score** (number, optional): Enter any standardized screening or rating scores.
 * **Consent for consultation and record sharing** (select_one, required): Select 'Consent given' if the patient or guardian consents to the consultation and record sharing.

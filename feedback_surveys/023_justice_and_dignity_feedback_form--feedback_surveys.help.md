@@ -17,7 +17,7 @@ This form is used to gather feedback about your experience with a service, focus
 * **Your Phone**: (`contact_phone`, text, required: no): If you'd like to be contacted by phone, enter your number.
 * **Additional information**: (`additional_info`, note, required: no): If you have any additional comments or information, enter them here.
 * **Your Name**: (`name`, text, required: no): Enter your name so we can address you personally.
-* **Was a team leader present during your visit?** (`team_leader`, select_one, required: no): Select one of the options to indicate if a team leader was present during your visit. You can choose from: "True", "False".
+* **Was a team leader present during your visit?** (`team_leader`, select_one, required: no): Select one of the options to indicate if a team leader was present during your visit. You can choose from: Yes, No.
 * **Additional feedback**: (`feedback`, text, required: no): If you have any other feedback or comments, enter them here.
 
 ## Tips

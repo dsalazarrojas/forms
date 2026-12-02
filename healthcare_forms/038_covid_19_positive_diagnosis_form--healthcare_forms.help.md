@@ -25,7 +25,7 @@ To complete this form, please follow the steps below:
 * **Last Date at Work** (`last_work_date`, `date`, required): Please enter the date you last worked before testing positive for COVID-19.
 * **Work Environment** (`work_environment`, `select_one`, required): Please select the work environment you are in from the options provided (Office, Healthcare facility, Field work, Remote, or Other).
 * **Number of Close Contacts at Work** (`close_contacts_work`, `number`, optional): Please enter the number of close contacts you had at work.
-* **Hospitalization Required** (`hospitalization`, `select_one`, required): Please select whether you required hospitalization from the options provided (False, True).
+* **Hospitalization Required** (`hospitalization`, `select_one`, required): Please select whether you required hospitalization from the options provided (No, Yes).
 * **Hospitalization Dates** (`hospitalization_dates`, `text`, optional): Please enter any dates you were hospitalized.
 * **Current Recovery Status** (`recovery_status`, `select_one`, required): Please select your current recovery status from the options provided (Actively ill, Recovering, Recovered, Complications).
 * **Date of Report** (`report_date`, `date`, required): Please enter the date you are submitting this report.

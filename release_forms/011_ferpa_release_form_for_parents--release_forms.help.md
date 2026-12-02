@@ -36,12 +36,12 @@ To complete this form, follow these steps:
 - **Teacher’s Name** (`teacher_name`, text, optional): If your child has a teacher, please enter their name. If not, leave it blank.
 - **School** (`teacher_school`, text, optional): If your child attends this school, please enter the name. If not, leave it blank.
 - **Consent Given** (`consent_given`, select_one, optional): Choose if you are providing consent.
-  •   True
+  •   Yes
   •   False
 - **Consent Type** (`consent_type`, select_multiple, optional): If you are providing consent, choose how much access you want to give.
   •   Full
   •   Limited
-  •   False
+  •   No
 - **Date Start** (`consent_date_start`, date, optional): If you are providing limited consent, enter the start date.
 - **Date End** (`consent_date_end`, date, optional): If you are providing limited consent, enter the end date.
 - **Tips** 

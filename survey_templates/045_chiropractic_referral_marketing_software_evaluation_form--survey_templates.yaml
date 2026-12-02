@@ -41,9 +41,9 @@ inputSchema:
       hint: Does it track referrals effectively
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Partially
-      - 'False'
+      - 'No'
       required: true
     - id: 6
       name: integration_options
@@ -69,6 +69,6 @@ inputSchema:
       hint: Would you recommend this product
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

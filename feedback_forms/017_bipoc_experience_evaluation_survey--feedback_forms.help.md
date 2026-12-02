@@ -41,7 +41,7 @@ Rate your overall experience from 1 (poor) to 10 (excellent).
 ### 6. **Do you feel a sense of belonging in this space?** (select_one, required)
 Select one of the following options:
 	* Strongly Yes
-	* True
+	* Yes
 	* Neutral
 	* False
 	* Strongly No
@@ -70,7 +70,7 @@ Select one of the following options:
 	* Yes, excellent
 	* Yes, adequate
 	* Somewhat
-	* False
+	* No
 	* Unsure
 
 ### 10. **What challenges have you faced?** (text, optional)
@@ -78,7 +78,7 @@ Describe any challenges you faced during your participation in the program or or
 
 ### 11. **Have you experienced discrimination or bias?** (select_one, optional)
 Select one of the following options:
-	* True
+	* Yes
 	* False
 	* Not sure
 	* Prefer not to say

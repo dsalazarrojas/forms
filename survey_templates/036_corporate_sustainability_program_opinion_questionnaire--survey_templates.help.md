@@ -33,7 +33,7 @@ This form is designed to collect opinions and feedback from employees on the com
 	+ Very Effective
 	+ Extremely Effective
 * **Do you have access to information about our sustainability performance?** (`7`, `select_multiple`, `optional`): Rate your access to information about our sustainability performance.
-	+ False
+	+ No
 	+ Somewhat
 	+ True
 * **How likely are you to support our sustainability efforts?** (`8`, `text`, `optional`): Provide your thoughts on supporting our sustainability efforts.
@@ -51,7 +51,7 @@ This form is designed to collect opinions and feedback from employees on the com
 	+ Very Likely
 	+ Extremely Likely
 * **Are you an employee with the company for less than 6 months?** (`14`, `select_multiple`, `optional`): Rate your length of time with the company.
-	+ True
+	+ Yes
 	+ False
 * **Which department do you work in?** (`15`, `select_multiple`, `optional`): Choose the department you work in.
 	+ Marketing

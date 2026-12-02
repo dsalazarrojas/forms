@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 - **Date of Birth** (`date_of_birth`, date, optional): Enter your date of birth.
 - **Service Request** (`service_request`, select_one, optional): Select the services you are requesting.
 - **Appointment Time** (`appointment_time`, select_multiple, optional): Choose your preferred appointment time.
-- **Confirm Appointment** (`confirm_appointment`, select_one, optional): Confirm your appointment by selecting "True".
+- **Confirm Appointment** (`confirm_appointment`, select_one, optional): Confirm your appointment by selecting Yes.
 - **Schedule Appointment** (`schedule_appointment`, select_one, optional): If you want to schedule your appointment, select "Later".
 - **Schedule Date** (`schedule_date`, date, optional): If you want to schedule your appointment, enter the date.
 - **Schedule Time** (`schedule_time`, time, optional): If you want to schedule your appointment, enter the time.

@@ -55,11 +55,11 @@ This form is for applicants who wish to receive the COVID-19 vaccine and are req
 * **Understanding and Acknowledgment** (`cert_understand_benefits`, select_one, required): Self-certify that you understand the benefits of the vaccine:
 	+ Yes, I understand
 	+ I have questions
-	+ False
+	+ No
 * **Understanding Risks and Side Effects** (`cert_understand_risks`, select_one, required): Self-certify that you understand the possible side effects and risks of the vaccine:
 	+ Yes, I understand
 	+ I have questions
-	+ False
+	+ No
 * **Voluntary Consent** (`cert_voluntary_consent`, select_one, required): Self-certify that your decision to receive the vaccine is voluntary:
 	+ Yes, voluntary decision
 	+ Under pressure or coerced

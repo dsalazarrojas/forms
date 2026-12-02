@@ -27,9 +27,9 @@ To complete the form, follow these steps:
     *   Example: A sine wave with a wavelength of 10 meters means that the distance between two consecutive points on the wave's crest or trough is 10 meters.
 *   **Wavelength Unit**: (`select_wavelength_unit`, select_one, required: false) - Choose the unit for the wavelength. Options: meters, kilometers, microns.
     *   Example: If you select 'meters', the wavelength will be in meters.
-*   **Calculate Sine**: (`select_calculate_sine`, select_one, required: false) - Select whether you want to calculate the sine of the waveform. Options: 'True' for sine, or 'False' for other waveforms.
+*   **Calculate Sine**: (`select_calculate_sine`, select_one, required: false) - Select whether you want to calculate the sine of the waveform. Options: Yes for sine, or No for other waveforms.
     *   Example: If you select 'True', the form will calculate the sine of the waveform.
-*   **Calculate Cosine**: (`select_calculate_cosine`, select_one, required: false) - Select whether you want to calculate the cosine of the waveform. Options: 'True' for cosine, or 'False' for other waveforms.
+*   **Calculate Cosine**: (`select_calculate_cosine`, select_one, required: false) - Select whether you want to calculate the cosine of the waveform. Options: Yes for cosine, or No for other waveforms.
     *   Example: If you select 'True', the form will calculate the cosine of the waveform.
-*   **Calculate Tangent**: (`select_calculate_tangent`, select_one, required: false) - Select whether you want to calculate the tangent of the waveform. Options: 'True' for tangent, or 'False' for other waveforms.
+*   **Calculate Tangent**: (`select_calculate_tangent`, select_one, required: false) - Select whether you want to calculate the tangent of the waveform. Options: Yes for tangent, or No for other waveforms.
     *   Example: If you select 'True', the form will calculate the tangent of the waveform.

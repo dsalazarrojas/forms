@@ -105,7 +105,7 @@ This form is used to review and assess contracts, agreements, and other business
 
 ### Governing Law (19)
 * Governing Law: Choose whether governing law is specified.
-* Options: True, False.
+* Options: Yes, No.
 * Required: Yes.
 
 ### Insurance Requirements (20)
@@ -120,7 +120,7 @@ This form is used to review and assess contracts, agreements, and other business
 
 ### Force Majeure (22)
 * Force Majeure: Choose whether force majeure is included.
-* Options: True, False.
+* Options: Yes, No.
 * Required: Yes.
 
 ### Amendment Process (23)

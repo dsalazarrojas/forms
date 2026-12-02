@@ -127,7 +127,7 @@ This survey aims to collect feedback from you, as an occupant of the building, o
 	+ Willing
 	+ Neutral
 	+ Reluctant
-	+ 'False'
+	+ No
 * **Awareness of building noise policies** (`policy_awareness`, select_one, required): Choose how aware you are of building noise policies.
 	+ Yes, clearly understood
 	+ Yes, somewhat aware

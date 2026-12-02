@@ -33,7 +33,7 @@ To complete this form, follow these steps:
 * **Training Provider**: A field to select whether the applicant's training provider is 'True' or 'False'.
 	+ **Label:** real_estate_training_provider
 	+ **Type:** select_one
-	+ **Options:** True, False
+	+ **Options:** Yes, No
 	+ **Required:** false
 * **Agreement Date**: A field for the applicant to enter the date of their agreement.
 	+ **Label:** real_estate_agreement_date

@@ -27,7 +27,7 @@ To fill out this form, follow these steps:
 * **Note (Note)** (`note`, `note`, required/optional: false): Add any relevant note about the referral.
 * **Service Requested (Service Requested)** (`service_requested`, `select_one`, required/optional: false): Select "Yes" if the service is requested.
 * **Assigned Tool (Assigned Tool)** (`assigned_tool`, `select_one`, required/optional: false): Choose the tool to assign to the service.
-* **Service Booked (Service Booked)** (`service_booked`, `select_one`, required/optional: false): Select "True" if the service has been booked.
+* **Service Booked (Service Booked)** (`service_booked`, `select_one`, required/optional: false): Select Yes if the service has been booked.
 
 ## Tips
 * Make sure to enter accurate and up-to-date information to ensure timely service scheduling.

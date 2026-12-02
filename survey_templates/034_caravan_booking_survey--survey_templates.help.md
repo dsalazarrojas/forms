@@ -20,8 +20,8 @@ This is a survey to help us understand your caravan travel preferences and habit
 * **How often do you travel by caravan?** (how_often_caravan_travel, select_one, required): Choose how often you travel by caravan (First Time, Rarely, Several Times a Year, Regularly, Very Frequently).
 * **Caravan experience level** (caravan_experience, select_one, optional): Indicate your level of caravan driving experience (Beginner, Some Experience, Very Experienced, Expert Driver).
 * **Number of travelers typically** (travel_companion_count, number, required): Enter the number of people traveling with you (e.g. 1, 2, 3).
-* **Will children travel with you?** (children_traveling, select_one, optional): Indicate if children will be traveling with you (True, False, Sometimes).
-* **Pet-friendly needed** (pet_friendly_needed, select_one, optional): Check if you need a pet-friendly caravan (True, False, Not Sure).
+* **Will children travel with you?** (children_traveling, select_one, optional): Indicate if children will be traveling with you (Yes, No, Sometimes).
+* **Pet-friendly needed** (pet_friendly_needed, select_one, optional): Check if you need a pet-friendly caravan (Yes, No, Not Sure).
 * **Preferred caravan size** (caravan_size, select_one, required): Choose the preferred size of the caravan (Small - Up to 18ft, Medium - 18-24ft, Large - 24-30ft, Extra Large - 30ft+, No Preference).
 * **Minimum sleeping capacity needed** (sleeping_capacity, number, required): Enter the minimum number of people that need to sleep in the caravan.
 * **Must-have amenities** (must_have_amenities, select_multiple, optional): Choose the amenities you must have in the caravan (Kitchen Facilities, Bathroom/Shower, Heating System, Air Conditioning, TV/Entertainment, WiFi, Solar Panels, Backup Generator).

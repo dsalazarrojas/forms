@@ -55,7 +55,7 @@ To complete this form, follow these steps:
 ### 12. **Would you recommend this CEU course to others?** (`recommend_course_check`, select_one, **required**): Would you recommend this course to your colleagues or peers?
     * Definitely Yes
     * Probably Yes
-    * 'False'
+    * No
 ### 13. **Suggested topics for future CEU courses** (`future_course_topics`, text, **optional**): If you could suggest topics or areas of interest for future courses, please do so here.
 ### 14. **I request the issuance of my CEU Certificate** (`certificate_issuance_ack`, select_one, **required**): Please confirm whether you wish to receive a CEU certificate upon completion of this form.
 

@@ -68,7 +68,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - 'No'
       required: true
     - id: 8
       name: rare_side_effects
@@ -78,7 +78,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - 'No'
       required: true
     - id: 9
       name: results_not_guaranteed
@@ -87,7 +87,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - 'No'
       required: true
     - id: 10
       name: multiple_sessions
@@ -96,7 +96,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: temporary_results
@@ -105,7 +105,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I understand
-      - 'False'
+      - 'No'
       required: true
     - id: 12
       name: alternatives_discussed
@@ -113,8 +113,8 @@ inputSchema:
       hint: Alternative treatments have been discussed with me
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: questions_answered
@@ -122,8 +122,8 @@ inputSchema:
       hint: All my questions have been answered to my satisfaction
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: voluntary_consent
@@ -131,8 +131,8 @@ inputSchema:
       hint: I am giving consent voluntarily without pressure or coercion
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: photo_consent
@@ -160,7 +160,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - 'No'
       required: true
     - id: 18
       name: aftercare_compliance
@@ -169,7 +169,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I agree
-      - 'False'
+      - 'No'
       required: true
     - id: 19
       name: medical_emergency
@@ -178,7 +178,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I authorize
-      - 'False'
+      - 'No'
       required: true
     - id: 20
       name: information_accuracy
@@ -187,7 +187,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, it is accurate
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: opportunity_to_ask_questions
@@ -195,8 +195,8 @@ inputSchema:
       hint: I have had the opportunity to ask questions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: copy_of_consent
@@ -204,8 +204,8 @@ inputSchema:
       hint: I have received or will receive a copy of this consent form
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: patient_signature

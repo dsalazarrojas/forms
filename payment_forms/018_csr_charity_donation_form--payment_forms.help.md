@@ -24,9 +24,9 @@ To complete this form, follow these steps:
 * **Where Should We Apply Your Donation** (`designation`, select_one, required): Choose how you would like to apply your donation (General Fund, Education Programs, Community Outreach, Emergency Relief, or Specific Project).
 * **Is this a Tribute Gift?** (`tribute_gift`, select_one, optional): If this is a gift in honor or memory of someone, choose "In Honor of" or "In Memory of".
 * **Tribute Name** (`tribute_name`, text, optional): If you've chosen to make a tribute gift, enter the name of the person being honored or remembered.
-* **Does Your Employer Match Donations?** (`employer_matching`, select_one, optional): If your employer matches donations, choose "True".
+* **Does Your Employer Match Donations?** (`employer_matching`, select_one, optional): If your employer matches donations, choose Yes.
 * **Payment Method** (`payment_method_header`, note, required): Choose the payment method you would like to use (credit card, PayPal, bank transfer, or check by mail).
 * **Payment Type** (`payment_type`, select_one, required): Choose the type of payment you would like to use (credit card, PayPal, bank transfer, or check by mail).
-* **I Wish to Remain Anonymous** (`anonymous_donation`, select_one, optional): If you wish to remain anonymous, choose "True".
-* **Subscribe to Our Newsletter** (`subscribe_newsletter`, select_one, optional): If you wish to receive our newsletter, choose "True".
+* **I Wish to Remain Anonymous** (`anonymous_donation`, select_one, optional): If you wish to remain anonymous, choose Yes.
+* **Subscribe to Our Newsletter** (`subscribe_newsletter`, select_one, optional): If you wish to receive our newsletter, choose Yes.
 * **Additional Comments** (`donor_comments`, text, optional): Enter any additional comments or messages you would like to communicate to us.

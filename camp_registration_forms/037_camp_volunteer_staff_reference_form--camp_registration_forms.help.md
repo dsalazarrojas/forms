@@ -18,7 +18,7 @@ To complete this form, please read the instructions and field explanations caref
 * **Suitability Comments** (`Suitability Comments`, optional): Provide a brief explanation of why you think the applicant is suitable for volunteer work.
 * **Any Concerns** (`Any Concerns`, optional): Note any reservations or concerns you may have about the applicant.
 * **Recommendation** (`Recommendation`, required): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Date of Reference** (`Date of Reference`, optional): Enter the date this reference was provided.

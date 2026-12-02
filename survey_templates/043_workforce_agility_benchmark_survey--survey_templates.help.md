@@ -25,7 +25,7 @@ The Workforce Agility Benchmark Survey is designed to assess an employee's adapt
 * **How much collaboration do you experience within your department** (`teamwork`, `select_one`, not required): Rate collaboration level with options: 'High', 'Medium', or 'Low'.
 * **How much support do you receive from leadership** (`leadership_support`, `select_one`, not required): Assess leadership support, with options: 'High', 'Medium', or 'Low'.
 * **How important is adaptability to your role** (`adaptability_importance`, `select_one`, not required): Rate the importance of adaptability, with options: 'High', 'Medium', or 'Low'.
-* **Have you ever received training on adaptability** (`adaptability_training`, `select_one`, not required): Choose from the options: 'True' or 'False'.
+* **Have you ever received training on adaptability** (`adaptability_training`, `select_one`, not required): Choose from the options: Yes or No.
 * **What is the impact of lack of adaptability** (`adaptability_implications`, `select_one`, not required): Select the impact of lacking adaptability, with options: 'High', 'Medium', or 'Low'.
 * **What strategy do you think is most effective for adaptability** (`adaptability_strategies`, `select_one`, not required): Choose the most effective strategy, with options: 'Communication', 'Training', or 'Leadership'.
 * **What is the adaptability barometer score** (`adaptability_barometer`, `number`, not required): Rate your current adaptability barometer score on a scale of 1-10.

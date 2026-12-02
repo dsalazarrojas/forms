@@ -29,10 +29,10 @@ To complete this form, please follow these steps:
 * **Suggestion Vendors** (`rating_suggestion_vendors`, select_multiple, optional): Suggest vendors for future events. Choose all that apply.
 * **Suggestion Others** (`rating_suggestion_others`, select_multiple, optional): Suggest others for future events. Choose all that apply.
 * **Suggestion Ideas** (`rating_suggestion_ideas`, select_multiple, optional): Suggest new ideas for future events. Choose all that apply.
-* **Follow Up** (`follow_up`, select_one, optional): Would you like to be contacted for follow up questions? Choose between "True" and "False".
-* **Next Event** (`next_event`, select_one, optional): Are you interested in attending the next event? Choose between "True" and "False".
-* **Recommend to Organizer** (`recommend_to_organizer`, select_one, optional): Would you recommend the event to the organizer? Choose between "True" and "False".
-* **Recommend to Others** (`recommend_to_others`, select_one, optional): Would you recommend the event to others? Choose between "True" and "False".
+* **Follow Up** (`follow_up`, select_one, optional): Would you like to be contacted for follow up questions? Choose between Yes and No.
+* **Next Event** (`next_event`, select_one, optional): Are you interested in attending the next event? Choose between Yes and No.
+* **Recommend to Organizer** (`recommend_to_organizer`, select_one, optional): Would you recommend the event to the organizer? Choose between Yes and No.
+* **Recommend to Others** (`recommend_to_others`, select_one, optional): Would you recommend the event to others? Choose between Yes and No.
 * **Submitted** (`submitted`, text, optional): A text field for submitted.
 
 Note: The fields without an asterisk (\*) are optional.

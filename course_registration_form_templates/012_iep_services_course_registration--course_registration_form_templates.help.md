@@ -11,15 +11,15 @@ To complete this form, follow these steps:
 4. On the fourth page, **Course Preferences 2**, select whether you want to participate or not.
 
 ## Field-by-Field Explanation
-- **Participant Details** (Required/Optional: False, Type: text)
+- **Participant Details** (Required/Optional: No, Type: text)
   This section is where you can enter your basic participant details.
   Enter your name, email, or any other relevant information that you feel is necessary to complete your registration.
-- **Course Preferences** (Required/Optional: False, Type: text)
+- **Course Preferences** (Required/Optional: No, Type: text)
   This section allows you to select your course preferences.
   Choose the courses you are interested in and describe your preferences in detail.
-- **Participant Notes** (Required/Optional: False, Type: note)
+- **Participant Notes** (Required/Optional: No, Type: note)
   If you have any additional comments or notes that you would like to share with the course organizers, this is the place to do so.
   Use this field to provide any further information that may be helpful in understanding your preferences.
-- **Course Preferences 2** (Required/Optional: False, Type: select_one)
+- **Course Preferences 2** (Required/Optional: No, Type: select_one)
   Please select whether you want to participate or not.
   Select "Yes" if you want to participate, and "No" if you do not.

@@ -132,8 +132,8 @@ inputSchema:
       hint: Will old URLs need redirects
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 16
@@ -175,7 +175,7 @@ inputSchema:
       options:
       - Yes - Full Testing
       - Yes - Basic Testing
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: rollback_plan

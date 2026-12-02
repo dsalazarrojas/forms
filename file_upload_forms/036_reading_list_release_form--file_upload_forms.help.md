@@ -12,7 +12,7 @@ The "reading_list_release_form" is used to release a reading list to students. T
 *   **Category** (`category`, select_one, required/optional): Select the category for the reading list.
 *   **Description** (`description`, text, required/optional): Provide a brief description of the reading list.
 *   **Educator Signature** (`educator_signature`, text, required/optional): This field requires the educator's signature for the released reading list.
-*   **Authorization** (`authorization`, select_one, required/optional): This field determines whether the document is authorized or not. Select 'True' for authorized or 'False' for not authorized.
+*   **Authorization** (`authorization`, select_one, required/optional): This field determines whether the document is authorized or not. Select Yes for authorized or No for not authorized.
 *   **File Upload** (`file_upload`, text, required/optional): Upload any file associated with the reading list.
 *   **Learning Program 1** (`learning_programs_1`, select_multiple, required/optional): Select the learning programs for this reading list.
 *   **Learning Program 2** (`learning_programs_2`, select_multiple, required/optional): Select the learning programs for this reading list.

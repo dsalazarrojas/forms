@@ -18,7 +18,7 @@ This form is designed to collect information about your preferences and expectat
 * **Preferred Day of Week** (`preferred_day_of_week`, select_one, optional): Select your preferred day of the week to attend classes, either "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", or "Sunday".
 * **Preferred Duration** (`preferred_duration`, select_one, optional): Select your preferred class duration, either "30min", "45min", "60min", or "90min".
 * **Class Demand** (`class_demand`, select_one, optional): Select how you perceive the demand for classes, either "High", "Medium", or "Low".
-* **Class Suggested** (`class_suggested`, select_one, optional): Select whether you think the class is suggested, either "True" or "False".
+* **Class Suggested** (`class_suggested`, select_one, optional): Select whether you think the class is suggested, either Yes or No.
 * **Class Revenue** (`class_revenue`, number, optional): Enter your estimate of class revenue.
 * **Class Capacity** (`class_capacity`, number, optional): Enter your estimate of class capacity.
 * **Member Satisfaction** (`member_satisfaction`, select_one, optional): Select your satisfaction level as a member, either "Very satisfied", "Neutral", or "Dissatisfied".

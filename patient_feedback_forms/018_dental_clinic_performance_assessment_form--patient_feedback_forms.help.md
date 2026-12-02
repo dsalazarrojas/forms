@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 * **How would you rate the clarity of our billing and financials?** (Page 6): Select how clear or not clear our billing and financials were. Options: Clear, Somewhat Clear, Not Clear.
 * **How would you rate the effectiveness of our pain management?** (Page 7): Select the effectiveness of our pain management. Options: Effective, Somewhat Effective, Not Effective.
 * **What was your overall experience at the dental clinic?** (Page 8): Share your thoughts on your overall experience at the clinic.
-* **Would you return to our clinic in the future?** (Page 9): Select whether you would consider coming back to the clinic in the future. Options: True, False, Possibly.
+* **Would you return to our clinic in the future?** (Page 9): Select whether you would consider coming back to the clinic in the future. Options: Yes, No, Possibly.
 
 ## Tips
 - Be honest and thorough in your responses.

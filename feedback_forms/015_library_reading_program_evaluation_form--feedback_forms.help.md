@@ -42,7 +42,7 @@ To complete this form, simply fill out each section according to your experience
   * Please enter a brief comment about why you gave the program this rating.
 - **Would Recommend** (`would_recommend`, select_one): This is whether you would recommend the program.
   * Please select from the following options:
-    + 'True'
+    + Yes
     + 'False'
     + Undecided
   * If "Undecided", please explain why.

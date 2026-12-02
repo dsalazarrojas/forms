@@ -45,14 +45,14 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Mood Changes
 	+ None
 * **Were You Prescribed Medication** (`medication_prescribed`, select_one, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Have You Been Taking Medication as Directed** (`medication_adherence`, select_one, not required): If applicable, select one of the following:
 	+ Yes Always
 	+ Yes Mostly
 	+ Sometimes
 	+ Rarely
-	+ False
+	+ No
 * **How Effective Has the Medication Been** (`medication_effectiveness`, select_one, not required): If applicable, select one of the following:
 	+ Very Effective
 	+ Effective
@@ -64,7 +64,7 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Yes Severe
 	+ Yes Moderate
 	+ Yes Mild
-	+ False
+	+ No
 	+ Not Applicable
 * **Side Effects Details** (`side_effects_details`, text, not required): If applicable, describe any side effects you experienced.
 * **Have You Followed the Treatment Plan** (`treatment_plan_followed`, select_one, required): Select one of the following:
@@ -72,7 +72,7 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Yes Mostly
 	+ Partially
 	+ Minimally
-	+ False
+	+ No
 * **Any Barriers to Following the Plan** (`barriers_to_following_plan`, select_multiple, not required): Select all the barriers that apply to you:
 	+ None
 	+ Cost
@@ -84,7 +84,7 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Forgetfulness
 	+ Other
 * **Do You Have a Follow-Up Appointment Scheduled** (`follow_up_appointment`, select_one, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Follow-Up Appointment Date** (`follow_up_date`, date, not required): If known, enter the date of your follow-up appointment.
@@ -92,7 +92,7 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Yes Emergency Room
 	+ Yes Urgent Care
 	+ Yes Another Provider
-	+ False
+	+ No
 * **Reason for Additional Care** (`additional_care_reason`, text, not required): If applicable, describe the reason for any additional care you sought.
 * **How Well Do You Understand Your Condition Now** (`understanding_of_condition`, select_one, required): Select one of the following:
 	+ Very Well
@@ -107,7 +107,7 @@ This survey is designed to follow up with you after your recent clinical visit t
 	+ Not Very Confident
 	+ Not Confident at All
 * **Do You Have Any Unanswered Questions or Concerns** (`questions_or_concerns`, select_one, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Please Describe Your Questions or Concerns** (`questions_details`, text, not required): If applicable, describe your questions or concerns.
 * **Overall Satisfaction with Your Care** (`overall_satisfaction`, select_one, required): Select one of the following:

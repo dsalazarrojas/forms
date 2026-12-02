@@ -43,7 +43,7 @@ The form is designed to gather feedback about your experience with the sample pr
 * **what_did_like**: Share what you liked most about the product. (text)
 * **what_did_not_like**: Share what you disliked most about the product. (text)
 * **what_would_you_buy**: Indicate if you would buy the product again. (select_one)
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

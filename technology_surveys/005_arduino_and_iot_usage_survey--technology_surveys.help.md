@@ -75,7 +75,7 @@ The Arduino And IoT Usage Survey is designed to gather information from users ab
 * **Areas for improvement in Arduino ecosystem** (16, text, optional): Please provide any suggestions or areas for improvement in the Arduino ecosystem.
 * **Email Address** (17, email, optional): Please enter your email address for follow-up questions or responses.
 * **May we contact you about future surveys** (18, select_one, required): Choose whether you are available for future surveys:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

@@ -20,6 +20,6 @@ This form is designed to collect feedback from players about their experience wi
 * **Rate the quality of the practice and game facilities** (`facilities_rating`): Rate the quality of facilities, using a scale from 1 (Poor) to 5 (Excellent).
 * **What was your favorite moment or highlight of the season?** (`favorite_moment`): Share your favorite moment or highlight of the season.
 * **What is one thing we could do to improve the program?** (`program_improvements`): Provide a suggestion on how we can improve the program.
-* **Do you plan to return next season?** (`return_next_season`): Select whether you plan to return next season, using the options: True, False, Undecided.
-* **Would you recommend this program to a friend?** (`recommend_program`): Select whether you would recommend this program to a friend, using the options: True, False.
+* **Do you plan to return next season?** (`return_next_season`): Select whether you plan to return next season, using the options: Yes, No, Undecided.
+* **Would you recommend this program to a friend?** (`recommend_program`): Select whether you would recommend this program to a friend, using the options: Yes, No.
 * **Survey Completion Date** (`completion_date`): Please enter the date you're completing this form.

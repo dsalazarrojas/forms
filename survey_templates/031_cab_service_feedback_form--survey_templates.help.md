@@ -29,7 +29,7 @@ To complete this form, please follow these steps:
 * **Cabin Comfort and Temperature**: Select one of the options: Comfortable, Neutral, or Uncomfortable.
 * **Ease of Booking Process**: Select one of the options: Very Easy, Easy, Neutral, or Difficult.
 * **Value for Money**: Select one of the options: Excellent, Good, Fair, or Poor.
-* **How likely are you to recommend our service to others?**: Select one of the options: Definitely, Probably, Not Sure, or False.
+* **How likely are you to recommend our service to others?**: Select one of the options: Definitely, Probably, Not Sure, or No.
 * **Any additional feedback or comments**: Enter any additional comments or feedback you have about your experience.
 * **May we contact you regarding this feedback?**: Select one of the options: True or False.
 * **Email Address for follow-up**: If you would like to be contacted regarding this feedback, enter your email address.

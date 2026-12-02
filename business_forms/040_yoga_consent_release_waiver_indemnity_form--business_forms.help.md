@@ -25,11 +25,11 @@ To complete this form, please follow these steps:
 * **Participant Consent** (`form_participant_consent`, select_multiple): Select all that apply:
 	+ I understand that I am participating in a yoga class.
 * **Injuries or Health Conditions** (`form_injuries`, select_multiple): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ None of the above
 * **Medical Conditions** (`form_medical_conditions`, select_multiple): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ None of the above
 * **Emergency Contact** (`form_emergency_contact`, text): Please enter the name of your emergency contact.
@@ -37,19 +37,19 @@ To complete this form, please follow these steps:
 * **Medical Provider** (`form_medical_provider`, text): Please enter the name of your medical provider (e.g., doctor or healthcare professional).
 * **Medical Insurance** (`form_medical_insurance`, text): Please enter your medical insurance information (e.g., provider, policy number).
 * **Waiver** (`form_waiver`, select_one): Select:
-	+ True
+	+ Yes
 	+ False
 * **Additional Comments** (`form_additional_comments`, text): Please enter any additional comments or information you would like to share with the instructor.
 * **Signature** (`form_signature`, note): Sign your name, indicating your consent and agreement to the terms and conditions of the class.
 * **Date** (`form_date`, date): The date you are completing this form.
 * **Time** (`form_time`, time): The time you are completing this form.
 * **Class Attendance** (`form_class_attendance`, select_one): Select:
-	+ True
+	+ Yes
 	+ False
 * **Class Attendance Date** (`form_class_attendance_date`, date): The date you attended the class in the format MM/DD/YY.
 * **Class Attendance Time** (`form_class_attendance_time`, time): The time you attended the class.
 * **Certificate** (`form_certificate`, select_one): Select:
-	+ True
+	+ Yes
 	+ False
 * **Certificate Date** (`form_certificate_date`, date): The date the certificate was issued in the format MM/DD/YY.
 * **Certificate Time** (`form_certificate_time`, time): The time the certificate was issued.

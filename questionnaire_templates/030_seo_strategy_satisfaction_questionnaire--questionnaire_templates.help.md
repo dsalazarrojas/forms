@@ -25,10 +25,10 @@ This questionnaire is designed to gauge your satisfaction with our SEO strategy 
 	- Fair
 	- Poor
 * **How well do you think we meet your expectations for SEO performance?** (`seo_performance_meeting_expectations`, `select_one`, required: false): Please answer this question based on your expectations and our services.
-	- True
+	- Yes
 	- False
 * **How does our SEO budget compare to your expectations?** (`seo_budget_effectiveness`, `select_one`, required: false): Please rate how closely our budget meets your expectations.
-	- True
+	- Yes
 	- False
 * **How would you rate the overall value provided by our SEO service?** (`seo_service_value`, `select_one`, required: false): Please rate the overall value provided by our SEO service.
 	- Very High

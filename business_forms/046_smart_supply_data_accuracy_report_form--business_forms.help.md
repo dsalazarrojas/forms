@@ -35,7 +35,7 @@ To complete this form, follow the instructions below:
 	+ Add any additional comments or observations about the data accuracy.
 * **Submit Request**: 
 	+ Confirm whether the report has been submitted or not.
-	+ Options: True, False.
+	+ Options: Yes, No.
 * **Date**: 
 	+ Enter the date when the report was completed.
 * **Time**: 

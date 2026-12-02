@@ -40,66 +40,66 @@ To complete this form, please follow these steps:
 	+ Yes Thoroughly
 	+ Yes Adequately
 	+ Partially
-	+ False
+	+ No
 * **Equipment Secured and Stored** (`Equipment Secured and Stored`, select_one, *): Select one of the following:
 	+ Yes All Equipment
 	+ Yes Most Equipment
 	+ Partially
-	+ False
+	+ No
 * **Cash Drawer Balanced** (`Cash Drawer Balanced`, select_one, ): Select one of the following:
 	+ Yes Balanced
 	+ Yes With Variance
-	+ False
+	+ No
 * **Cash Variance Amount** (`Cash Variance Amount`, number, ): If applicable, enter the variance amount.
 * **Registers Closed Properly** (`Registers Closed Properly`, select_one, ): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Inventory Secured** (`Inventory Secured`, select_one, *): Select one of the following:
 	+ Yes All Secured
 	+ Yes Mostly Secured
 	+ Partially
-	+ False
+	+ No
 * **Perishables Properly Stored** (`Perishables Properly Stored`, select_one, ): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Trash and Waste Disposed** (`Trash and Waste Disposed`, select_one, *): Select one of the following:
 	+ Yes All Areas
 	+ Yes Main Areas
 	+ Partially
-	+ False
+	+ No
 * **Lights Adjusted per Protocol** (`Lights Adjusted per Protocol`, select_one, ): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Thermostat Adjusted per Protocol** (`Thermostat Adjusted per Protocol`, select_one, ): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **All Doors Locked** (`All Doors Locked`, select_one, *): Select one of the following:
 	+ Yes All
 	+ Yes Most
 	+ Partially
-	+ False
+	+ No
 * **All Windows Secured** (`All Windows Secured`, select_one, ): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Security Alarm Activated** (`Security Alarm Activated`, select_one, *): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Any Safety Hazards Identified** (`Any Safety Hazards Identified`, select_one, *): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Safety Hazard Details** (`Safety Hazard Details`, text, ): If yes, describe the hazards.
 * **Any Maintenance Issues** (`Any Maintenance Issues`, select_one, *): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Maintenance Issue Details** (`Maintenance Issue Details`, text, ): If yes, describe the issue.
 * **Any Incidents During Shift** (`Any Incidents During Shift`, select_one, *): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Incident Details** (`Incident Details`, text, ): If yes, describe the incident.
 * **Notes for Opening Shift** (`Notes for Opening Shift`, text, ): Enter important information for the next shift.

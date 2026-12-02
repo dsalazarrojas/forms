@@ -26,7 +26,7 @@ To complete this form, please follow these steps:
 *   **Usage duration** (Usage duration, select one, required): Select the duration for which the photographs may be used.
     +   Options: 1 year, 2 years, Indefinite
 *   **Consent given** (Consent given, select one, required): Confirm your consent to the photograph usage.
-    +   Options: True, False
+    +   Options: Yes, No
 *   **Photographer name** (Photographer name, text, required): Enter the name of the authorized photographer or organization.
 *   **Participant signature name** (Participant signature name, text, required): Type your signature name for confirmation.
 *   **Consent date** (Consent date, date, required): Enter the date when consent was provided.

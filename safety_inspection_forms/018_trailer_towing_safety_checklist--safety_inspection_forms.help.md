@@ -20,10 +20,10 @@ This form is designed to gather information for a trailer towing safety inspecti
 	+ Poor or Inoperable
 	+ N/A
 * **Safety Helmets** (`safety_helmets`, `select_multiple`, not required): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Seatbelts** (`seatbelts`, `select_multiple`, not required): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Trailer Lighting System** (`trailer_lighting_system`, `select_multiple`, not required): Select all that apply:
 	+ Working Order

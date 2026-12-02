@@ -37,17 +37,17 @@ This form is designed to help us better understand your car rental needs and pre
 * **Dropoff city** (`dropoff_city`, text, *required*): Enter the city where you'd like to drop off the car.
 * **Dropoff state** (`dropoff_state`, text, *required*): Enter the state where you'd like to drop off the car.
 * **Do you need the car delivered?** (`car_delivery_needed`, select_one, *optional*): Select:
-	+ True
+	+ Yes
 	+ False
 * **Delivery location** (`delivery_location`, text, *optional*): Enter the address where you'd like the car delivered (if applicable).
 * **Do you need a child or booster seat?** (`child_seat_needed`, select_one, *optional*): Select:
 	+ Yes - Infant Car Seat
 	+ Yes - Booster Seat
-	+ False
+	+ No
 * **GPS navigation system needed?** (`gps_needed`, select_one, *optional*): Select:
 	+ Yes - Standard GPS
 	+ Yes - Premium GPS
-	+ False
+	+ No
 * **Additional features desired** (`additional_features`, select_multiple, *optional*): Select all that apply:
 	+ Bluetooth
 	+ Sunroof
@@ -58,7 +58,7 @@ This form is designed to help us better understand your car rental needs and pre
 	+ Automatic Transmission
 * **Number of additional drivers** (`additional_drivers`, number, *optional*): Enter the number of additional drivers.
 * **Do you need rental insurance?** (`insurance_required`, select_one, *optional*): Select:
-	+ True
+	+ Yes
 	+ False
 	+ Already Have Coverage
 * **Special requirements or comments** (`special_requirements`, text, *optional*): Enter any special requests or comments.

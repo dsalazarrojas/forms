@@ -9,7 +9,7 @@ To complete this form, follow these steps:
 2.  Enter the **Pet Drop Off Date** and **Pet Drop Off Time** to schedule the drop off appointment.
 3.  In the **Pet Medication Info** field, provide any relevant details about the pet's medication, such as the name, dosage, and expiration date.
 4.  Enter the **Pet Vaccination Info** in the text field, providing any vaccination details, if applicable.
-5.  Select one of the options in the **Pet Microchip Status** field to indicate the pet's microchip status, such as True, False, or Unknown.
+5.  Select one of the options in the **Pet Microchip Status** field to indicate the pet's microchip status, such as Yes, No, or Unknown.
 6.  Select one of the options in the **Pet Medication Status** field to indicate the pet's medication status, such as On-going, Completed, or None.
 7.  Enter the **Pet Microchip Serial Number** if applicable.
 8.  Enter the **Pet Medication Serial Number** if applicable.
@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 * **Pet Drop Off Time**: Enter the time at which the pet will be dropped off.
 * **Pet Medication Info**: Provide any relevant details about the pet's medication, such as the name, dosage, and expiration date.
 * **Pet Vaccination Info**: Enter any vaccination details, if applicable.
-* **Pet Microchip Status**: Select one of the options to indicate the pet's microchip status, such as True, False, or Unknown.
+* **Pet Microchip Status**: Select one of the options to indicate the pet's microchip status, such as Yes, No, or Unknown.
 * **Pet Medication Status**: Select one of the options to indicate the pet's medication status, such as On-going, Completed, or None.
 * **Pet Microchip Serial Number**: Enter the pet microchip serial number, if applicable.
 * **Pet Medication Serial Number**: Enter the pet medication serial number, if applicable.

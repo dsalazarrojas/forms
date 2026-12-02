@@ -67,7 +67,7 @@ To complete this form, simply go through each question and select the answer tha
 	+ Somewhat satisfied
 	+ Very satisfied
 * **Did you visit this hospital previously?** (select_one): Please select whether you have visited this hospital before:
-	+ True
+	+ Yes
 	+ False
 * **How likely are you to recommend this hospital?** (select_one): Please select how likely you are to recommend the hospital, using the scale below:
 	+ Not likely
@@ -76,7 +76,7 @@ To complete this form, simply go through each question and select the answer tha
 	+ Somewhat likely
 	+ Very likely
 * **Do you plan on visiting this hospital again?** (select_one): Please select whether you plan on visiting this hospital again:
-	+ True
+	+ Yes
 	+ False
 * **Comments** (text): This is a field for any additional comments or thoughts you may have about your visit.
 * **Email** (email): Please enter your email address for follow-up contact.
@@ -89,7 +89,7 @@ To complete this form, simply go through each question and select the answer tha
 * **Date** (date): This is another field for you to enter the date of your visit (if needed).
 * **Time** (time): This is another field for you to enter the time of your visit (if needed).
 * **Did you visit this hospital previously?** (select_one): Please select whether you have visited this hospital before:
-	+ True
+	+ Yes
 	+ False
 * **How would you rate your overall visit?** (select_one): Please select how satisfied you are with your visit, using the scale below:
 	+ Very dissatisfied

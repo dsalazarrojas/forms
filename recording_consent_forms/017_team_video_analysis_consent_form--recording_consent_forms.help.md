@@ -23,7 +23,7 @@ This form is used to obtain consent from team members for video analysis and oth
 * **Participant Information** (`participant_information`, text, required: false):
 	+ Enter your full name and any other necessary information for your participant status.
 * **Consent** (`consent`, select_multiple, required: false):
-	+ Check the box indicating your consent to record and review the video. Options are "True" and "False".
+	+ Check the box indicating your consent to record and review the video. Options are Yes and No.
 * **Recording Purpose** (`recording_purpose`, text, required: false):
 	+ Enter the purpose of the video recording, if necessary.
 * **Recording Location** (`recording_location`, text, required: false):
@@ -35,9 +35,9 @@ This form is used to obtain consent from team members for video analysis and oth
 * **Emergency Contact** (`emergency_contact`, text, required: false):
 	+ Enter the name and contact details of an emergency contact.
 * **Consent to Record and Review** (`consent_to_record_and_review`, select_one, required: false):
-	+ Check the box indicating your consent to record and review the video. Options are "True" and "False".
+	+ Check the box indicating your consent to record and review the video. Options are Yes and No.
 * **Consent to Share** (`consent_to_share`, select_multiple, required: false):
-	+ Select the options for sharing the video with others. Options are "True" and "False".
+	+ Select the options for sharing the video with others. Options are Yes and No.
 * **Consent to Share with Others** (`consent_to_share_with_others`, select_multiple, required: false):
 	+ Select the options for sharing the video with specific individuals or groups.
 * **Date of Birth (DD/MM/YY)** (`date_of_birth`, date, required: false):

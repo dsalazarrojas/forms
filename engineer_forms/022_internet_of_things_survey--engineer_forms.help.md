@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 *   **What do you use IoT for** (`what_do_you_use_iot_for`, text, required: false): Describe how you use IoT in your daily life or work. This could be for personal or professional purposes.
 *   **How do you currently use IoT** (`how_do_you_currently_use_iot`, text, required: false): Share your current usage of IoT, even if it's just a little. Every bit of information helps.
 *   **How do you plan to use IoT in the future** (`how_do_you_plan_to_use_iot_in_the_future`, text, required: false): Tell us about your future plans and expectations related to IoT.
-*   **Have you ever developed a project with IoT** (`have_you_ever_developed_a_project_with_iot`, select_one, options: True, False, unsure, required: false): If you've worked on projects involving IoT, choose the option that best describes your experience.
+*   **Have you ever developed a project with IoT** (`have_you_ever_developed_a_project_with_iot`, select_one, options: Yes, No, unsure, required: false): If you've worked on projects involving IoT, choose the option that best describes your experience.
 *   **Why are you likely to continue using IoT** (`why_are_you_likely_to_continue_using_iot`, text, required: false): Share your reasons for using IoT, whether it's for convenience, productivity, or other benefits.
 *   **How well do you know IoT** (`how_well_do_you_know_iot`, select_one, options: expert, intermediate, basic, none, required: false): Rate your level of knowledge about IoT, even if it's just a little.
 

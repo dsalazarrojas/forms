@@ -58,7 +58,7 @@ To complete this form, please follow these steps:
 	+ Late Night
 	+ Online Anytime
 * **Newsletter Signup** (`newsletter_signup`, select_one, required): Choose whether to sign up for our newsletter:
-	+ True
+	+ Yes
 	+ False
 * **Referral Source** (`referral_source`, select_one, optional): Choose how you found out about this promotion:
 	+ Social Media

@@ -129,10 +129,10 @@ inputSchema:
       hint: Select your interest level
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - definitely
       - possibly
-      - 'False'
+      - 'No'
       - not interested
       required: true
     - id: 13
@@ -169,8 +169,8 @@ inputSchema:
       hint: Select if you have an assigned mentor
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not interested
       required: false
     - id: 16
@@ -179,11 +179,11 @@ inputSchema:
       hint: Select if you'd like to participate in mentoring
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - as a mentee
       - as a mentor
       - as both
-      - 'False'
+      - 'No'
       required: false
     - id: 17
       name: special_interest_groups

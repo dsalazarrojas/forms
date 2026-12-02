@@ -35,7 +35,7 @@ To complete this form, follow these steps:
 * **workstation_notes**: This field is used to add any additional notes about the workstation.
 	+ This field is a note field where you can enter any notes or comments about the workstation.
 * **form_submitted**: This field is used to indicate whether the form has been submitted or not.
-	+ This field is a select one field with options: 'True', 'False'.
+	+ This field is a select one field with options: Yes, No.
 * **submitted_by**: This field is used to select the person who submitted the form.
 	+ This field is a select one field with options: Jimmy, Jane, John.
 * **date_submitted**: This field is used to enter the date the form was submitted.

@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 	+ Fair
 	+ Poor
 * **wall_removal_feasibility** (3, select_one, required): This field inquires about the feasibility of removing the wall. Choose one of the available options:
-	+ True
+	+ Yes
 	+ False
 * **site_conditions** (4, note, required): This field is a note field where you can provide additional information about the site conditions that may affect the wall extraction process.
 * **wall_height** (5, number, required): Enter the height of the wall in meters.

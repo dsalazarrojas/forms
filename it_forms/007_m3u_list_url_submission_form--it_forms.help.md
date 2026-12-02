@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 * **m3u_url**: A text input field where you enter the URL of the M3U-listed content you are accessing. Please enter the exact URL, including any required parameters.
 * **usage_details**: A text input field where you provide a brief description of your usage details, such as the specific section or page you visited. Try to be as detailed as possible for accurate tracking.
 * **usage_details_type**: A multiple-select option field where you choose the type of content you were using. Select one or more of the provided options (M3U, EPG, Other, Other usage).
-* **consent**: A single-select option field where you confirm your consent to share your usage details. Choose "True" if you agree to share your data, or choose "False" if you do not.
+* **consent**: A single-select option field where you confirm your consent to share your usage details. Choose Yes if you agree to share your data, or choose No if you do not.
 * **email**: An email input field where you enter a valid email address if you want to be contacted by us for follow-up or additional information. This is optional but helps us contact you if needed.
 * **phone**: A text input field where you enter a valid phone number if you want to be contacted by us for follow-up or additional information. This is optional but helps us contact you if needed.
 * **date**: A date input field where you enter the date of your usage. This helps us track the timing of your usage.

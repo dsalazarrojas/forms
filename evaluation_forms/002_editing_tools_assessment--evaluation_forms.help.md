@@ -25,4 +25,4 @@ The "Editing Tools Assessment" form is designed to collect feedback from users o
 *Explain what kind of training or guidance you need to effectively use the editing tools.*
 
 ### 5. **Tool recommendations** (`tool_recommendations`, select_multiple, optional)
-*Choose one or more of the options to indicate whether you recommend or do not recommend each tool. The options are: True, False, Maybe.*
+*Choose one or more of the options to indicate whether you recommend or do not recommend each tool. The options are: Yes, No, Maybe.*

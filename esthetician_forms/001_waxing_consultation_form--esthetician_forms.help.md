@@ -34,7 +34,7 @@ To complete this form, please follow the instructions below:
 *   **Wax Contraindications** (text, optional): If you have any medical conditions or concerns related to waxing, please describe them here.
 *   **Allergies** (text, optional): If you have any allergies, please describe them here.
 *   **Medical Condition** (select one, optional): Are you currently experiencing any medical conditions that may impact your waxing experience?
-    + False
+    + No
     + True
 *   **Appointment Date** (date, required): Choose a date for your appointment.
 *   **Appointment Time** (date, required): Choose a time for your appointment.

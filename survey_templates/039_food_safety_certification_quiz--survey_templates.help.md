@@ -26,7 +26,7 @@ To complete this form, please go through each page and answer the questions acco
 - **Certification Expiration** (Required): Enter the date of your certification expiration.
 - **Certification Status Reason** (Optional): This field is for you to describe why your certification status is Incomplete.
 - **Certification Renewal** (Optional): Select whether you are due for certification renewal.
-- **Renewal Date** (Optional): If you selected "True" for certification renewal, enter the date when you are due to renew.
+- **Renewal Date** (Optional): If you selected Yes for certification renewal, enter the date when you are due to renew.
 - **Certification Level** (Required): Select the level of your certification (Basic, Intermediate, or Advanced).
 - **Training Hours** (Required): Enter the number of hours you have completed for your food safety training.
 - **Training Location** (Required): Select where you received your food safety training (Online or In-person).

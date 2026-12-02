@@ -96,7 +96,7 @@ To complete the form, follow these steps:
 	+ Probably
 	+ Maybe
 	+ Probably not
-	+ False
+	+ No
 * **Personality Type** (`shy_vs_outgoing`, select_one): Choose your personality type:
 	+ Very shy
 	+ Introverted

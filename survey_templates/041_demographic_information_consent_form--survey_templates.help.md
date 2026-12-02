@@ -22,7 +22,7 @@ This form is designed to collect demographic information and consent from partic
 
 ### Participant Consent
 *   **participant_consent**: This is a statement of consent for participation in the study. Please select 'True' if you consent, 'False' otherwise.
-    *   'True'
+    *   Yes
     *   'False'
 
 ### Participant Email

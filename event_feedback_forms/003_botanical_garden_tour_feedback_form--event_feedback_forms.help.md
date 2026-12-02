@@ -136,7 +136,7 @@ The purpose of this form is to gather feedback from visitors like you to help us
 
 * **Newsletter Signup (`newsletter_signup`)**: *Would you like to receive our garden newsletter.*
 *   This field is optional. Please let us know if you would like to receive our newsletter.
-*   Options: True, False.
+*   Options: Yes, No.
 *   Example: True
 *   Input type: Select One
 *   Required: No

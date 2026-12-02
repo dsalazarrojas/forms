@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 	+ Category 2
 	+ Category 3
 * **Assigned Tool** (`assigned_tool`): This field indicates if you are currently using the assigned tool. Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Tool Used** (`tool_used`): This field allows you to select the tool you are currently using. Choose one of the following options:
 	+ Tool 1

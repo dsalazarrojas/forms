@@ -104,7 +104,7 @@ To complete this form, simply follow these steps:
 	+ Recommend with Reservations
 	+ Cannot Recommend
 * **Consent to Contact**: May we contact you for follow-up questions? Options include:
-	+ True
+	+ Yes
 	+ False
 
 By filling out this form, you will be providing valuable feedback to help the applicant and our organization make informed decisions about their potential for employment or further development. Please take the time to complete this form as accurately and thoroughly as possible.

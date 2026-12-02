@@ -46,7 +46,7 @@ To complete the Pet Adoption Match Quiz, follow these steps:
 
 ### Have you had a pet before? (7)
 * **Have you had a pet before?** (select_one): 
-	+ False
+	+ No
 	+ True
 
 ### How many hours per day do you have to spend with your pet? (8)
@@ -66,7 +66,7 @@ To complete the Pet Adoption Match Quiz, follow these steps:
 
 ### Is there an emergency contact person? (12)
 * **Is there an emergency contact person?** (select_one): 
-	+ True
+	+ Yes
 	+ False
 
 By following this guide, you will be able to complete the Pet Adoption Match Quiz accurately and effectively, and find the perfect pet for your lifestyle and preferences.

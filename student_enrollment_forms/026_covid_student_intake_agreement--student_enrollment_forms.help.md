@@ -29,7 +29,7 @@ To complete this form, please follow these steps:
 * **Emergency Contact Phone** (`emergency_contact_phone`, text, required): Enter the emergency contact person's phone number.
 * **COVID-19 Vaccination Status** (`vaccination_status`, select_one, required): Select the student's COVID-19 vaccination status (Fully vaccinated, Partially vaccinated, Unvaccinated, Unknown).
 * **Date of Last Vaccination** (`last_vaccination_date`, date, optional): If applicable, enter the date of the last COVID-19 vaccination.
-* **Prior COVID-19 Infection** (`prior_covid`, select_one, optional): Check if the student has had a prior COVID-19 infection (True, False, Unknown). If applicable, enter the date of the infection in the next field.
+* **Prior COVID-19 Infection** (`prior_covid`, select_one, optional): Check if the student has had a prior COVID-19 infection (Yes, No, Unknown). If applicable, enter the date of the infection in the next field.
 * **Date of Prior COVID-19 Infection** (`prior_covid_date`, date, optional): Enter the date of the prior COVID-19 infection, if applicable.
 * **Agreeing to Daily Health Screening** (`daily_health_screening`, select_one, required): Agree to participate in daily health screening (Yes, I agree, No, I do not agree).
 * **Agree to Report Any Symptoms Immediately** (`symptom_reporting`, select_one, required): Agree to report any symptoms immediately (Yes, I agree, No, I do not agree).

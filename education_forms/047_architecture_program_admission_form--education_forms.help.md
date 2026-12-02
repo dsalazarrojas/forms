@@ -23,7 +23,7 @@ To complete this form, please follow these steps:
 * **High School Name** (Required): Enter the name of the school you attended.
 * **High School Graduation Year** (Required): Enter the year you graduated from high school.
 * **High School GPA** (Optional): If you have a high school GPA, enter it here.
-* **Prior College or University Experience** (Required): Select your prior college or university experience from the provided options (False, Some college, Associate degree, Bachelor degree, or Other).
+* **Prior College or University Experience** (Required): Select your prior college or university experience from the provided options (No, Some college, Associate degree, Bachelor degree, or Other).
 * **Prior College Name (if applicable)** (Optional): Enter the name of the college or university you attended.
 * **Prior College GPA** (Optional): If you have a prior college GPA, enter it here.
 * **Standardized Test Scores** (Optional): If you have taken standardized tests like SAT or ACT, provide your scores here.

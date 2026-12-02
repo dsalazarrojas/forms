@@ -39,5 +39,5 @@ To complete this form, please follow these steps:
 * **Speaker feedback** (`speaker_feedback`, text, optional): Share your comments about the speakers and topics:
 * **Suggestions for next year** (`suggestions`, text, optional): Provide suggestions for next year's conference:
 * **Consent to follow up** (`follow_up_consent`, select_one, optional): Check this box if you consent to receive follow-up emails from the conference organizers:
-	+ True
+	+ Yes
 	+ False

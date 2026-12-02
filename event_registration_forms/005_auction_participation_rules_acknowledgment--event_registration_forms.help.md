@@ -20,6 +20,6 @@ To complete this form, follow these steps:
 * **Rules Acknowledgment** (`rules_acknowledgment`, note, required): This is a brief explanation of the rules and terms of the auction, which is provided at the beginning of the form. Please review it before proceeding.
 * **I agree to the auction participation rules** (`agree_to_rules`, select_one, required): Choose "I agree" to confirm your understanding and agreement to the auction participation rules.
 * **Payment terms understood** (`payment_terms_understood`, select_one, required): Choose "True" to confirm your understanding of the payment terms and timing.
-* **Pickup and delivery terms understood** (`pickup_terms_understood`, select_one, optional): Choose "True" if you understand the pickup and delivery terms, or simply leave blank.
+* **Pickup and delivery terms understood** (`pickup_terms_understood`, select_one, optional): Choose Yes if you understand the pickup and delivery terms, or simply leave blank.
 * **Special accommodations requested** (`special_accommodations`, text, optional): If you have any special accommodations or accessibility needs, describe them here.
 * **Additional comments** (`additional_comments`, text, optional): Provide any additional comments or questions you have about the auction or your participation.

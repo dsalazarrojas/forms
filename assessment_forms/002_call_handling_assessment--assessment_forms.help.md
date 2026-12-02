@@ -49,7 +49,7 @@ The Call Handling Assessment form evaluates the performance of Customer Service 
 	+ 4 - Very Good
 	+ 5 - Excellent
 * **Was the issue resolved during the call? (select one)**:
-	+ True
+	+ Yes
 	+ False
 	+ Partially
 	+ Escalated
@@ -57,9 +57,9 @@ The Call Handling Assessment form evaluates the performance of Customer Service 
 * **Areas for Improvement**: Provide specific feedback for the CSR to improve.
 * **Call Duration (Minutes)**: If desired, enter the duration of the call.
 * **Was the issue resolved during the call? (select one)**:
-	+ True
+	+ Yes
 	+ False
 	+ Partially
 	+ Escalated
 
-Note: If you are not sure about any of the options, choose "False" or "Partially" to indicate that there is room for improvement.
+Note: If you are not sure about any of the options, choose No or "Partially" to indicate that there is room for improvement.
