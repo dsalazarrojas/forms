@@ -6,7 +6,7 @@
   <title>Browse Forms - GIC Forms Repository</title>
   <meta name="description" content="Browse 84,000+ form templates. Filter by category, language, and question count, then open curated guides or live previews.">
   <link rel="canonical" href="https://forms.gic.mx/browse.html" />
-  <script>window.GIC_FORMS_INDEX_URL='/docs/forms-index.json';</script>
+  <script>window.GIC_FORMS_CATALOG_URL='/docs/forms-catalog.json';</script>
 
   <!-- Content Security Policy -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.workers.dev https://raw.githubusercontent.com https://www.google-analytics.com; frame-src 'none'; object-src 'none';">
@@ -62,6 +62,7 @@
     input[type="radio"] { accent-color: #2563eb; }
   </style>
   <script src="docs/assets/monetization-config.js"></script>
+  <script src="docs/assets/forms-catalog.js"></script>
 </head>
 
 <body class="bg-slate-50 dark:bg-slate-950 font-sans text-slate-900 dark:text-slate-100 transition-colors duration-300 min-h-screen">
@@ -559,7 +560,7 @@
       button.textContent = 'Loading complete library…';
       text.textContent = 'Downloading the full catalog once; filters and search stay in this page.';
       fullCatalogPromise = Promise.all([
-        fetch(window.GIC_FORMS_INDEX_URL || '/docs/forms-index.json'),
+        fetch(window.GIC_FORMS_CATALOG_URL || '/docs/forms-catalog.json'),
         fetch('/docs/forms-quality.json')
       ]).then(async ([indexResponse, qualityResponse]) => {
         if (!indexResponse.ok) throw new Error(`Catalog HTTP ${indexResponse.status}`);
@@ -568,7 +569,7 @@
         const quality = await qualityResponse.json();
         const quarantinePaths = new Set((quality?.quarantined || []).map(item => item.filePath));
         const recommendedRanks = new Map((quality?.recommendations || []).map(item => [item.filePath, item.rank]));
-        allForms = prepareForms((data.forms || []).filter(form => !quarantinePaths.has(form.filePath)), recommendedRanks);
+        allForms = prepareForms(window.GICCatalog.expandCatalog(data).filter(form => !quarantinePaths.has(form.filePath)), recommendedRanks);
         catalogMode = 'full';
         currentPage = 1;
         buildSidebar(new Set(allForms.map(form => form.category)));
