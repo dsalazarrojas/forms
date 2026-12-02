@@ -6,7 +6,6 @@
   <title>GIC Forms — 84,000+ Form Templates and Guides</title>
   <meta name="description" content="Browse 84,000+ form templates and curated guides compatible with GIC Collect, ODK Collect, Google Forms, Tally, Formbricks, and Cloudflare Workers.">
   <link rel="canonical" href="https://forms.gic.mx/" />
-  <script>window.GIC_FORMS_INDEX_URL='/docs/forms-index.json';</script>
 
   <!-- Content Security Policy -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.workers.dev https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none';">
@@ -712,29 +711,18 @@
       localStorage.setItem('gic-theme', isDark ? 'dark' : 'light');
     });
 
-    // ── Load forms-index.json and update stats ────────────────────
+    // ── Update stats from the tiny build-time site-stats.json ─────
     (async function loadStats() {
       try {
-        const response = await fetch(window.GIC_FORMS_INDEX_URL || 'forms-index.json');
+        const response = await fetch('/docs/site-stats.json');
         if (!response.ok) return;
         const data = await response.json();
-
-        // Total forms
         const formsEl = document.getElementById('stat-forms');
-        if (formsEl && data.totalForms) {
-          formsEl.textContent = Number(data.totalForms).toLocaleString();
-        } else if (formsEl && Array.isArray(data.forms)) {
-          formsEl.textContent = Number(data.forms.length).toLocaleString();
-        }
-
-        // Total categories
+        if (formsEl && data.totalForms) formsEl.textContent = Number(data.totalForms).toLocaleString();
         const catsEl = document.getElementById('stat-categories');
-        if (catsEl && Array.isArray(data.forms)) {
-          const uniqueCats = new Set(data.forms.map(f => f.category));
-          catsEl.textContent = uniqueCats.size.toLocaleString();
-        }
+        if (catsEl && data.totalCategories) catsEl.textContent = Number(data.totalCategories).toLocaleString();
       } catch (e) {
-        // forms-index.json not available — defaults remain displayed
+        // site-stats.json not available; static fallback numbers remain
       }
     })();
   </script>
