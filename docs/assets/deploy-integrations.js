@@ -251,6 +251,16 @@
     for (const q of questions) {
       const type = String(q.type || 'text');
       let xlsType = type === 'number' ? 'integer' : type === 'email' ? 'text' : type;
+      let xlsHint = String(q.hint || '');
+      if (type === 'payment') {
+        // XLSForm has no portable hosted-checkout primitive. Preserve the
+        // field as a safe note plus explicit metadata rather than emitting an
+        // unknown type that ODK/ONA would reject.
+        xlsType = 'note';
+        const payment = q.payment || {};
+        const amount = payment.amount_minor != null ? `amount_minor=${payment.amount_minor}` : payment.amount != null ? `amount=${payment.amount}` : payment.amount_expression ? `amount_expression=${payment.amount_expression}` : 'amount=unconfigured';
+        xlsHint = `${xlsHint}${xlsHint ? ' ' : ''}GIC hosted Stripe payment (${amount}, currency=${payment.currency || 'usd'}).`;
+      }
 
       if (type === 'select_one' || type === 'select_multiple') {
         const listName = `${q.name}_list`;
@@ -268,7 +278,7 @@
         xlsType,
         String(q.name || `q_${surveyRows.length}`),
         String(q.label || ''),
-        String(q.hint || ''),
+        xlsHint,
         q.required ? 'yes' : 'no',
         String(q.visible_when || ''),
         String(q.calculate || '')
@@ -382,7 +392,7 @@
     const TYPE_MAP = {
       select_one: 'MULTIPLE_CHOICE', select_multiple: 'CHECKBOX',
       date: 'DATE', time: 'TIME', datetime: 'DATE',
-      image: 'FILE_UPLOAD', video: 'FILE_UPLOAD', audio: 'FILE_UPLOAD', file: 'FILE_UPLOAD'
+      image: 'FILE_UPLOAD', video: 'FILE_UPLOAD', audio: 'FILE_UPLOAD', file: 'FILE_UPLOAD', payment: 'TEXT'
     };
 
     const requests = questions.map((q, index) => {
@@ -483,6 +493,40 @@
 
     const data = await res.json();
     return { url: data.spreadsheetUrl, spreadsheetId: data.spreadsheetId };
+  }
+
+  /**
+   * Cloudflare API relay. Cloudflare's REST API has no CORS, so the allowlisted deploy ops go through
+   * the bridge (POST /cf-proxy). The token travels in X-CF-Token for this one call; the bridge never stores it.
+   * Resolves to { status, ok, body } where body is the sanitized Cloudflare envelope; throws only on
+   * bridge-level problems (not configured, network, CSRF).
+   */
+  async function cfProxy(op, params, apiToken, retried) {
+    if (!BRIDGE_URL) {
+      const error = new Error('The GIC bridge is not configured, so one-click deploy is unavailable. Use "Download project" below to deploy with wrangler instead.');
+      error.code = 'bridge_unavailable';
+      throw error;
+    }
+    const csrfToken = await getBridgeCsrfToken(Boolean(retried));
+    const response = await fetch(`${BRIDGE_URL}/cf-proxy`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrfToken, 'X-CF-Token': String(apiToken || '') },
+      body: JSON.stringify(Object.assign({}, params, { op }))
+    });
+    const text = await response.text();
+    let body = {};
+    try { body = text ? JSON.parse(text) : {}; } catch (_) { body = {}; }
+    if ((response.status === 401 || response.status === 403) && !retried && !(body && body.upstream)) {
+      _bridgeCsrfToken = '';
+      _bridgeCsrfTokenExpiresAt = 0;
+      return cfProxy(op, params, apiToken, true);
+    }
+    if (response.status === 429) {
+      const error = new Error('Too many deploy requests. Wait a minute and try again.');
+      error.status = 429;
+      throw error;
+    }
+    return { status: response.status, ok: response.ok, body };
   }
 
   // ─── Bridge URL accessor (for pro-gate.js) ────────────────────────────────────
@@ -666,38 +710,82 @@
   }
 
   async function publishForm(schema) {
-    return fetchFormBridgeJson('/v1/forms/publish', { schema });
+    // `/v1/*` is the API-key surface. The browser builder uses the
+    // CSRF-protected hosted-form surface so anonymous users can publish
+    // without first creating an API key.
+    return fetchFormBridgeJson('/forms/publish', { schema });
   }
 
   async function updateForm(formId, mgmtToken, schema, expectedRevision) {
     const payload = { formId, mgmtToken, schema };
     if (expectedRevision !== undefined && expectedRevision !== null) payload.expectedRevision = expectedRevision;
-    return fetchFormBridgeJson('/v1/forms/update', payload);
+    return fetchFormBridgeJson('/forms/update', payload);
   }
 
   async function getForm(formId, mgmtToken) {
-    return fetchFormBridgeJson('/v1/forms/get', { formId, mgmtToken });
+    // Browser read-back uses the same CSRF-protected surface as the other
+    // hosted-form lifecycle operations. API-key clients continue to use /v1.
+    return fetchFormBridgeJson('/forms/get', { formId, mgmtToken });
   }
 
   async function listForms(options) {
     const opts = options || {};
-    return fetchFormBridgeJson('/v1/forms/list', { limit: opts.limit, cursor: opts.cursor });
+    return fetchFormBridgeJson('/forms/list', { limit: opts.limit, cursor: opts.cursor });
   }
 
-  async function pauseForm(formId, mgmtToken, resume) {
-    return fetchFormBridgeJson('/forms/pause', { formId, mgmtToken, resume: Boolean(resume) });
+  async function pauseForm(formId, mgmtToken, resume, expectedRevision) {
+    const payload = { formId, mgmtToken, resume: Boolean(resume) };
+    if (expectedRevision !== undefined && expectedRevision !== null) payload.expectedRevision = expectedRevision;
+    return fetchFormBridgeJson('/forms/pause', payload);
   }
 
   async function deletePublishedForm(formId, mgmtToken) {
     return fetchFormBridgeJson('/forms/delete', { formId, mgmtToken });
   }
 
+  // Respondent-payment owner controls use the same CSRF-protected management
+  // surface as responses. Secrets are supplied only for the write call and
+  // are never cached, returned, or included in a form document.
+  async function getPaymentConfigStatus(formId, mgmtToken) {
+    return fetchFormBridgeJson('/forms/payment/status', { formId, mgmtToken });
+  }
+
+  async function configurePayment(formId, mgmtToken, secretKey, webhookSecret) {
+    return fetchFormBridgeJson('/forms/payment/config', { formId, mgmtToken, secretKey, webhookSecret });
+  }
+
+  async function rotatePayment(formId, mgmtToken, secretKey, webhookSecret) {
+    return fetchFormBridgeJson('/forms/payment/rotate', { formId, mgmtToken, secretKey, webhookSecret });
+  }
+
+  async function removePayment(formId, mgmtToken) {
+    return fetchFormBridgeJson('/forms/payment/remove', { formId, mgmtToken });
+  }
+
+  async function listPaymentAttempts(formId, mgmtToken, limit = 50) {
+    return fetchFormBridgeJson('/forms/payment/attempts', { formId, mgmtToken, limit });
+  }
+
   async function listResponses(formId, mgmtToken, options) {
     const opts = options || {};
-    return fetchFormBridgeJson('/v1/forms/responses/list', {
+    return fetchFormBridgeJson('/forms/responses/list', {
       formId, mgmtToken,
       limit: opts.limit,
       cursor: opts.cursor
+    });
+  }
+
+  async function getResponseInsights(formId, mgmtToken, options) {
+    const opts = options || {};
+    return fetchFormBridgeJson('/forms/responses/insights', {
+      formId,
+      mgmtToken,
+      dateFrom: opts.dateFrom || '',
+      dateTo: opts.dateTo || '',
+      filterQid: opts.filterQid || '',
+      filterValue: opts.filterValue || '',
+      samplePage: opts.samplePage || 0,
+      sampleLimit: opts.sampleLimit || 10
     });
   }
 
@@ -705,11 +793,15 @@
     return fetchFormBridgeJson('/forms/responses/delete', { formId, mgmtToken, responseKey });
   }
 
+  async function getResponseUploadDownload(formId, mgmtToken, uploadId) {
+    return fetchFormBridgeJson('/forms/responses/upload-download', { formId, mgmtToken, uploadId });
+  }
+
   async function exportResponsesCsv(formId, mgmtToken) {
-    const response = await fetchFormBridgeResponse('/v1/forms/responses/export', { formId, mgmtToken });
+    const response = await fetchFormBridgeResponse('/forms/responses/export', { formId, mgmtToken });
     if (!response.ok) {
       const text = await response.text().catch(() => '');
-      const data = text ? parseJsonResponse(text, '/v1/forms/responses/export') : {};
+      const data = text ? parseJsonResponse(text, '/forms/responses/export') : {};
       const err = new Error((data && data.error) || `Export failed (${response.status})`);
       err.status = response.status;
       throw err;
@@ -732,6 +824,7 @@
   window.GICDeployIntegrations = {
     getBridgeUrl,
     getBridgeCsrfToken,    // exposed for pro-gate.js key management calls
+    cfProxy,               // Cloudflare API relay for the deploy flow
     buildXlsFormWorkbook,
     buildXlsFormBlob,
     deployToTally,
@@ -755,8 +848,15 @@
     listForms,
     pauseForm,
     deletePublishedForm,
+    getPaymentConfigStatus,
+    configurePayment,
+    rotatePayment,
+    removePayment,
+    listPaymentAttempts,
     listResponses,
+    getResponseInsights,
     deleteResponse,
+    getResponseUploadDownload,
     exportResponsesCsv,
     // SurveyMonkey
     smListSurveys,

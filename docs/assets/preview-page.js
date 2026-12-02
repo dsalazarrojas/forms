@@ -1,4 +1,48 @@
 (function () {
+  // ── Analytics + deep-link helpers (see docs/ANALYTICS_EVENTS.md) ──────────
+  // Never pass tokens, emails, form answers or other PII in params.
+  function trackSource() {
+    try {
+      const src = new URLSearchParams(window.location.search).get('src');
+      return src ? String(src).slice(0, 40) : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function track(name, params) {
+    try {
+      if (typeof window.gicTrack !== 'function') return;
+      const payload = Object.assign({ form_path: currentFormPath || 'custom' }, params || {});
+      const source = trackSource();
+      if (source) payload.source = source;
+      window.gicTrack(name, payload);
+    } catch (_) {
+      // analytics must never break the editor
+    }
+  }
+
+  // Short, non-sensitive error code for analytics (never the message, which may echo input).
+  function trackErrorCode(error) {
+    if (error && typeof error.status === 'number') return `http_${error.status}`;
+    const code = error && typeof error.code === 'string' ? error.code : '';
+    return /^[a-z0-9_]{1,40}$/i.test(code) ? code.toLowerCase() : 'unknown';
+  }
+
+  // ?open=publish|cloudflare|export opens that panel once the form has loaded.
+  function applyOpenParam(openParam) {
+    const target = String(openParam || '').toLowerCase();
+    const sections = { publish: 'share-publish-section', cloudflare: 'share-cloudflare', export: 'share-advanced' };
+    if (!Object.prototype.hasOwnProperty.call(sections, target)) return false;
+    openShareSheet();
+    const section = document.getElementById(sections[target]);
+    if (section) {
+      if (target !== 'publish' && section.tagName === 'DETAILS') section.open = true;
+      if (typeof section.scrollIntoView === 'function') section.scrollIntoView({ block: 'start' });
+    }
+    return true;
+  }
+
   const STORAGE_KEYS = {
     myForms: 'gic-my-forms',
     cfAccountId: 'gic-cf-account-id',
@@ -18,12 +62,17 @@
   let currentFormPath = null;
   let currentFormMeta = {};
   let currentLocalFormId = null;
-  let responsesPanelState = { formId: null, mgmtToken: null, cursor: null, items: [], hasMore: false, localFormId: null };
+  let responsesPanelState = { formId: null, mgmtToken: null, cursor: null, items: [], hasMore: false, localFormId: null, insights: null, loading: false, error: null, samplePage: 0, backfillTimer: null, generation: 0, filters: { dateFrom: '', dateTo: '', filterQid: '', filterValue: '' } };
   const responseCountsByFormId = Object.create(null);
   let originalYaml = '';
   let viewMode = 'desktop';
+  let formQualityPromise = null;
   let currentTab = 'preview';
   let editor = null;
+  let previewQuickEdit = false;
+  let previewEditingIndex = null;
+  let previewEditTimer = null;
+  let previewEditDirty = false;
 
   function codec() {
     return window.GICYamlCodec;
@@ -50,6 +99,22 @@
 
   function humanType(type) {
     return String(type || 'text').replace(/_/g, ' ').replace(/\b\w/g, match => match.toUpperCase());
+  }
+
+  const PAYMENT_CURRENCY_EXPONENTS = Object.freeze({
+    BHD: 3, IQD: 3, JOD: 3, KWD: 3, LYD: 3, OMR: 3, TND: 3,
+    BIF: 0, CLP: 0, DJF: 0, GNF: 0, JPY: 0, KMF: 0, KRW: 0, MGA: 0,
+    PYG: 0, RWF: 0, UGX: 0, VND: 0, VUV: 0, XAF: 0, XOF: 0, XPF: 0
+  });
+
+  function formatPaymentAmount(payment) {
+    if (!payment || payment.amount_minor === undefined || payment.amount_minor === null) {
+      return payment?.amount != null ? String(payment.amount) : 'configured amount';
+    }
+    const currency = String(payment.currency || 'usd').toUpperCase();
+    const exponent = PAYMENT_CURRENCY_EXPONENTS[currency] ?? 2;
+    const amount = Number(payment.amount_minor) / (10 ** exponent);
+    return Number.isFinite(amount) ? amount.toFixed(exponent) : 'configured amount';
   }
 
   function slugToTitle(slug) {
@@ -181,6 +246,59 @@
     return /\.(yaml|yml)$/i.test(filename);
   }
 
+  function isLocalRepositoryPreview() {
+    return ['localhost', '127.0.0.1', '::1'].includes(window.location.hostname) || window.GIC_PREFER_LOCAL_FORMS === true;
+  }
+
+  function repositoryAssetUrl(assetPath) {
+    const cleanPath = String(assetPath || '').replace(/^\/+/, '');
+    if (isLocalRepositoryPreview()) {
+      return new URL(cleanPath, `${window.location.origin}/`).toString();
+    }
+    return `https://raw.githubusercontent.com/dsalazarrojas/forms/main/${cleanPath}`;
+  }
+
+  async function fetchRepositoryAsset(assetPath) {
+    const cleanPath = String(assetPath || '').replace(/^\/+/, '');
+    if (!cleanPath || cleanPath.includes('..') || cleanPath.includes('\\')) {
+      throw new Error('Invalid repository asset path.');
+    }
+    const remoteUrl = `https://raw.githubusercontent.com/dsalazarrojas/forms/main/${cleanPath}`;
+    const candidates = isLocalRepositoryPreview()
+      ? [new URL(cleanPath, `${window.location.origin}/`).toString(), remoteUrl]
+      : [remoteUrl];
+    let lastStatus = 0;
+    for (const url of candidates) {
+      try {
+        const response = await fetch(url);
+        lastStatus = response.status;
+        if (response.ok) return response;
+      } catch (_) {
+        // Try the next source. Local development deliberately falls back to GitHub.
+      }
+    }
+    throw new Error(`Repository asset not found${lastStatus ? ` (HTTP ${lastStatus})` : ''}.`);
+  }
+
+  function loadFormQualityManifest() {
+    if (!formQualityPromise) {
+      formQualityPromise = fetch('/docs/forms-quality.json')
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null);
+    }
+    return formQualityPromise;
+  }
+
+  function containsUnsafePaymentFields(yaml) {
+    const fields = String(yaml || '').match(/^\s*(?:name|label):\s*.*$/gim) || [];
+    return fields.some(line =>
+      /\b(?:cvv|cvc)\b/i.test(line) ||
+      /card[_\s-]*security[_\s-]*(?:code|number)/i.test(line) ||
+      /(?:credit|debit|payment)[_\s-]*card[_\s-]*(?:number|no)\b/i.test(line) ||
+      /\bcard[_\s-]*number\b/i.test(line)
+    );
+  }
+
   function getAppliedPages() {
     return Array.isArray(currentForm?.inputSchema?.properties?.pages)
       ? currentForm.inputSchema.properties.pages
@@ -267,6 +385,11 @@
     document.querySelectorAll('.tab-content').forEach(content => {
       content.classList.toggle('hidden', content.id !== `tab-${nextTab}`);
     });
+
+    const previewOnly = nextTab === 'preview';
+    document.getElementById('view-mode-controls')?.classList.toggle('hidden', !previewOnly);
+    document.getElementById('view-mode-divider')?.classList.toggle('hidden', !previewOnly);
+    document.getElementById('btn-print')?.classList.toggle('hidden', !previewOnly);
 
     if (updateHash !== false) {
       updateTabHash(nextTab);
@@ -440,9 +563,10 @@
   }
 
   function downloadXlsx() {
+    track('file_download', { format: 'xlsx' });
     if (currentFormPath) {
       const xlsxPath = currentFormPath.replace(/\.(yaml|yml)$/i, '.xlsx');
-      window.open(`https://raw.githubusercontent.com/dsalazarrojas/forms/main/${xlsxPath}`, '_blank');
+      window.open(repositoryAssetUrl(xlsxPath), '_blank');
       return;
     }
     // Custom/editor form: generate XLSX in-browser using SheetJS
@@ -476,7 +600,16 @@
       </div>`;
   }
 
-  function renderForm(pages) {
+  function getSafeStripePaymentLink(settings) {
+    try {
+      const url = new URL(String(settings?.stripe_payment_link || ''));
+      return url.protocol === 'https:' && url.hostname === 'buy.stripe.com' ? url.toString() : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function renderForm(pages, settings) {
     const container = document.getElementById('form-renderer');
     if (!container) {
       return;
@@ -489,7 +622,11 @@
       const required = Boolean(page.required);
       const reqStar = required ? '<span class="required-star">*</span>' : '';
       const smartAttrs = `data-smart-section data-question-index="${index}" data-question-name="${escapeHtml(page.name || `question_${index + 1}`)}" data-label-template="${escapeHtml(label)}" data-hint-template="${escapeHtml(hint)}"`;
+      const quickEdit = previewQuickEdit
+        ? `<button type="button" data-preview-edit="${index}" class="mt-2 inline-flex items-center gap-1 rounded-lg border border-blue-200 bg-blue-50 px-2.5 py-1.5 text-xs font-semibold text-blue-700 transition-colors hover:border-primary hover:bg-primary/10 hover:text-primary dark:border-blue-900 dark:bg-blue-950/30 dark:text-blue-200"><span class="material-symbols-outlined" style="font-size:15px;">edit</span>Edit question</button>`
+        : '';
       const readOnly = page.calculate ? ' readonly aria-readonly="true"' : '';
+      const uploadAccept = Array.isArray(page.upload?.accept) ? page.upload.accept.join(',') : String(page.upload?.accept || '');
       let inputHtml = '';
 
       switch (type) {
@@ -516,17 +653,24 @@
           inputHtml = `<input type="datetime-local" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'audio':
-          inputHtml = `<input type="file" accept="audio/*" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="file" accept="${escapeHtml(uploadAccept || 'audio/*')}" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
           break;
         case 'image':
-          inputHtml = `<input type="file" accept="image/*" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="file" accept="${escapeHtml(uploadAccept || 'image/*')}" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
           break;
         case 'video':
-          inputHtml = `<input type="file" accept="video/*" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="file" accept="${escapeHtml(uploadAccept || 'video/*')}" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
           break;
         case 'file':
-          inputHtml = `<input type="file" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="file" accept="${escapeHtml(uploadAccept || '.pdf,.txt,.csv')}" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
           break;
+        case 'payment': {
+          const payment = page.payment || {};
+          const amount = formatPaymentAmount(payment);
+          const currency = String(payment.currency || 'usd').toUpperCase();
+          inputHtml = `<div class="rounded-xl border border-amber-200 bg-amber-50 px-4 py-4 text-sm text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/20 dark:text-amber-100" role="status"><strong>Hosted Stripe Checkout</strong><p class="mt-1">${escapeHtml(amount)} ${escapeHtml(currency)} — preview only. Hosted forms redirect respondents to Stripe without collecting card details here.</p></div>`;
+          break;
+        }
         case 'select_one': {
           const options = Array.isArray(page.options) ? page.options : [];
           inputHtml = `<select class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${page.calculate ? ' disabled' : ''}><option value="">Select an option…</option>${options.map(option => {
@@ -573,28 +717,157 @@
             <div class="mb-5 rounded-xl border-l-4 border-primary bg-slate-50 px-4 py-4 dark:bg-slate-800" ${smartAttrs}>
               <p class="text-sm font-medium text-slate-800 dark:text-slate-200" data-smart-label>${escapeHtml(label)}</p>
               ${hint ? `<p class="preview-hint" data-smart-hint>${escapeHtml(hint)}</p>` : ''}
+              ${quickEdit}
             </div>`;
         default:
           inputHtml = `<input type="text" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
       }
 
       return `
-        <div class="mb-5" ${smartAttrs}>
+        <div class="mb-5 ${previewQuickEdit ? 'rounded-xl border border-blue-200 bg-blue-50/30 p-3 -mx-3 dark:border-blue-900 dark:bg-blue-950/10' : ''}" ${smartAttrs}>
           <label class="preview-label"><span data-smart-label>${escapeHtml(label)}</span>${reqStar}</label>
           ${inputHtml}
           ${hint ? `<p class="preview-hint" data-smart-hint>${escapeHtml(hint)}</p>` : ''}
+          ${quickEdit}
         </div>`;
     }).join('');
+
+    const stripePaymentLink = getSafeStripePaymentLink(settings);
+    const paymentHtml = stripePaymentLink ? `
+      <div class="mb-6 rounded-xl border border-indigo-200 bg-indigo-50 p-4 dark:border-indigo-900 dark:bg-indigo-950/30">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100">Secure payment</p>
+            <p class="mt-1 text-xs text-slate-600 dark:text-slate-300">Checkout opens on Stripe. This form never receives card details.</p>
+          </div>
+          <a href="${escapeHtml(stripePaymentLink)}" target="_blank" rel="noopener" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700">
+            <span class="material-symbols-outlined icon-sm">lock</span>Pay with Stripe
+          </a>
+        </div>
+      </div>` : '';
 
     container.innerHTML = `
       <form onsubmit="return false;">
         ${fieldsHtml}
+        ${paymentHtml}
         <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
           <button type="submit" class="rounded-lg px-6 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90" style="background:#ec5b13;">Submit Form</button>
         </div>
       </form>`;
     installPreviewSmartPack(container, pages);
     container.setAttribute('data-testid', 'form-renderer-ready');
+  }
+
+  function togglePreviewQuickEdit() {
+    previewQuickEdit = !previewQuickEdit;
+    renderForm(getAppliedPages(), currentForm?.settings || {});
+    const button = document.getElementById('btn-preview-quick-edit');
+    const hint = document.getElementById('preview-quick-edit-hint');
+    if (button) {
+      button.classList.toggle('btn-primary', previewQuickEdit);
+      button.classList.toggle('btn-outline', !previewQuickEdit);
+      const label = button.querySelector('span:last-child');
+      if (label) label.textContent = previewQuickEdit ? 'Done editing' : 'Edit in preview';
+    }
+    hint?.classList.toggle('hidden', !previewQuickEdit);
+  }
+
+  function previewQuestionForm() {
+    const pages = getAppliedPages().map(page => ({ ...page }));
+    return {
+      title: getAppliedTitle(),
+      questions: pages,
+      ...(currentForm?.settings ? { settings: currentForm.settings } : {})
+    };
+  }
+
+  function populatePreviewQuestionEditor(index) {
+    const question = getAppliedPages()[Number(index)];
+    const drawer = document.getElementById('preview-edit-drawer');
+    if (!question || !drawer) return false;
+    previewEditingIndex = Number(index);
+    drawer.querySelector('[data-preview-edit-field="label"]').value = question.label || '';
+    drawer.querySelector('[data-preview-edit-field="hint"]').value = question.hint || '';
+    const typeField = drawer.querySelector('[data-preview-edit-field="type"]');
+    const currentType = question.type || 'text';
+    if (typeField && !Array.from(typeField.options).some(option => option.value === currentType)) {
+      typeField.insertAdjacentHTML('beforeend', `<option value="${escapeHtml(currentType)}">${escapeHtml(humanType(currentType))} (current)</option>`);
+    }
+    if (typeField) typeField.value = currentType;
+    drawer.querySelector('[data-preview-edit-field="required"]').checked = Boolean(question.required);
+    const title = drawer.querySelector('[data-preview-edit-title]');
+    if (title) title.textContent = `Edit question ${Number(index) + 1}`;
+    drawer.classList.remove('translate-x-full');
+    drawer.classList.add('translate-x-0');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.getElementById('preview-edit-backdrop')?.classList.remove('hidden');
+    window.setTimeout(() => drawer.querySelector('[data-preview-edit-field="label"]')?.focus(), 40);
+    return true;
+  }
+
+  async function flushPreviewQuestionApply() {
+    if (previewEditingIndex === null || !previewEditDirty) return;
+    clearTimeout(previewEditTimer);
+    const form = previewQuestionForm();
+    getCurrentEditor().setForm(form, { markClean: false, statusMessage: 'Saving preview edit…' });
+    await getCurrentEditor().applyToPreview();
+    previewEditDirty = false;
+  }
+
+  async function closePreviewQuestionEditor() {
+    await flushPreviewQuestionApply();
+    const drawer = document.getElementById('preview-edit-drawer');
+    if (!drawer) return;
+    drawer.classList.remove('translate-x-0');
+    drawer.classList.add('translate-x-full');
+    drawer.setAttribute('aria-hidden', 'true');
+    document.getElementById('preview-edit-backdrop')?.classList.add('hidden');
+    previewEditingIndex = null;
+  }
+
+  function queuePreviewQuestionApply() {
+    clearTimeout(previewEditTimer);
+    previewEditTimer = window.setTimeout(async () => {
+      if (previewEditingIndex === null) return;
+      const form = previewQuestionForm();
+      getCurrentEditor().setForm(form, { markClean: false, statusMessage: 'Saving preview edit…' });
+      await getCurrentEditor().applyToPreview();
+      previewEditDirty = false;
+    }, 500);
+  }
+
+  function handlePreviewQuestionEdit(event) {
+    if (previewEditingIndex === null) return;
+    const field = event.target.closest('[data-preview-edit-field]');
+    if (!field) return;
+    const question = getAppliedPages()[previewEditingIndex];
+    if (!question) return;
+    const key = field.dataset.previewEditField;
+    question[key] = field.type === 'checkbox' ? Boolean(field.checked) : field.value;
+    previewEditDirty = true;
+    queuePreviewQuestionApply();
+  }
+
+  function setupPreviewQuickEdit() {
+    const toggle = document.getElementById('btn-preview-quick-edit');
+    const renderer = document.getElementById('form-renderer');
+    const drawer = document.getElementById('preview-edit-drawer');
+    toggle?.addEventListener('click', togglePreviewQuickEdit);
+    document.getElementById('preview-edit-close')?.addEventListener('click', closePreviewQuestionEditor);
+    document.getElementById('preview-edit-done')?.addEventListener('click', closePreviewQuestionEditor);
+    document.getElementById('preview-edit-full')?.addEventListener('click', () => {
+      closePreviewQuestionEditor();
+      switchTab('editor', true);
+    });
+    document.getElementById('preview-edit-backdrop')?.addEventListener('click', closePreviewQuestionEditor);
+    drawer?.addEventListener('input', handlePreviewQuestionEdit);
+    drawer?.addEventListener('change', handlePreviewQuestionEdit);
+    renderer?.addEventListener('click', event => {
+      const button = event.target.closest('[data-preview-edit]');
+      if (!button) return;
+      event.preventDefault();
+      populatePreviewQuestionEditor(button.dataset.previewEdit);
+    });
   }
 
   function installPreviewSmartPack(container, questions) {
@@ -955,10 +1228,8 @@
   async function fetchAndRenderHelpMd(formPath) {
     setHelpGuideContent('');
     if (!formPath) return;
-    const helpUrl = `https://raw.githubusercontent.com/dsalazarrojas/forms/main/${formPath.replace(/\.(yaml|yml)$/i, '.help.md')}`;
     try {
-      const res = await fetch(helpUrl);
-      if (!res.ok) return;
+      const res = await fetchRepositoryAsset(formPath.replace(/\.(yaml|yml)$/i, '.help.md'));
       let text = await res.text();
       text = text.replace(/<thinking>[\s\S]*?<\/thinking>/g, '').trim();
       if (!text) return;
@@ -983,7 +1254,7 @@
     container.innerHTML = '<p class="text-xs text-slate-400 dark:text-slate-500">Loading related forms...</p>';
 
     try {
-      const response = await fetch(window.GIC_FORMS_INDEX_URL || 'forms-index.json');
+      const response = await fetch(window.GIC_FORMS_FEATURED_URL || '/docs/forms-featured.json');
       if (!response.ok) {
         throw new Error(`Index HTTP ${response.status}`);
       }
@@ -1093,7 +1364,7 @@
       </span>`;
 
     hydrateAppLinks(rawUrl);
-    renderForm(pages);
+    renderForm(pages, currentForm?.settings || {});
     document.getElementById('yaml-code').textContent = currentYaml;
     Prism.highlightElement(document.getElementById('yaml-code'));
     updateSeoContent(title, categorySlug, pages, language);
@@ -1194,7 +1465,7 @@
                 <span class="material-symbols-outlined icon-sm">visibility</span>Preview
               </button>
               <button type="button" data-myforms-action="deploy" data-myform-id="${escapeHtml(item.id)}" class="btn-outline" style="width:auto;padding:8px 12px;">
-                <span class="material-symbols-outlined icon-sm">rocket_launch</span>Share
+                <span class="material-symbols-outlined icon-sm">publish</span>Publish
               </button>
               ${item.formId ? `<button type="button" data-myforms-action="responses" data-myform-id="${escapeHtml(item.id)}" class="btn-outline" style="width:auto;padding:8px 12px;">
                 <span class="material-symbols-outlined icon-sm">inbox</span>Responses
@@ -1310,7 +1581,7 @@
     if (silent && !isExisting) {
       return;
     }
-    if (!isExisting && gate && !gate.hasProAccess() && list.length >= 5) {
+    if (!isExisting && gate && gate.isGated('my_forms_limit') && !gate.hasProAccess() && list.length >= 5) {
       gate.showUpgradeModal('pro', 'my_forms_limit');
       return;
     }
@@ -1456,6 +1727,42 @@
     return 'Something went wrong publishing this form. Please try again.';
   }
 
+  async function ensurePublishedRevision(record, localFormId = currentLocalFormId) {
+    if (!record || !record.formId || !record.mgmtToken) return null;
+    if (record.revision !== undefined && record.revision !== null) return record.revision;
+    const result = await window.GICDeployIntegrations.getForm(record.formId, record.mgmtToken);
+    const revision = result && (result.revision ?? result.document?.revision);
+    if (revision !== undefined && revision !== null) {
+      persistPublishState(localFormId, { revision });
+    }
+    return revision;
+  }
+
+  async function loadConflictDocument(localFormId, document, revision) {
+    if (!document || !Array.isArray(document.questions)) return false;
+    const latestForm = {
+      title: document.title || 'Untitled Survey',
+      questions: document.questions,
+      ...(document.settings ? { settings: document.settings } : {})
+    };
+    const latestYaml = codec().serialize(latestForm, currentFormMeta || {});
+    persistPublishState(localFormId, {
+      revision,
+      ...(document.title ? { title: document.title } : {})
+    });
+    closeShareSheet();
+    await loadYamlDocument(latestYaml, {
+      formPath: currentFormPath,
+      localFormId,
+      category: getCurrentCategorySlug(),
+      updateUrl: false,
+      markOriginal: false,
+      editorStatus: 'Latest published version loaded after a revision conflict.',
+      switchTab: 'editor'
+    });
+    return true;
+  }
+
   function renderSharePublishSuccess(record) {
     if (!record || !record.formId || !record.publishUrl) return;
     const link = document.getElementById('share-publish-link');
@@ -1493,7 +1800,8 @@
     try {
       const record = findMyForm(currentLocalFormId);
       if (record && record.formId && record.mgmtToken) {
-        const result = await window.GICDeployIntegrations.updateForm(record.formId, record.mgmtToken, form, record.revision);
+        const expectedRevision = await ensurePublishedRevision(record);
+        const result = await window.GICDeployIntegrations.updateForm(record.formId, record.mgmtToken, form, expectedRevision);
         const revision = result && (result.revision ?? result.document?.revision);
         persistPublishState(currentLocalFormId, {
           publishStatus: 'live',
@@ -1515,25 +1823,20 @@
       updateResponsesButtonState();
       renderSharePublishSuccess(findMyForm(currentLocalFormId));
       renderMyForms();
+      track('publish_success');
     } catch (error) {
+      track('publish_error', { error: trackErrorCode(error) });
       if (error && error.status === 409 && error.body && error.body.error === 'revision_conflict') {
         if (errorEl) {
-          errorEl.innerHTML = escapeHtml('This form was changed elsewhere — reloading the latest version.');
+          errorEl.innerHTML = escapeHtml('This form was changed elsewhere — loading the latest version.');
           errorEl.classList.remove('hidden');
         }
-        const record = findMyForm(currentLocalFormId);
-        try {
-          const result = await window.GICDeployIntegrations.getForm(record.formId, record.mgmtToken);
-          const document = result && result.document;
-          persistPublishState(currentLocalFormId, {
-            revision: (document && document.revision) ?? error.body.currentRevision,
-            ...(document && document.title ? { title: document.title } : {})
-          });
-        } catch (_) {
-          persistPublishState(currentLocalFormId, { revision: error.body.currentRevision });
+        const loaded = await loadConflictDocument(currentLocalFormId, error.body.document, error.body.currentRevision);
+        if (!loaded) {
+          if (errorEl) errorEl.textContent = 'The latest version could not be loaded. Refresh before publishing again.';
+          setSharePublishUiState('idle');
         }
         renderMyForms();
-        setSharePublishUiState('idle');
         return;
       }
       if (errorEl) {
@@ -1573,8 +1876,63 @@
     button.innerHTML = `<span class="material-symbols-outlined icon-sm">${paused ? 'play_circle' : 'pause_circle'}</span>${paused ? 'Resume' : 'Pause'}`;
   }
 
+  function isPaymentForm(item) {
+    const parsed = safeParseSavedForm(item?.yaml || '');
+    return Boolean(parsed && Array.isArray(parsed.questions) && parsed.questions.some(question => question.type === 'payment'));
+  }
+
+  function renderPaymentAttempts(attempts) {
+    const container = document.getElementById('payment-attempts');
+    if (!container) return;
+    const rows = Array.isArray(attempts) ? attempts : [];
+    if (!rows.length) {
+      container.innerHTML = '<p class="text-xs text-slate-600 dark:text-slate-300">No Checkout attempts yet.</p>';
+      return;
+    }
+    container.innerHTML = `<h4 class="mb-2 text-xs font-semibold text-slate-800 dark:text-slate-100">Recent payment attempts</h4><div class="overflow-x-auto"><table class="w-full text-left text-xs"><caption class="sr-only">Payment attempts</caption><thead><tr class="border-b border-amber-200 dark:border-amber-900/60"><th class="px-2 py-2">Status</th><th class="px-2 py-2">Amount</th><th class="px-2 py-2">Created</th><th class="px-2 py-2">Fulfillment</th></tr></thead><tbody>${rows.map(attempt => `<tr class="border-b border-amber-100 dark:border-amber-900/40"><th scope="row" class="px-2 py-2 font-medium">${escapeHtml(attempt.status || 'unknown')}</th><td class="px-2 py-2">${escapeHtml(formatPaymentAmount({ amount_minor: attempt.amountMinor, currency: attempt.currency }))} ${escapeHtml(String(attempt.currency || '').toUpperCase())}</td><td class="px-2 py-2">${escapeHtml(formatSavedAt(attempt.createdAt))}</td><td class="px-2 py-2">${escapeHtml(attempt.fulfillmentState || (attempt.finalized ? 'finalized' : 'pending'))}${attempt.fulfillmentError ? ` — ${escapeHtml(attempt.fulfillmentError)}` : ''}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+
+  function renderPaymentManagement(status, attempts, errorMessage) {
+    const statusEl = document.getElementById('payment-management-status');
+    const webhookEl = document.getElementById('payment-management-webhook');
+    const section = document.getElementById('payment-management');
+    if (!section) return;
+    if (errorMessage) {
+      if (statusEl) statusEl.textContent = errorMessage;
+      renderPaymentAttempts([]);
+      return;
+    }
+    const configured = Boolean(status?.configured);
+    if (statusEl) statusEl.textContent = configured
+      ? `Configured (key version ${Number(status.keyVersion) || 1}${status.updatedAt ? ` · updated ${formatSavedAt(status.updatedAt)}` : ''}). Secrets are not displayed.`
+      : 'Not configured. Add the restricted key and webhook signing secret to enable Checkout.';
+    if (webhookEl) webhookEl.textContent = `Webhook endpoint: https://f.gic.mx/f/${encodeURIComponent(responsesPanelState.formId)}/payment/webhook`;
+    renderPaymentAttempts(attempts);
+  }
+
+  async function loadPaymentManagement() {
+    const section = document.getElementById('payment-management');
+    if (!section || !responsesPanelState.paymentEnabled) return;
+    section.classList.remove('hidden');
+    const statusEl = document.getElementById('payment-management-status');
+    if (statusEl) statusEl.textContent = 'Loading payment configuration…';
+    try {
+      const [status, attempts] = await Promise.all([
+        window.GICDeployIntegrations.getPaymentConfigStatus(responsesPanelState.formId, responsesPanelState.mgmtToken),
+        window.GICDeployIntegrations.listPaymentAttempts(responsesPanelState.formId, responsesPanelState.mgmtToken, 50)
+      ]);
+      if (!responsesPanelState.paymentEnabled) return;
+      responsesPanelState.paymentStatus = status;
+      renderPaymentManagement(status, attempts.attempts, '');
+    } catch (error) {
+      renderPaymentManagement(null, [], friendlyPublishError(error));
+    }
+  }
+
   async function openResponsesPanel(myFormsItem) {
-    responsesPanelState = { formId: myFormsItem.formId, mgmtToken: myFormsItem.mgmtToken, cursor: null, items: [], hasMore: false, localFormId: myFormsItem.id };
+    track('responses_view');
+    stopResponsesBackfillPolling();
+    responsesPanelState = { formId: myFormsItem.formId, mgmtToken: myFormsItem.mgmtToken, cursor: null, items: [], hasMore: false, localFormId: myFormsItem.id, insights: null, loading: false, error: null, samplePage: 0, backfillTimer: null, generation: (responsesPanelState.generation || 0) + 1, filters: { dateFrom: '', dateTo: '', filterQid: '', filterValue: '' }, paymentEnabled: isPaymentForm(myFormsItem), paymentStatus: null };
     const title = document.getElementById('responses-panel-title');
     if (title) title.innerHTML = `Responses: ${escapeHtml(myFormsItem.title || 'Untitled Survey')}`;
     updateResponsesPauseButton(myFormsItem.publishStatus);
@@ -1585,10 +1943,14 @@
     }
     const overlay = document.getElementById('responses-overlay');
     if (overlay) overlay.classList.remove('hidden');
-    await loadResponsesPage();
+    const paymentSection = document.getElementById('payment-management');
+    if (paymentSection) paymentSection.classList.toggle('hidden', !responsesPanelState.paymentEnabled);
+    await Promise.all([loadResponsesDashboard(), loadPaymentManagement()]);
   }
 
   function closeResponsesPanel() {
+    stopResponsesBackfillPolling();
+    responsesPanelState.generation += 1;
     const panel = document.getElementById('panel-responses');
     if (panel) {
       panel.classList.remove('translate-x-0');
@@ -1687,15 +2049,6 @@
       switchTab('editor', true);
     });
 
-    document.getElementById('create-yaml-toggle')?.addEventListener('click', () => {
-      const wrap = document.getElementById('create-yaml-wrap');
-      const toggle = document.getElementById('create-yaml-toggle');
-      if (!wrap) return;
-      const isHidden = wrap.classList.toggle('hidden');
-      if (toggle) toggle.textContent = isHidden ? 'View YAML' : 'Hide YAML';
-    });
-
-    document.getElementById('btn-load-generated')?.addEventListener('click', closeCreateSheet);
   }
 
   function setupYamlSourceModalHandlers() {
@@ -1707,32 +2060,145 @@
     if (overlay) overlay.addEventListener('click', closeYamlSourceModal);
   }
 
-  async function loadResponsesPage(append) {
-    const body = document.getElementById('responses-list-body');
-    try {
-      const result = await window.GICDeployIntegrations.listResponses(responsesPanelState.formId, responsesPanelState.mgmtToken, { limit: 25, cursor: append ? responsesPanelState.cursor : null });
-      responsesPanelState.items = append ? responsesPanelState.items.concat(result.responses) : result.responses;
-      responsesPanelState.cursor = result.cursor;
-      responsesPanelState.hasMore = result.hasMore;
-      renderResponsesList();
-    } catch (_) {
-      if (body) body.innerHTML = '<p class="text-sm text-slate-500 dark:text-slate-400">Couldn’t load responses — try again.</p>';
+  function updateResponsesLoadMore() {
+    const loadMore = document.getElementById('responses-load-more-btn');
+    if (!loadMore) return;
+    loadMore.classList.toggle('hidden', !responsesPanelState.hasMore);
+    loadMore.disabled = responsesPanelState.loading;
+    loadMore.textContent = responsesPanelState.loading ? 'Loading…' : 'Load more responses';
+  }
+
+  function stopResponsesBackfillPolling() {
+    if (responsesPanelState.backfillTimer) {
+      clearTimeout(responsesPanelState.backfillTimer);
+      responsesPanelState.backfillTimer = null;
     }
   }
 
-  function renderResponsesList() {
+  function scheduleResponsesBackfillPoll() {
+    const backfill = responsesPanelState.insights?.backfill;
+    if (!responsesPanelState.formId || responsesPanelState.error || !backfill || backfill.complete || responsesPanelState.backfillTimer) return;
+    const generation = responsesPanelState.generation;
+    responsesPanelState.backfillTimer = setTimeout(async () => {
+      responsesPanelState.backfillTimer = null;
+      if (responsesPanelState.generation !== generation || !responsesPanelState.formId) return;
+      await loadResponsesDashboard({ resetList: false, reloadInsights: true, listResponses: false });
+    }, 1500);
+  }
+
+  async function loadResponsesDashboard({ resetList = true, reloadInsights = true, listResponses = true } = {}) {
     const body = document.getElementById('responses-list-body');
-    const loadMore = document.getElementById('responses-load-more-btn');
-    if (!body) return;
-    if (!responsesPanelState.items.length) {
-      body.innerHTML = '<div class="rounded-xl border border-dashed border-slate-300 p-5 text-center dark:border-slate-700"><p class="text-sm text-slate-500 dark:text-slate-400">No responses yet. Share your form to get your first one.</p><button type="button" data-responses-share class="btn-outline mt-3" style="width:auto;padding:7px 12px;font-size:12px;">Share form</button></div>';
-    } else {
-      body.innerHTML = responsesPanelState.items.map(item => {
-        const answerSummary = Object.entries(item.answers || {}).slice(0, 3).map(([key, value]) => `${escapeHtml(key)}: ${escapeHtml(Array.isArray(value) ? value.join(', ') : value)}`).join(' · ');
-        return `<div class="flex items-start justify-between gap-3 border-b border-slate-200 py-3 last:border-0 dark:border-slate-800"><div class="min-w-0"><p class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(formatSavedAt(item.submittedAt))}</p><p class="mt-1 truncate text-sm text-slate-700 dark:text-slate-200">${answerSummary || 'No answers recorded'}</p></div><button type="button" data-response-key="${escapeHtml(item.key)}" class="btn-outline flex-shrink-0" style="width:auto;padding:6px 10px;font-size:12px;">Delete</button></div>`;
-      }).join('');
+    if (responsesPanelState.loading) return;
+    if (resetList) {
+      responsesPanelState.cursor = null;
+      responsesPanelState.items = [];
+      responsesPanelState.hasMore = false;
+      responsesPanelState.samplePage = 0;
     }
-    if (loadMore) loadMore.classList.toggle('hidden', !responsesPanelState.hasMore);
+    responsesPanelState.loading = true;
+    responsesPanelState.error = null;
+    updateResponsesLoadMore();
+    if (body && (reloadInsights || !responsesPanelState.insights)) body.innerHTML = '<p class="text-sm text-slate-500 dark:text-slate-400" role="status">Loading responses and insights…</p>';
+    try {
+      const insightsPromise = reloadInsights || !responsesPanelState.insights
+        ? window.GICDeployIntegrations.getResponseInsights(responsesPanelState.formId, responsesPanelState.mgmtToken, { ...responsesPanelState.filters, samplePage: responsesPanelState.samplePage })
+        : Promise.resolve(responsesPanelState.insights);
+      const recent = listResponses ? await window.GICDeployIntegrations.listResponses(responsesPanelState.formId, responsesPanelState.mgmtToken, {
+        limit: 25,
+        ...(resetList || !responsesPanelState.cursor ? {} : { cursor: responsesPanelState.cursor })
+      }) : null;
+      responsesPanelState.insights = await insightsPromise;
+      if (recent) {
+        responsesPanelState.items = resetList ? (recent.responses || []) : responsesPanelState.items.concat(recent.responses || []);
+        responsesPanelState.cursor = recent.cursor;
+        responsesPanelState.hasMore = recent.hasMore;
+      }
+      renderInsightsDashboard();
+    } catch (error) {
+      responsesPanelState.error = error;
+      stopResponsesBackfillPolling();
+      if (body) body.innerHTML = `<div class="border border-red-200 bg-red-50 p-4 text-sm text-red-700 dark:border-red-900/60 dark:bg-red-950/30 dark:text-red-300" role="alert"><p>${escapeHtml(error.message || 'Couldn’t load responses — try again.')}</p><button type="button" data-responses-retry class="btn-outline mt-3" style="width:auto;padding:6px 10px;font-size:12px;">Try again</button></div>`;
+    } finally {
+      responsesPanelState.loading = false;
+      updateResponsesLoadMore();
+    }
+  }
+
+  function renderInsightChoices(question, total) {
+    const choices = Array.isArray(question.choices) ? question.choices : [];
+    if (!choices.length) return '<p class="text-sm text-slate-500 dark:text-slate-400">No answers recorded yet.</p>';
+    return `<div class="space-y-2" role="group" aria-label="${escapeHtml(question.label)} response distribution">${choices.map(choice => {
+      const width = Math.min(100, Math.max(0, Number(choice.percentage) || 0));
+      return `<div><div class="mb-1 flex items-center justify-between gap-3 text-xs"><span class="min-w-0 truncate text-slate-700 dark:text-slate-200">${escapeHtml(choice.label)}</span><span class="shrink-0 text-slate-500 dark:text-slate-400">${choice.count} · ${choice.percentage}%</span></div><div class="h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" aria-hidden="true"><div class="h-full rounded-full bg-primary" style="width:${width}%"></div></div></div>`;
+    }).join('')}</div><p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Percent of ${total} filtered response${total === 1 ? '' : 's'}.</p>`;
+  }
+
+  function renderInsightQuestion(question, total) {
+    let content = '';
+    if (question.choices) content = renderInsightChoices(question, total);
+    else if (question.numeric) {
+      const numeric = question.numeric;
+      content = numeric.count ? `<dl class="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4"><div><dt class="text-xs text-slate-500 dark:text-slate-400">Min</dt><dd class="mt-1 font-medium text-slate-900 dark:text-slate-100">${numeric.min}</dd></div><div><dt class="text-xs text-slate-500 dark:text-slate-400">Max</dt><dd class="mt-1 font-medium text-slate-900 dark:text-slate-100">${numeric.max}</dd></div><div><dt class="text-xs text-slate-500 dark:text-slate-400">Mean</dt><dd class="mt-1 font-medium text-slate-900 dark:text-slate-100">${Number(numeric.mean).toFixed(2)}</dd></div><div><dt class="text-xs text-slate-500 dark:text-slate-400">Median</dt><dd class="mt-1 font-medium text-slate-900 dark:text-slate-100">${numeric.median}</dd></div></dl>` : '<p class="text-sm text-slate-500 dark:text-slate-400">No numeric answers recorded yet.</p>';
+    } else if (question.text) {
+      const items = question.text.items || [];
+      const hasTextSamples = question.text.hasMore || responsesPanelState.samplePage > 0;
+      const sampleControls = hasTextSamples ? `<div class="mt-3 flex items-center justify-between gap-3" aria-label="Text sample pagination"><button type="button" data-text-sample-prev class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;" ${responsesPanelState.samplePage === 0 ? 'disabled' : ''}>Previous</button><span class="text-xs text-slate-500 dark:text-slate-400" aria-live="polite">Sample page ${responsesPanelState.samplePage + 1}</span><button type="button" data-text-sample-next class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;" ${question.text.hasMore ? '' : 'disabled'}>Next</button></div>` : '';
+      content = items.length ? `<div class="space-y-2">${items.map(item => `<div class="border-b border-slate-200 pb-2 text-sm last:border-0 dark:border-slate-800"><p class="text-slate-700 dark:text-slate-200">${escapeHtml(item.value)}</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">${escapeHtml(formatSavedAt(item.submittedAt))}</p></div>`).join('')}</div>${sampleControls}` : `<p class="text-sm text-slate-500 dark:text-slate-400">No text answers recorded yet.</p>${sampleControls}`;
+    } else return '';
+    return `<section class="mb-4 border-b border-slate-200 pb-4 last:mb-0 last:border-0 last:pb-0 dark:border-slate-800"><h3 class="mb-3 text-sm font-medium text-slate-900 dark:text-slate-100">${escapeHtml(question.label)}</h3>${content}</section>`;
+  }
+
+  function renderRecentResponses() {
+    if (!responsesPanelState.items.length) return '<div class="border-t border-slate-200 pt-4 dark:border-slate-800"><p class="text-sm text-slate-500 dark:text-slate-400">No responses yet. Publish your form to get your first one.</p></div>';
+    return `<section class="border-t border-slate-200 pt-4 dark:border-slate-800"><h3 class="mb-2 text-sm font-medium text-slate-900 dark:text-slate-100">Recent responses</h3><div>${responsesPanelState.items.map((item, index) => {
+      const details = Array.isArray(item.answerDetails) ? item.answerDetails : [];
+      const summary = details.slice(0, 2).map(detail => Array.isArray(detail.value) ? detail.value.join(', ') : detail.value).filter(value => value !== null && value !== undefined && value !== '').join(' · ');
+      return `<div class="flex items-center justify-between gap-3 border-b border-slate-200 py-3 last:border-0 dark:border-slate-800"><div class="min-w-0"><p class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(formatSavedAt(item.submittedAt))}</p><p class="mt-1 truncate text-sm text-slate-700 dark:text-slate-200">${escapeHtml(summary || 'No answers recorded')}</p></div><div class="flex shrink-0 gap-2"><button type="button" data-response-view="${index}" class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;">View</button><button type="button" data-response-delete="${escapeHtml(item.key || item.responseKey)}" class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;">Delete</button></div></div>`;
+    }).join('')}</div>${responsesPanelState.hasMore ? `<p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Loaded ${responsesPanelState.items.length} responses. Load more to continue.</p>` : `<p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Loaded ${responsesPanelState.items.length} responses.</p>`}</section>`;
+  }
+
+  function renderInsightsDashboard() {
+    const body = document.getElementById('responses-list-body');
+    const detail = document.getElementById('response-detail');
+    if (!body || !responsesPanelState.insights) return;
+    if (detail) detail.classList.add('hidden');
+    body.classList.remove('hidden');
+    const data = responsesPanelState.insights;
+    const questions = Array.isArray(data.questions) ? data.questions : [];
+    const filterSelect = document.getElementById('responses-filter-qid');
+    if (filterSelect) {
+      const selected = responsesPanelState.filters.filterQid;
+      filterSelect.innerHTML = '<option value="">All questions</option>' + questions.map(question => `<option value="${escapeHtml(question.qid)}">${escapeHtml(question.label)}</option>`).join('');
+      filterSelect.value = selected;
+    }
+    const selectedQuestion = questions.find(question => question.qid === responsesPanelState.filters.filterQid);
+    const filterValues = document.getElementById('responses-filter-values');
+    if (filterValues) filterValues.innerHTML = (selectedQuestion?.choices || []).map(choice => `<option value="${escapeHtml(choice.value)}">${escapeHtml(choice.label || choice.value)}</option>`).join('');
+    const filterValue = document.getElementById('responses-filter-value');
+    if (filterValue) filterValue.setAttribute('list', 'responses-filter-values');
+    const buckets = Array.isArray(data.timeBuckets) ? data.timeBuckets : [];
+    const maxBucket = Math.max(1, ...buckets.map(bucket => bucket.count));
+    const timeline = buckets.length ? `<section class="mb-5" aria-labelledby="responses-timeline-title"><h3 id="responses-timeline-title" class="mb-3 text-sm font-medium text-slate-900 dark:text-slate-100">Responses over time</h3><div class="space-y-2" aria-hidden="true"><div class="flex items-end gap-1" style="min-height:96px">${buckets.map(bucket => `<div class="flex min-w-0 flex-1 flex-col items-center justify-end gap-1"><span class="text-xs text-slate-500 dark:text-slate-400">${bucket.count}</span><div class="w-full rounded-t bg-primary" style="height:${Math.max(4, Math.round((bucket.count / maxBucket) * 72))}px"></div></div>`).join('')}</div></div><div class="mt-3 overflow-x-auto"><table class="w-full text-left text-xs"><caption class="sr-only">Responses per time bucket</caption><thead><tr class="border-b border-slate-200 dark:border-slate-800"><th scope="col" class="px-2 py-2 font-medium text-slate-600 dark:text-slate-300">Time</th><th scope="col" class="px-2 py-2 text-right font-medium text-slate-600 dark:text-slate-300">Responses</th></tr></thead><tbody>${buckets.map(bucket => `<tr class="border-b border-slate-100 dark:border-slate-800/60"><th scope="row" class="px-2 py-2 font-normal text-slate-700 dark:text-slate-200">${escapeHtml(bucket.bucket)}</th><td class="px-2 py-2 text-right text-slate-700 dark:text-slate-200">${bucket.count}</td></tr>`).join('')}</tbody></table></div></section>` : '';
+    const questionHtml = questions.map(question => renderInsightQuestion(question, data.responseCount)).join('');
+    const empty = !data.responseCount ? `<div class="mb-5 border-b border-slate-200 pb-5 text-center dark:border-slate-800" role="status"><p class="text-sm text-slate-500 dark:text-slate-400">${data.totalCount ? 'No responses match these exact filters.' : 'No responses yet. Publish your form to get your first one.'}</p></div>` : '';
+    const backfill = data.backfill && !data.backfill.complete ? `<p class="mb-4 border border-amber-200 bg-amber-50 p-3 text-xs text-amber-800 dark:border-amber-900/60 dark:bg-amber-950/30 dark:text-amber-200" role="status">Insights are still indexing older responses (${data.backfill.indexedCount || 0} indexed). This view will update automatically.</p>` : '';
+    if (data.backfill?.complete) stopResponsesBackfillPolling();
+    else if (data.backfill) scheduleResponsesBackfillPoll();
+    const filterQuestion = data.filter ? questions.find(question => question.qid === data.filter.qid) : null;
+    const filterSummary = data.filter ? `${escapeHtml(data.filter.value)} · ${escapeHtml(filterQuestion?.label || 'Selected question')}` : 'All answers';
+    body.innerHTML = `${backfill}<div class="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-4"><div class="rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900"><p class="text-xs text-slate-500 dark:text-slate-400">Responses</p><p class="mt-1 text-2xl font-semibold text-slate-900 dark:text-slate-100">${data.responseCount}</p></div><div class="rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900"><p class="text-xs text-slate-500 dark:text-slate-400">In date range</p><p class="mt-1 text-2xl font-semibold text-slate-900 dark:text-slate-100">${data.totalCount}</p></div><div class="col-span-2 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900"><p class="text-xs text-slate-500 dark:text-slate-400">Filter</p><p class="mt-1 truncate text-sm font-medium text-slate-900 dark:text-slate-100">${filterSummary}</p></div></div>${empty}${timeline}${questionHtml}${renderRecentResponses()}`;
+    updateResponsesLoadMore();
+  }
+
+  function showResponseDetail(item) {
+    const body = document.getElementById('responses-list-body');
+    const detail = document.getElementById('response-detail');
+    const detailBody = document.getElementById('response-detail-body');
+    if (!body || !detail || !detailBody) return;
+    body.classList.add('hidden');
+    detail.classList.remove('hidden');
+    const answers = Array.isArray(item.answerDetails) ? item.answerDetails : [];
+    detailBody.innerHTML = `<p class="mb-3 text-xs text-slate-500 dark:text-slate-400">${escapeHtml(formatSavedAt(item.submittedAt))}</p>${answers.length ? `<dl class="divide-y divide-slate-200 dark:divide-slate-800">${answers.map((answer, index) => { const rawLabel = String(answer.label || `Answer ${index + 1}`).trim(); const removed = Boolean(answer.removed) || /\(removed\)$/i.test(rawLabel); const label = rawLabel.replace(/\s*\(removed\)$/i, ''); const upload = answer.upload; const value = upload ? `<span>${escapeHtml(upload.filename || 'Uploaded file')} (${escapeHtml(upload.contentType || 'file')}, ${Number(upload.bytes || 0)} bytes)</span> <button type="button" class="btn-outline" style="width:auto;padding:4px 8px;font-size:12px;" data-response-upload-download="${escapeHtml(upload.uploadId)}">Download</button>` : escapeHtml(Array.isArray(answer.value) ? answer.value.join(', ') : (answer.value ?? '')); return `<div class="py-3"><dt class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(label)}${removed ? ' (removed)' : ''}</dt><dd class="mt-1 break-words text-sm text-slate-800 dark:text-slate-200">${value}</dd></div>`; }).join('')}</dl>` : '<p class="text-sm text-slate-500 dark:text-slate-400">No answers recorded.</p>'}`;
   }
 
   function setupResponsesPanelHandlers() {
@@ -1741,23 +2207,135 @@
     const loadMore = document.getElementById('responses-load-more-btn');
     const pauseButton = document.getElementById('responses-pause-btn');
     const exportButton = document.getElementById('responses-export-btn');
+    const printButton = document.getElementById('responses-print-btn');
+    const refreshButton = document.getElementById('responses-refresh-btn');
+    const paymentRefreshButton = document.getElementById('payment-management-refresh');
+    const paymentSaveButton = document.getElementById('payment-config-save');
+    const paymentRotateButton = document.getElementById('payment-config-rotate');
+    const paymentRemoveButton = document.getElementById('payment-config-remove');
+    const paymentWebhookCopyButton = document.getElementById('payment-webhook-copy');
+    const detailClose = document.getElementById('response-detail-close');
+    const detailBody = document.getElementById('response-detail-body');
     const body = document.getElementById('responses-list-body');
     if (closeButton) closeButton.addEventListener('click', closeResponsesPanel);
     if (overlay) overlay.addEventListener('click', closeResponsesPanel);
-    if (loadMore) loadMore.addEventListener('click', () => loadResponsesPage(true));
+    if (loadMore) loadMore.addEventListener('click', () => loadResponsesDashboard({ resetList: false, reloadInsights: false }));
+    const filterSelect = document.getElementById('responses-filter-qid');
+    if (filterSelect) filterSelect.addEventListener('change', () => {
+      const selected = responsesPanelState.insights?.questions?.find(question => question.qid === filterSelect.value);
+      const filterValues = document.getElementById('responses-filter-values');
+      if (filterValues) filterValues.innerHTML = (selected?.choices || []).map(choice => `<option value="${escapeHtml(choice.value)}">${escapeHtml(choice.label || choice.value)}</option>`).join('');
+    });
+    if (refreshButton) refreshButton.addEventListener('click', async () => {
+      responsesPanelState.filters = {
+        dateFrom: document.getElementById('responses-filter-from')?.value || '',
+        dateTo: document.getElementById('responses-filter-to')?.value || '',
+        filterQid: document.getElementById('responses-filter-qid')?.value || '',
+        filterValue: document.getElementById('responses-filter-value')?.value || ''
+      };
+      await loadResponsesDashboard();
+    });
+    if (printButton) printButton.addEventListener('click', () => {
+      document.body.classList.add('printing-responses');
+      const clear = () => { document.body.classList.remove('printing-responses'); window.removeEventListener('afterprint', clear); };
+      window.addEventListener('afterprint', clear);
+      window.print();
+    });
+    if (detailClose) detailClose.addEventListener('click', () => {
+      document.getElementById('response-detail')?.classList.add('hidden');
+      document.getElementById('responses-list-body')?.classList.remove('hidden');
+    });
+    if (paymentRefreshButton) paymentRefreshButton.addEventListener('click', () => loadPaymentManagement());
+    if (paymentWebhookCopyButton) paymentWebhookCopyButton.addEventListener('click', async () => {
+      const url = `https://f.gic.mx/f/${encodeURIComponent(responsesPanelState.formId)}/payment/webhook`;
+      const copied = await copyText(url);
+      paymentWebhookCopyButton.textContent = copied ? 'Copied' : 'Copy failed';
+      setTimeout(() => { paymentWebhookCopyButton.textContent = 'Copy URL'; }, 1400);
+    });
+
+    const savePaymentCredentials = async rotate => {
+      const secretInput = document.getElementById('payment-secret-key');
+      const webhookInput = document.getElementById('payment-webhook-secret');
+      const secretKey = secretInput?.value || '';
+      const webhookSecret = webhookInput?.value || '';
+      if (!secretKey || !webhookSecret) {
+        window.alert('Enter both Stripe secrets before saving.');
+        return;
+      }
+      if (secretInput) secretInput.value = '';
+      if (webhookInput) webhookInput.value = '';
+      try {
+        const save = rotate
+          ? window.GICDeployIntegrations.rotatePayment
+          : window.GICDeployIntegrations.configurePayment;
+        await save(responsesPanelState.formId, responsesPanelState.mgmtToken, secretKey, webhookSecret);
+        await loadPaymentManagement();
+      } catch (error) {
+        renderPaymentManagement(null, [], friendlyPublishError(error));
+      } finally {
+        // Keep this invariant even if an adapter throws before its request is sent.
+        if (secretInput) secretInput.value = '';
+        if (webhookInput) webhookInput.value = '';
+      }
+    };
+    if (paymentSaveButton) paymentSaveButton.addEventListener('click', () => savePaymentCredentials(false));
+    if (paymentRotateButton) paymentRotateButton.addEventListener('click', () => {
+      if (window.confirm('Rotate the stored Stripe credentials? Pending attempts may need to finish first.')) savePaymentCredentials(true);
+    });
+    if (paymentRemoveButton) paymentRemoveButton.addEventListener('click', async () => {
+      if (!window.confirm('Remove Stripe credentials from this form?')) return;
+      try {
+        await window.GICDeployIntegrations.removePayment(responsesPanelState.formId, responsesPanelState.mgmtToken);
+        await loadPaymentManagement();
+      } catch (error) {
+        renderPaymentManagement(null, [], friendlyPublishError(error));
+      }
+    });
+    if (detailBody) detailBody.addEventListener('click', async event => {
+      const button = event.target.closest('[data-response-upload-download]');
+      if (!button) return;
+      button.disabled = true;
+      try {
+        const result = await window.GICDeployIntegrations.getResponseUploadDownload(responsesPanelState.formId, responsesPanelState.mgmtToken, button.dataset.responseUploadDownload);
+        if (!result?.url) throw new Error('Download is unavailable');
+        window.open(result.url, '_blank', 'noopener');
+      } catch (error) {
+        window.alert(friendlyPublishError(error));
+      } finally {
+        button.disabled = false;
+      }
+    });
     if (body) body.addEventListener('click', async event => {
+      const retryButton = event.target.closest('[data-responses-retry]');
+      if (retryButton) {
+        await loadResponsesDashboard();
+        return;
+      }
+      const sampleButton = event.target.closest('[data-text-sample-prev], [data-text-sample-next]');
+      if (sampleButton) {
+        const direction = sampleButton.hasAttribute('data-text-sample-next') ? 1 : -1;
+        responsesPanelState.samplePage = Math.max(0, responsesPanelState.samplePage + direction);
+        await loadResponsesDashboard({ resetList: false, reloadInsights: true, listResponses: false });
+        return;
+      }
       if (event.target.closest('[data-responses-share]')) {
         closeResponsesPanel();
         openShareSheet();
         return;
       }
-      const deleteButton = event.target.closest('[data-response-key]');
+      const viewButton = event.target.closest('[data-response-view]');
+      if (viewButton) {
+        const item = responsesPanelState.items[Number(viewButton.dataset.responseView)];
+        if (item) showResponseDetail(item);
+        return;
+      }
+      const deleteButton = event.target.closest('[data-response-delete]');
       if (!deleteButton || !window.confirm('Delete this response?')) return;
-      const key = deleteButton.dataset.responseKey;
+      const key = deleteButton.dataset.responseDelete;
       try {
         await window.GICDeployIntegrations.deleteResponse(responsesPanelState.formId, responsesPanelState.mgmtToken, key);
-        responsesPanelState.items = responsesPanelState.items.filter(item => item.key !== key);
-        renderResponsesList();
+        responsesPanelState.items = responsesPanelState.items.filter(item => (item.key || item.responseKey) !== key);
+        await loadResponsesDashboard();
       } catch (error) {
         window.alert(friendlyPublishError(error));
       }
@@ -1765,8 +2343,13 @@
     if (pauseButton) pauseButton.addEventListener('click', async () => {
       const resume = pauseButton.dataset.publishStatus === 'paused';
       try {
-        const result = await window.GICDeployIntegrations.pauseForm(responsesPanelState.formId, responsesPanelState.mgmtToken, resume);
-        persistPublishState(responsesPanelState.localFormId, { publishStatus: result.status });
+        const record = findMyForm(responsesPanelState.localFormId);
+        const expectedRevision = await ensurePublishedRevision(record, responsesPanelState.localFormId);
+        const result = await window.GICDeployIntegrations.pauseForm(responsesPanelState.formId, responsesPanelState.mgmtToken, resume, expectedRevision);
+        persistPublishState(responsesPanelState.localFormId, {
+          publishStatus: result.status,
+          ...(result.revision !== undefined && result.revision !== null ? { revision: result.revision } : {})
+        });
         updateResponsesPauseButton(result.status);
         renderMyForms();
         if (currentLocalFormId === responsesPanelState.localFormId) renderSharePublishSuccess(findMyForm(currentLocalFormId));
@@ -1785,6 +2368,7 @@
         anchor.click();
         document.body.removeChild(anchor);
         URL.revokeObjectURL(url);
+        track('file_download', { format: 'responses_csv' });
       } catch (error) {
         window.alert(friendlyPublishError(error));
       }
@@ -1854,6 +2438,13 @@
             </button>
           </div>
           <p class="mt-2 text-xs">${escapeHtml(options.url)}</p>` : ''}
+        ${options?.responsesUrl ? `
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <a href="${escapeHtml(options.responsesUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="width:auto;padding:8px 12px;">
+              <span class="material-symbols-outlined icon-sm">table_view</span>Open responses page
+            </a>
+          </div>
+          <p class="mt-2 text-xs">Responses: ${escapeHtml(options.responsesUrl)} — sign in with the password you chose. Data is stored in your Cloudflare D1 database.</p>` : ''}
       </div>`;
 
     if (options?.url) {
@@ -1891,62 +2482,66 @@
     const form = currentEditor.getForm();
     const yaml = currentEditor.buildYaml();
     const desiredWorkerName = sanitizeWorkerName(workerNameField?.value || codec().generateSlug(form.title || 'gic-form').replace(/_/g, '-'));
+    // Auto-generated names are remembered per form slug so a re-deploy targets the same Worker and the
+    // same D1 database (responses are never split across databases or wiped).
+    const autoNameKey = `gic-cf-auto-worker:${desiredWorkerName}`;
     const workerName = workerNameField?.value.trim()
       ? desiredWorkerName
-      : `${desiredWorkerName}-${Date.now().toString(36)}`;
+      : (localStorage.getItem(autoNameKey) || `${desiredWorkerName}-${Date.now().toString(36)}`);
+    if (!workerNameField?.value.trim()) {
+      localStorage.setItem(autoNameKey, workerName);
+    }
 
     if (workerNameField) {
       workerNameField.value = workerName;
     }
 
     const webhooks = getDeployWebhooks();
+    const responsesPassword = document.getElementById('cf-responses-password')?.value || '';
+    const minPasswordLength = window.GICCloudflareWorker.OWNER_PASSWORD_MIN_LENGTH || 10;
+    if (responsesPassword.length < minPasswordLength) {
+      setDeployStatus({ type: 'error', message: `Choose a responses page password of at least ${minPasswordLength} characters. It protects /responses on your deployed form.` });
+      return;
+    }
     const script = window.GICCloudflareWorker.createWorkerScript(form, { yaml, webhooks });
-    const endpoint = `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(accountId)}/workers/scripts/${encodeURIComponent(workerName)}`;
-    const metadata = {
-      main_module: 'worker.js',
-      compatibility_date: '2024-01-01'
-    };
-    const payloadBody = new FormData();
-    payloadBody.append('metadata', JSON.stringify(metadata));
-    payloadBody.append('worker.js', new Blob([script], { type: 'application/javascript' }), 'worker.js');
+
+    const bridgeReady = Boolean(window.GICDeployIntegrations && window.GICDeployIntegrations.getBridgeUrl && window.GICDeployIntegrations.getBridgeUrl());
+    if (!bridgeReady) {
+      setDeployStatus({ type: 'error', headline: 'One-click deploy unavailable', message: 'The GIC bridge is not configured, and the Cloudflare API cannot be called directly from a browser. Use "Download project" below to deploy with wrangler instead.' });
+      return;
+    }
 
     if (deployButton) {
       deployButton.disabled = true;
       deployButton.classList.add('opacity-70', 'cursor-not-allowed');
     }
-    setDeployStatus({ type: 'info', headline: 'Deploying…', message: 'Uploading the generated Worker script to Cloudflare.' });
+    track('cloudflare_deploy_start');
+    setDeployStatus({ type: 'info', headline: 'Deploying…', message: 'Creating (or reusing) your D1 database, then uploading the Worker to Cloudflare.' });
 
     try {
-      const response = await fetch(endpoint, {
-        method: 'PUT',
-        headers: {
-          Authorization: `Bearer ${apiToken}`
-        },
-        body: payloadBody
+      // Finds/creates the account's `gic-form-<name>` D1 database (never wipes an existing one), then
+      // uploads the Worker with the D1 binding and the password-hash secret.
+      const { database, payload, subdomain: accountSubdomain } = await window.GICCloudflareWorker.deployWorker({
+        accountId,
+        apiToken,
+        workerName,
+        script,
+        password: responsesPassword
       });
 
-      const responseText = await response.text();
-      let payload = {};
-      try {
-        payload = responseText ? JSON.parse(responseText) : {};
-      } catch (_) {
-        payload = { message: responseText };
-      }
-
-      if (!response.ok || payload.success === false) {
-        throw new Error(extractDeployError(response.status, payload));
-      }
-
-      const deployedUrl = inferDeployUrl(workerName, subdomain, payload);
+      const deployedUrl = inferDeployUrl(workerName, subdomain || accountSubdomain, payload);
       localStorage.setItem('gic-last-deployed-url', deployedUrl);
       hydrateAppLinks(deployedUrl);
       setDeployStatus({
         type: 'success',
-        message: 'Your questionnaire is now deployed to Cloudflare Workers.',
-        url: deployedUrl
+        message: `Your questionnaire is live on Cloudflare Workers. Responses are stored in the D1 database "${database.name}" in your own Cloudflare account${database.created ? ' (created now)' : ' (existing database reused)'}.`,
+        url: deployedUrl,
+        responsesUrl: `${deployedUrl.replace(/\/+$/, '')}/responses`
       });
       currentEditor.setStatus(`Deployed to Cloudflare Workers: ${deployedUrl}`);
+      track('cloudflare_deploy_success');
     } catch (error) {
+      track('cloudflare_deploy_error', { error: trackErrorCode(error) });
       setDeployStatus({ type: 'error', message: error.message || 'Deployment failed.' });
     } finally {
       if (deployButton) {
@@ -1954,6 +2549,22 @@
         deployButton.classList.remove('opacity-70', 'cursor-not-allowed');
       }
     }
+  }
+
+  /** Secondary path: zip (worker.js, wrangler.toml, README.md, hash-password.mjs) for `npx wrangler deploy`. */
+  function downloadWranglerProject() {
+    const cfWorker = window.GICCloudflareWorker;
+    if (!cfWorker) return;
+    const currentEditor = getCurrentEditor();
+    const form = currentEditor.getForm();
+    const yaml = currentEditor.buildYaml();
+    const workerNameField = document.getElementById('cf-worker-name');
+    const baseName = sanitizeWorkerName(workerNameField?.value || codec().generateSlug(form.title || 'gic-form').replace(/_/g, '-'));
+    const script = cfWorker.createWorkerScript(form, { yaml, webhooks: getDeployWebhooks() });
+    const files = cfWorker.buildProjectFiles({ workerName: baseName, script });
+    const zip = cfWorker.createZip(files);
+    downloadFile(`${baseName}-wrangler-project.zip`, zip, 'application/zip');
+    track('file_download', { format: 'wrangler_project' });
   }
 
   function setPlatformStatus(statusId, type, message, url) {
@@ -2080,11 +2691,24 @@
       });
     }
 
+    const downloadProjectLink = document.getElementById('cf-download-project');
+    if (downloadProjectLink) {
+      downloadProjectLink.addEventListener('click', event => {
+        event.preventDefault();
+        try {
+          downloadWranglerProject();
+        } catch (error) {
+          setDeployStatus({ type: 'error', message: error.message || 'Could not build the project download.' });
+        }
+      });
+    }
+
     // ── YAML download button in deploy tab ───────────────────────────────
     const yamlDeployBtn = document.getElementById('btn-download-yaml-deploy');
     if (yamlDeployBtn) {
       yamlDeployBtn.addEventListener('click', () => {
         downloadFile(getSuggestedFileName(), currentYaml, 'text/yaml');
+        track('file_download', { format: 'yaml' });
       });
     }
 
@@ -2137,8 +2761,10 @@
         try {
           const result = await window.GICDeployIntegrations.deployToTally(currentForm, token);
           setPlatformStatus('dp-tally-status', 'success', 'Tally form created!', result.url);
+          track('export_success', { target: 'tally' });
         } catch (err) {
           setPlatformStatus('dp-tally-status', 'error', err.message || 'Tally deployment failed.');
+          track('export_error', { target: 'tally', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-tally-btn', false);
         }
@@ -2169,8 +2795,10 @@
         try {
           const result = await window.GICDeployIntegrations.deployToFormbricks(currentForm, key, env, host);
           setPlatformStatus('dp-formbricks-status', 'success', 'Formbricks survey created!', result.url);
+          track('export_success', { target: 'formbricks' });
         } catch (err) {
           setPlatformStatus('dp-formbricks-status', 'error', err.message || 'Formbricks deployment failed.');
+          track('export_error', { target: 'formbricks', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-formbricks-btn', false);
         }
@@ -2199,8 +2827,10 @@
             ? 'Uploaded! Enketo preview available.'
             : 'Form uploaded to ONA.io.';
           setPlatformStatus('dp-ona-status', 'success', msg, result.enketoUrl || result.url);
+          track('export_success', { target: 'ona' });
         } catch (err) {
           setPlatformStatus('dp-ona-status', 'error', err.message || 'ONA upload failed.');
+          track('export_error', { target: 'ona', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-ona-btn', false);
         }
@@ -2226,8 +2856,10 @@
         try {
           const result = await window.GICDeployIntegrations.uploadToKobo(currentForm, token, server);
           setPlatformStatus('dp-kobo-status', 'success', 'Form uploaded to KoboToolbox!', result.url);
+          track('export_success', { target: 'kobo' });
         } catch (err) {
           setPlatformStatus('dp-kobo-status', 'error', err.message || 'Kobo upload failed.');
+          track('export_error', { target: 'kobo', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-kobo-btn', false);
         }
@@ -2262,8 +2894,10 @@
         try {
           const result = await window.GICDeployIntegrations.createGoogleForm(currentForm);
           setPlatformStatus('dp-gforms-status', 'success', 'Google Form created!', result.url);
+          track('export_success', { target: 'google_forms' });
         } catch (err) {
           setPlatformStatus('dp-gforms-status', 'error', err.message || 'Google Forms failed.');
+          track('export_error', { target: 'google_forms', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-gforms-btn', false);
         }
@@ -2278,8 +2912,10 @@
         try {
           const result = await window.GICDeployIntegrations.createGoogleSheet(currentForm);
           setPlatformStatus('dp-gsheets-status', 'success', 'Google Sheet created!', result.url);
+          track('export_success', { target: 'google_sheets' });
         } catch (err) {
           setPlatformStatus('dp-gsheets-status', 'error', err.message || 'Google Sheets export failed.');
+          track('export_error', { target: 'google_sheets', error: trackErrorCode(err) });
         } finally {
           setPlatformBusy('dp-gsheets-btn', false);
         }
@@ -2293,12 +2929,17 @@
     if (!isValidRemoteFormPath(formPath)) {
       throw new Error('Invalid form path specified.');
     }
-    renderPreviewLoading('Loading form from GitHub...');
-    const response = await fetch(`https://raw.githubusercontent.com/dsalazarrojas/forms/main/${formPath}`);
-    if (!response.ok) {
-      throw new Error(`Form not found (HTTP ${response.status}).`);
+    renderPreviewLoading('Loading form template...');
+    const quality = await loadFormQualityManifest();
+    const quarantined = (quality?.quarantined || []).some(item => item.filePath === formPath);
+    if (quarantined) {
+      throw new Error('This template is temporarily unavailable because it requests payment-card details directly. Use a Stripe-hosted payment link instead.');
     }
+    const response = await fetchRepositoryAsset(formPath);
     const yaml = await response.text();
+    if (containsUnsafePaymentFields(yaml)) {
+      throw new Error('This template is temporarily unavailable because it requests payment-card details directly. Use a Stripe-hosted payment link instead.');
+    }
     currentLocalFormId = null;
     updateResponsesButtonState();
     await loadYamlDocument(yaml, {
@@ -2312,6 +2953,7 @@
   async function loadInitialForm() {
     updateDarkIcon();
     setupTabs();
+    setupPreviewQuickEdit();
     setupMyFormsHandlers();
     initDeployControls();
     initSharePublish();
@@ -2341,6 +2983,8 @@
       }
       try {
         await loadRemoteForm(formPath);
+        track('template_open');
+        try { applyOpenParam(new URLSearchParams(window.location.search).get('open')); } catch (_) { /* deep link is best-effort */ }
       } catch (error) {
         renderPreviewError(error.message || 'Unknown error');
         const blankYaml = codec().serialize(codec().createBlankForm('Untitled Survey'), {});
@@ -2390,7 +3034,6 @@
 
   function initCreateTab() {
     const generateBtn = document.getElementById('btn-generate');
-    const loadBtn = document.getElementById('btn-load-generated');
     const promptEl = document.getElementById('create-prompt');
     const bridgeNote = document.getElementById('create-bridge-note');
 
@@ -2413,10 +3056,6 @@
 
     if (generateBtn) {
       generateBtn.addEventListener('click', handleGenerate);
-    }
-
-    if (loadBtn) {
-      loadBtn.addEventListener('click', loadGeneratedForm);
     }
 
     if (promptEl) {
@@ -2443,7 +3082,7 @@
 
     // Access check
     if (gate && !gate.hasAIAccess()) {
-      gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+      gate.handleAiLimit();
       return;
     }
 
@@ -2456,25 +3095,19 @@
     const generateBtn = document.getElementById('btn-generate');
     const btnLabel = document.getElementById('btn-generate-label');
     const outputPanel = document.getElementById('create-output-panel');
-    const outputCode = document.getElementById('create-output-code');
-    const outputPre = document.getElementById('create-output-pre');
     const statusLabel = document.getElementById('create-status-label');
-    const loadBtn = document.getElementById('btn-load-generated');
 
     generateBtn.disabled = true;
     if (btnLabel) btnLabel.textContent = 'Generating…';
     outputPanel?.classList.remove('hidden');
     if (outputCode) outputCode.textContent = '';
     if (statusLabel) { statusLabel.textContent = 'Generating…'; statusLabel.classList.remove('hidden'); }
-    loadBtn?.classList.add('hidden');
     lastGeneratedYaml = '';
 
-    let isFreeCreditUser = gate && !gate.hasProAccess() && !gate.getBYOKey();
+    let isFreeCreditUser = gate && gate.isGated('ai_cost_guard') && !gate.hasProAccess() && !gate.getBYOKey();
 
     try {
-      const fullYaml = await integrations.aiCreateStream(prompt, (chunk, full) => {
-        streamToPanel(full, outputCode);
-      });
+      const fullYaml = await integrations.aiCreateStream(prompt);
 
       // A non-empty stream is not necessarily a usable form. Validate before
       // marking the generation successful or consuming a free credit.
@@ -2483,25 +3116,34 @@
         throw new Error('The AI returned content, but it was not a valid form YAML. Please try again.');
       }
 
+      const createSummary = document.getElementById('ai-create-summary');
+      const createSummaryText = document.getElementById('ai-create-summary-text');
+      if (createSummary && createSummaryText) {
+        createSummaryText.textContent = prompt;
+        createSummary.classList.remove('hidden');
+      }
+
       lastGeneratedYaml = fullYaml;
-      if (statusLabel) { statusLabel.textContent = 'Done'; statusLabel.classList.remove('animate-pulse'); }
-      const yamlWrap = document.getElementById('create-yaml-wrap');
-      const yamlToggle = document.getElementById('create-yaml-toggle');
-      if (yamlWrap) yamlWrap.classList.remove('hidden');
-      if (yamlToggle) yamlToggle.textContent = 'Hide YAML';
-      loadBtn?.classList.remove('hidden');
+      if (statusLabel) { statusLabel.textContent = 'Form ready — opening Preview…'; statusLabel.classList.remove('animate-pulse'); }
 
       // Decrement free credit if applicable
       if (isFreeCreditUser && gate) {
         const remaining = gate.useFreeCredit();
         gate.updateCreditBadge();
         if (remaining === 0) {
-          gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+          gate.handleAiLimit();
         }
       }
+
+      // Keep the technical YAML implementation out of the creation flow. The
+      // user should first see the form, then choose Edit Form if changes are
+      // needed.
+      await loadGeneratedForm();
+      track('ai_generate', { outcome: 'success' });
     } catch (err) {
+      track('ai_generate', { outcome: err.authRequired ? 'auth_required' : 'error' });
       if (err.authRequired && gate) {
-        gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+        gate.handleAiLimit();
       } else {
         const requestId = err.requestId || integrations.getLastAiDiagnostics?.()?.requestId;
         const suffix = requestId && !String(err.message || '').includes(requestId) ? ` (request ${requestId})` : '';
@@ -2541,13 +3183,14 @@
       return;
     }
     try {
+      closeCreateSheet();
       await loadYamlDocument(lastGeneratedYaml, {
         formPath: null,
         localFormId: null,
         category: 'custom_forms',
         updateUrl: true,
         editorStatus: 'AI-generated form loaded. Save it to My Forms to keep it.',
-        switchTab: 'editor'
+        switchTab: 'preview'
       });
     } catch (err) {
       alert('Could not load generated form: ' + err.message);
@@ -2567,7 +3210,7 @@
     function updateEditCreditBadge() {
       if (!creditBadge) return;
       const gate = window.GICProGate;
-      if (!gate || gate.hasProAccess() || gate.getBYOKey()) {
+      if (!gate || !gate.isGated('ai_cost_guard') || gate.hasProAccess() || gate.getBYOKey()) {
         creditBadge.textContent = '';
         return;
       }
@@ -2586,7 +3229,7 @@
         if (!instruction) { promptEl?.focus(); return; }
 
         if (gate && !gate.hasAIAccess()) {
-          gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+          gate.handleAiLimit();
           return;
         }
 
@@ -2602,7 +3245,7 @@
         applyBtn.disabled = true;
         if (statusEl) statusEl.textContent = 'Applying…';
 
-        let isFreeCreditUser = gate && !gate.hasProAccess() && !gate.getBYOKey();
+        let isFreeCreditUser = gate && gate.isGated('ai_cost_guard') && !gate.hasProAccess() && !gate.getBYOKey();
 
         try {
           const result = await integrations.aiEditStream(yaml, instruction, (chunk, full) => {
@@ -2633,12 +3276,12 @@
             gate.updateCreditBadge();
             updateEditCreditBadge();
             if (remaining === 0) {
-              gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+              gate.handleAiLimit();
             }
           }
         } catch (err) {
           if (err.authRequired && gate) {
-            gate.showUpgradeModal('pro', 'ai_credits_exhausted');
+            gate.handleAiLimit();
           } else {
             const requestId = err.requestId || integrations.getLastAiDiagnostics?.()?.requestId;
             const suffix = requestId && !String(err.message || '').includes(requestId) ? ` (request ${requestId})` : '';
@@ -2687,7 +3330,7 @@
     if (toggleBtn) {
       toggleBtn.addEventListener('click', () => {
         const gate = window.GICProGate;
-        if (gate && !gate.hasSmImportAccess()) {
+        if (gate && gate.isGated('sm_import_limit') && !gate.hasSmImportAccess()) {
           gate.showUpgradeModal('pro', 'sm_imports_exhausted');
           return;
         }
@@ -2699,7 +3342,7 @@
     if (listBtn) {
       listBtn.addEventListener('click', async () => {
         const gate = window.GICProGate;
-        if (gate && !gate.hasSmImportAccess()) {
+        if (gate && gate.isGated('sm_import_limit') && !gate.hasSmImportAccess()) {
           gate.showUpgradeModal('pro', 'sm_imports_exhausted');
           return;
         }
@@ -2734,8 +3377,9 @@
                       editorStatus: 'SurveyMonkey survey imported.', switchTab: 'editor'
                     });
                     setSmStatus('sm-import-status', 'success', 'Survey imported successfully!');
+                    track('sm_import', { outcome: 'success' });
                     const gate = window.GICProGate;
-                    if (gate && !gate.hasProAccess()) {
+                    if (gate && gate.isGated('sm_import_limit') && !gate.hasProAccess()) {
                       const remaining = gate.useFreeSmImport();
                       if (remaining === 0) {
                         gate.showUpgradeModal('pro', 'sm_imports_exhausted');
@@ -2744,6 +3388,7 @@
                   }
                 } catch (err) {
                   setSmStatus('sm-import-status', 'error', err.message || 'Import failed.');
+                  track('sm_import', { outcome: 'error' });
                 }
               });
             });
@@ -2855,7 +3500,7 @@
 
     function getMaxWebhooks() {
       const gate = window.GICProGate;
-      if (!gate) return 0;
+      if (!gate || !gate.isGated('webhooks')) return Infinity;
       if (gate.hasBusinessAccess()) return Infinity;
       if (gate.hasProAccess()) return 3;
       return 0;
@@ -2893,7 +3538,7 @@
 
     function showAddWebhookForm() {
       const gate = window.GICProGate;
-      if (gate && !gate.hasProAccess()) {
+      if (gate && gate.isGated('webhooks') && !gate.hasProAccess()) {
         gate.showUpgradeModal('pro', 'pro_feature');
         return;
       }
@@ -2901,7 +3546,7 @@
       const current = getWebhooks().length;
       if (current >= max) {
         const gate = window.GICProGate;
-        gate?.showUpgradeModal('business', 'business_feature');
+        gate?.isGated('webhooks') && gate.showUpgradeModal('business', 'business_feature');
         return;
       }
 
@@ -2936,6 +3581,7 @@
       });
       const filename = `${sanitizeWorkerName(codec().generateSlug(form.title || 'gic-form').replace(/_/g, '-'))}.worker.js`;
       downloadFile(filename, script, 'application/javascript');
+      track('file_download', { format: 'worker_js' });
     });
     renderWebhookList();
   }
@@ -2973,6 +3619,8 @@
   window.openFormGuideModal = openFormGuideModal;
   window.closeFormGuideModal = closeFormGuideModal;
   window.createNewBlankForm = createNewBlankForm;
+  window.GICPaymentPreview = { formatPaymentAmount };
+  window.GICDeepLink = { applyOpenParam, trackErrorCode };
 
   window.addEventListener('DOMContentLoaded', () => {
     loadInitialForm().catch(error => {
