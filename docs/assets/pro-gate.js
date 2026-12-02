@@ -6,6 +6,27 @@
 (function () {
   'use strict';
 
+  // ─── Monetization flags (see monetization-config.js) ──────────────────────
+  const MON = window.GICMonetization || {
+    isOn: function () { return false; },
+    isGated: function () { return false; },
+    pricingUi: function () { return false; }
+  };
+  function isGated(feature) {
+    return !!MON.isOn(feature);
+  }
+
+  // Which flag decides whether an upgrade-modal trigger may be shown.
+  const REASON_FEATURE = {
+    my_forms_limit: 'my_forms_limit',
+    sm_imports_exhausted: 'sm_import_limit',
+    ai_credits_exhausted: 'ai_paywall',
+    pro_feature: 'webhooks',
+    business_feature: 'webhooks',
+    api_keys: 'api_keys',
+    connector_imports: 'connector_imports'
+  };
+
   // ─── Constants ────────────────────────────────────────────────────────────
   const FREE_AI_LIMIT = 3;
   const FREE_SM_LIMIT = 3;
@@ -179,10 +200,12 @@
   }
 
   function hasAIAccess() {
+    if (!isGated('ai_cost_guard')) return true;
     return hasProAccess() || !!getBYOKey() || hasFreeCredits();
   }
 
   function hasSmImportAccess() {
+    if (!isGated('sm_import_limit')) return true;
     return hasProAccess() || hasFreeSmImports();
   }
 
@@ -316,6 +339,10 @@
   function showUpgradeModal(requiredPlan, triggerReason) {
     const modal = document.getElementById('modal-upgrade');
     if (!modal) return;
+    // Paywalls are off by default: only show when the feature behind this
+    // trigger is gated, or the pricing UI is switched on.
+    const gatedFeature = REASON_FEATURE[triggerReason];
+    if (!(gatedFeature && isGated(gatedFeature)) && !MON.pricingUi()) return;
 
     const reason = triggerReason || 'default';
     const headlineEl = modal.querySelector('[data-modal-headline]');
@@ -336,6 +363,27 @@
 
     modal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
+  }
+
+  // Called when free AI credits are used up (cost guard). With the AI paywall
+  // off (default) this nudges the user to add their own key instead of showing
+  // the paid upgrade modal.
+  function handleAiLimit() {
+    if (isGated('ai_paywall')) {
+      showUpgradeModal('pro', 'ai_credits_exhausted');
+      return;
+    }
+    openSettingsPanel();
+    const panel = document.getElementById('panel-settings');
+    const details = panel && panel.querySelector('details');
+    if (details) details.open = true;
+    const statusEl = document.getElementById('settings-byo-status');
+    if (statusEl) {
+      statusEl.textContent = 'Free AI generations are used up. Add your own API key to keep generating. It is used only in this browser session.';
+      statusEl.classList.remove('hidden');
+    }
+    const keyEl = document.getElementById('settings-byo-key');
+    if (keyEl) try { keyEl.focus(); } catch (_) {}
   }
 
   function hideUpgradeModal() {
@@ -431,6 +479,15 @@
       planLabel.textContent = labels[plan] || 'Free Plan';
     }
 
+    // Subscription controls: only for subscribers or when the pricing UI is on
+    const subscriber = hasProAccess();
+    const showPlanUi = MON.pricingUi() || subscriber;
+    ['settings-portal-btn', 'settings-signout-btn'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden', !showPlanUi);
+    });
+    if (planLabel && planLabel.parentElement) planLabel.parentElement.classList.toggle('hidden', !showPlanUi);
+
     // Credits counter
     const creditsEl = document.getElementById('settings-free-credits');
     if (creditsEl) {
@@ -456,10 +513,10 @@
       businessSection.classList.toggle('hidden', !hasBusinessAccess());
     }
 
-    // API keys section visibility (Pro + Business)
+    // API keys section visibility (everyone when api_keys is not gated)
     const apiKeysSection = document.getElementById('settings-apikeys-section');
     if (apiKeysSection) {
-      const showApiKeys = hasProAccess();
+      const showApiKeys = !isGated('api_keys') || hasProAccess();
       apiKeysSection.classList.toggle('hidden', !showApiKeys);
       if (showApiKeys) {
         // Hide the one-time reveal panel when settings panel is (re)opened
@@ -546,7 +603,7 @@
   function updateCreditBadge() {
     const badge = document.getElementById('ai-credit-badge');
     if (!badge) return;
-    if (hasProAccess() || getBYOKey()) {
+    if (hasProAccess() || getBYOKey() || !isGated('ai_cost_guard')) {
       badge.classList.add('hidden');
       return;
     }
@@ -786,6 +843,10 @@
     hasAIAccess,
     hasSmImportAccess,
     getCurrentPlan,
+    // Monetization flags
+    isGated,
+    isPricingUi: function () { return MON.pricingUi(); },
+    handleAiLimit,
     // BYOK
     getBYOKey,
     getBYOBaseUrl,

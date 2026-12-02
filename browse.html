@@ -61,6 +61,7 @@
     /* Custom radio style */
     input[type="radio"] { accent-color: #2563eb; }
   </style>
+  <script src="docs/assets/monetization-config.js"></script>
 </head>
 
 <body class="bg-slate-50 dark:bg-slate-950 font-sans text-slate-900 dark:text-slate-100 transition-colors duration-300 min-h-screen">
@@ -89,7 +90,7 @@
           <a href="browse.html" class="px-4 py-2 rounded-lg text-sm font-semibold text-primary bg-primary/8 transition-colors">Browse Forms</a>
           <a href="index.html#app-suite" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">App Suite</a>
           <a href="index.html#platforms" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Platforms</a>
-          <a href="pricing.html" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Pricing</a>
+          <a href="pricing.html" class="gic-pricing-ui px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Pricing</a>
         </nav>
 
         <!-- Right side actions -->
@@ -122,7 +123,7 @@
             <span class="material-symbols-outlined text-[16px]">arrow_back</span>
             Home
           </a>
-          <a href="pricing.html" class="hidden sm:flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary hover:bg-blue-700 text-white text-sm font-semibold transition-colors shadow-sm">
+          <a href="pricing.html" class="gic-pricing-ui hidden sm:flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary hover:bg-blue-700 text-white text-sm font-semibold transition-colors shadow-sm">
             <span class="material-symbols-outlined text-[16px]">workspace_premium</span>
             Subscribe
           </a>
@@ -263,8 +264,12 @@
           </div>
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
-              <h2 id="content-title" class="text-xl font-bold text-slate-900 dark:text-white">All Forms</h2>
+              <h2 id="content-title" class="text-xl font-bold text-slate-900 dark:text-white">Recommended Forms</h2>
               <p id="content-count" class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"></p>
+              <div id="catalog-mode" class="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                <span id="catalog-mode-text">Loading the curated catalog…</span>
+                <button id="load-full-catalog" type="button" class="hidden font-semibold text-primary hover:text-blue-700 dark:hover:text-blue-300">Search the complete library</button>
+              </div>
             </div>
             <div class="flex flex-wrap items-center gap-2 shrink-0">
               <select id="filter-category" class="text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-colors cursor-pointer shadow-sm">
@@ -273,6 +278,7 @@
               <div class="flex items-center gap-2">
                 <span class="text-xs text-slate-500 hidden sm:block">Sort:</span>
                 <select id="sort-select" class="text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-colors cursor-pointer shadow-sm">
+                  <option value="recommended">Recommended</option>
                   <option value="newest">Newest First</option>
                   <option value="az">A – Z</option>
                   <option value="most">Most Questions</option>
@@ -435,10 +441,15 @@
     let filteredForms = [];
     let currentPage = 1;
     let currentCategory = '';
-    let currentSort = 'newest';
+    let currentSort = 'recommended';
     let currentQuestions = '';
     let currentLanguage = '';
     let currentSearch = '';
+    let catalogMode = 'featured';
+    let totalLibraryForms = 0;
+    let totalSearchableForms = 0;
+    let totalLibraryCategories = 0;
+    let fullCatalogPromise = null;
 
     const BADGE_PALETTE = [
       { bg: '#dcfce7', color: '#166534' },
@@ -507,26 +518,89 @@
       return `A ${form.questionCount}-question ${catLabel} template with ${types.join(', ')} fields.`;
     }
 
+    function prepareForms(forms, recommendedRanks) {
+      return forms.map((form, index) => {
+        const prepared = { ...form };
+        const fields = [
+          prepared.title || '',
+          prepared.category || '',
+          prepared.filePath || '',
+          (prepared.filePath || '').split('/').pop() || '',
+          Array.isArray(prepared.questionTypes) ? prepared.questionTypes.join(' ') : ''
+        ];
+        prepared._searchText = fields.join(' ').toLowerCase();
+        prepared._recommendedRank = Number(prepared.recommendationRank) || recommendedRanks?.get(prepared.filePath) || Number.MAX_SAFE_INTEGER;
+        prepared._sourceIndex = Number.isFinite(prepared.sourceIndex) ? prepared.sourceIndex : index;
+        return prepared;
+      });
+    }
+
+    function updateCatalogModeUi() {
+      const text = document.getElementById('catalog-mode-text');
+      const button = document.getElementById('load-full-catalog');
+      if (catalogMode === 'full') {
+        text.textContent = `Complete library loaded: ${allForms.length.toLocaleString()} safe templates.`;
+        button.classList.add('hidden');
+        return;
+      }
+      text.textContent = `Showing ${allForms.length.toLocaleString()} quality-ranked templates for a faster start.`;
+      button.textContent = `Search all ${totalSearchableForms.toLocaleString()} safe forms`;
+      button.disabled = false;
+      button.classList.remove('hidden', 'opacity-60', 'cursor-wait');
+    }
+
+    async function loadFullCatalog() {
+      if (catalogMode === 'full') return;
+      if (fullCatalogPromise) return fullCatalogPromise;
+      const button = document.getElementById('load-full-catalog');
+      const text = document.getElementById('catalog-mode-text');
+      button.disabled = true;
+      button.classList.add('opacity-60', 'cursor-wait');
+      button.textContent = 'Loading complete library…';
+      text.textContent = 'Downloading the full catalog once; filters and search stay in this page.';
+      fullCatalogPromise = Promise.all([
+        fetch(window.GIC_FORMS_INDEX_URL || '/docs/forms-index.json'),
+        fetch('/docs/forms-quality.json')
+      ]).then(async ([indexResponse, qualityResponse]) => {
+        if (!indexResponse.ok) throw new Error(`Catalog HTTP ${indexResponse.status}`);
+        if (!qualityResponse.ok) throw new Error(`Safety manifest HTTP ${qualityResponse.status}`);
+        const data = await indexResponse.json();
+        const quality = await qualityResponse.json();
+        const quarantinePaths = new Set((quality?.quarantined || []).map(item => item.filePath));
+        const recommendedRanks = new Map((quality?.recommendations || []).map(item => [item.filePath, item.rank]));
+        allForms = prepareForms((data.forms || []).filter(form => !quarantinePaths.has(form.filePath)), recommendedRanks);
+        catalogMode = 'full';
+        currentPage = 1;
+        buildSidebar(new Set(allForms.map(form => form.category)));
+        renderPopularCategories();
+        renderLatestAdded();
+        updateCatalogModeUi();
+        applyFiltersAndRender();
+      }).catch(error => {
+        fullCatalogPromise = null;
+        button.disabled = false;
+        button.textContent = 'Try loading the complete library again';
+        button.classList.remove('opacity-60', 'cursor-wait');
+        text.textContent = `The complete catalog could not be loaded: ${error.message}`;
+        throw error;
+      });
+      return fullCatalogPromise;
+    }
+
     async function init() {
       try {
-        const res = await fetch(window.GIC_FORMS_INDEX_URL || 'forms-index.json');
+        const res = await fetch(window.GIC_FORMS_FEATURED_URL || '/docs/forms-featured.json');
+        if (!res.ok) throw new Error(`Featured catalog HTTP ${res.status}`);
         const data = await res.json();
-        allForms = data.forms;
-        allForms.forEach(f => {
-          const fields = [
-            f.title || '',
-            f.category || '',
-            f.filePath || '',
-            (f.filePath || '').split('/').pop() || '',
-            Array.isArray(f.questionTypes) ? f.questionTypes.join(' ') : ''
-          ];
-          f._searchText = fields.join(' ').toLowerCase();
-        });
+        totalLibraryForms = Number(data.totalForms) || 0;
+        totalSearchableForms = Number(data.safeForms) || totalLibraryForms;
+        totalLibraryCategories = Number(data.totalCategories) || 0;
+        allForms = prepareForms(data.forms || [], null);
 
         // Update banner stats
-        document.getElementById('banner-total').textContent = data.totalForms.toLocaleString();
+        document.getElementById('banner-total').textContent = (totalLibraryForms || allForms.length).toLocaleString();
         const cats = new Set(allForms.map(f => f.category));
-        document.getElementById('banner-categories').textContent = cats.size.toLocaleString();
+        document.getElementById('banner-categories').textContent = (totalLibraryCategories || cats.size).toLocaleString();
 
         // Build category filter
         buildSidebar(cats);
@@ -534,6 +608,7 @@
         // Render bottom sections
         renderPopularCategories();
         renderLatestAdded();
+        updateCatalogModeUi();
 
         // Apply initial hash filter
         applyHashFilter();
@@ -611,7 +686,8 @@
         forms = forms.filter(f => tokens.every(t => (f._searchText || '').includes(t)));
       }
 
-      if (currentSort === 'az') forms = [...forms].sort((a, b) => a.title.localeCompare(b.title));
+      if (currentSort === 'recommended') forms = [...forms].sort((a, b) => a._recommendedRank - b._recommendedRank || a.title.localeCompare(b.title));
+      else if (currentSort === 'az') forms = [...forms].sort((a, b) => a.title.localeCompare(b.title));
       else if (currentSort === 'most') forms = [...forms].sort((a, b) => b.questionCount - a.questionCount);
 
       filteredForms = forms;
@@ -619,7 +695,7 @@
       const titleEl = document.getElementById('content-title');
       titleEl.textContent = currentCategory
         ? currentCategory.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase())
-        : 'All Forms';
+        : catalogMode === 'featured' ? 'Recommended Forms' : 'All Forms';
 
       renderPage(currentPage);
     }
@@ -634,7 +710,7 @@
       if (filteredForms.length === 0) {
         countEl.textContent = 'No results';
       } else {
-        countEl.textContent = `Showing ${(start + 1).toLocaleString()}–${end.toLocaleString()} of ${filteredForms.length.toLocaleString()} forms`;
+        countEl.textContent = `Showing ${(start + 1).toLocaleString()}–${end.toLocaleString()} of ${filteredForms.length.toLocaleString()} ${catalogMode === 'featured' ? 'recommended ' : ''}forms`;
       }
 
       document.getElementById('forms-grid').innerHTML = pageForms.length > 0
@@ -746,7 +822,7 @@
     }
 
     function renderLatestAdded() {
-      const latest = [...allForms].slice(-6).reverse();
+      const latest = [...allForms].sort((a, b) => b._sourceIndex - a._sourceIndex).slice(0, 6);
       document.getElementById('latest-added').innerHTML = latest.map(form => `
         <a href="preview.html?form=${encodeURIComponent(form.filePath)}" class="block group rounded-xl border border-transparent hover:border-primary/20 hover:bg-white dark:hover:bg-slate-800 transition-all">
           <div class="p-3">
@@ -764,6 +840,10 @@
       currentSort = e.target.value;
       currentPage = 1;
       applyFiltersAndRender();
+    });
+
+    document.getElementById('load-full-catalog').addEventListener('click', () => {
+      loadFullCatalog().catch(error => console.error('Failed to load complete catalog:', error));
     });
 
     document.getElementById('filter-language').addEventListener('change', e => {
