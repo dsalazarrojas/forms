@@ -9,7 +9,7 @@
   <script>window.GIC_FORMS_INDEX_URL='/docs/forms-index.json';</script>
 
   <!-- Content Security Policy -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com https://accounts.google.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://f.gic.mx https://*.workers.dev https://raw.githubusercontent.com https://www.google-analytics.com https://forms.googleapis.com https://sheets.googleapis.com https://accounts.google.com; frame-src 'none'; object-src 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com https://accounts.google.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://f.gic.mx https://*.workers.dev https://raw.githubusercontent.com https://www.google-analytics.com https://forms.googleapis.com https://sheets.googleapis.com https://accounts.google.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none';">
 
   <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
   <script src="docs/assets/consent.js"></script>
@@ -54,6 +54,18 @@
   <script src="docs/assets/cloudflare-worker.js"></script>
 
   <style>
+    @media print {
+      body.printing-responses > *:not(#panel-responses) { display: none !important; }
+      body.printing-responses #panel-responses { position: static !important; display: flex !important; width: 100% !important; max-width: none !important; height: auto !important; transform: none !important; box-shadow: none !important; border: 0 !important; }
+      body.printing-responses #responses-insights-controls,
+      body.printing-responses #responses-close-btn,
+      body.printing-responses #responses-pause-btn,
+      body.printing-responses #responses-export-btn,
+      body.printing-responses #responses-print-btn,
+      body.printing-responses #response-detail { display: none !important; }
+      body.printing-responses #responses-overlay { display: none !important; }
+    }
+
     /* Scrollbar styling */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
@@ -329,7 +341,7 @@
     <div class="h-14 flex-shrink-0 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-center px-4 gap-3">
 
       <!-- Desktop / Mobile toggle -->
-      <div class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg p-1 gap-0.5 mr-1">
+      <div id="view-mode-controls" class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg p-1 gap-0.5 mr-1">
         <button id="btn-desktop" class="view-active flex items-center gap-1 px-3 py-1.5 text-sm font-medium transition-all" onclick="setViewMode('desktop')">
           <span class="material-symbols-outlined icon-sm">desktop_windows</span>
           <span class="hidden sm:inline">Desktop</span>
@@ -341,7 +353,7 @@
       </div>
 
       <!-- Divider -->
-      <div class="w-px h-6 bg-slate-200 dark:bg-slate-700"></div>
+      <div id="view-mode-divider" class="w-px h-6 bg-slate-200 dark:bg-slate-700"></div>
 
       <!-- Tab buttons -->
       <nav class="flex items-center gap-1">
@@ -351,7 +363,7 @@
         </button>
         <button class="tab-btn tab-inactive-pill flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium transition-all rounded-md" data-tab="editor">
           <span class="material-symbols-outlined icon-sm">edit_note</span>
-          <span>Build</span>
+          <span>Edit Form</span>
         </button>
       </nav>
 
@@ -370,8 +382,8 @@
           <span class="hidden sm:inline text-xs">Create</span>
         </button>
         <button id="btn-share" type="button" class="btn-primary" style="width:auto;padding:6px 12px;">
-          <span class="material-symbols-outlined icon-sm">ios_share</span>
-          <span class="hidden sm:inline text-xs">Share</span>
+          <span class="material-symbols-outlined icon-sm">publish</span>
+          <span class="hidden sm:inline text-xs">Publish</span>
         </button>
         <button id="btn-responses" type="button" class="btn-outline" style="width:auto;padding:6px 12px;" title="Responses" disabled>
           <span class="material-symbols-outlined icon-sm">inbox</span>
@@ -409,6 +421,21 @@
       <!-- TAB: Live Preview -->
       <div id="tab-preview" class="tab-content h-full p-6 sm:p-8">
         <div class="max-w-4xl mx-auto space-y-6">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Preview</h1>
+              <button id="btn-preview-quick-edit" type="button" class="btn-outline" style="width:auto;padding:7px 12px;">
+                <span class="material-symbols-outlined icon-sm">edit</span>
+                <span>Edit in preview</span>
+              </button>
+            </div>
+            <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Review the respondent experience. Turn on Edit in preview to make quick changes without leaving this view.</p>
+            <p id="preview-quick-edit-hint" class="hidden mt-2 rounded-lg border border-blue-200 bg-blue-50 px-3 py-2 text-xs text-blue-800 dark:border-blue-900 dark:bg-blue-950/30 dark:text-blue-200">Editing mode is on. Choose Edit question beside any field; the preview updates as you type.</p>
+          </div>
+          <div id="ai-create-summary" class="hidden rounded-xl border border-blue-200 bg-blue-50 px-4 py-3 dark:border-blue-900 dark:bg-blue-950/30">
+            <p class="text-xs font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-300">Created from your description</p>
+            <p id="ai-create-summary-text" class="mt-1 text-sm text-blue-900 dark:text-blue-100"></p>
+          </div>
           <div id="form-renderer-wrap" class="w-full max-w-2xl transition-all duration-300 mx-auto">
             <div id="form-renderer" class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-8">
               <div class="flex items-center justify-center h-32 text-slate-400 dark:text-slate-600">
@@ -419,6 +446,50 @@
               </div>
             </div>
           </div>
+
+          <div id="preview-edit-backdrop" class="hidden fixed inset-0 z-40 bg-slate-950/25 backdrop-blur-[1px]"></div>
+          <aside id="preview-edit-drawer" class="fixed inset-y-0 right-0 z-50 flex w-full max-w-md translate-x-full flex-col border-l border-slate-200 bg-white shadow-2xl transition-transform dark:border-slate-700 dark:bg-slate-900" aria-label="Edit question" aria-hidden="true">
+            <div class="flex items-center justify-between border-b border-slate-200 px-5 py-4 dark:border-slate-700">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-primary">Quick edit</p>
+                <h2 data-preview-edit-title class="mt-1 text-lg font-semibold text-slate-900 dark:text-slate-100">Edit question</h2>
+              </div>
+              <button id="preview-edit-close" type="button" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-500 hover:border-primary hover:text-primary dark:border-slate-700" aria-label="Close quick editor"><span class="material-symbols-outlined">close</span></button>
+            </div>
+            <div class="flex-1 space-y-5 overflow-y-auto p-5">
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300" for="preview-edit-label">Label</label>
+                <input id="preview-edit-label" type="text" data-preview-edit-field="label" class="preview-input" autocomplete="off">
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300" for="preview-edit-hint">Hint <span class="font-normal text-slate-400">(optional)</span></label>
+                <input id="preview-edit-hint" type="text" data-preview-edit-field="hint" class="preview-input" autocomplete="off">
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300" for="preview-edit-type">Response type</label>
+                <select id="preview-edit-type" data-preview-edit-field="type" class="preview-input">
+                  <option value="text">Text</option>
+                  <option value="email">Email</option>
+                  <option value="integer">Integer</option>
+                  <option value="number">Number</option>
+                  <option value="decimal">Decimal</option>
+                  <option value="date">Date</option>
+                  <option value="select_one">Single choice</option>
+                  <option value="select_multiple">Multiple choice</option>
+                  <option value="rating">Rating</option>
+                </select>
+              </div>
+              <label class="inline-flex items-center gap-3 rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 dark:border-slate-700 dark:text-slate-200" for="preview-edit-required">
+                <input id="preview-edit-required" type="checkbox" data-preview-edit-field="required" style="accent-color:#ec5b13;">
+                Required response
+              </label>
+              <p class="rounded-xl border border-blue-200 bg-blue-50 px-4 py-3 text-xs text-blue-800 dark:border-blue-900 dark:bg-blue-950/30 dark:text-blue-200">The preview updates automatically. Save to My Forms to keep changes; use Edit Form for choices, reordering, advanced rules, and adding questions.</p>
+            </div>
+            <div class="flex gap-2 border-t border-slate-200 p-5 dark:border-slate-700">
+              <button id="preview-edit-done" type="button" class="btn-primary flex-1">Back to preview</button>
+              <button id="preview-edit-full" type="button" class="btn-outline" style="width:auto;">Open full editor</button>
+            </div>
+          </aside>
 
           <div id="ai-edit-card" class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
             <div class="flex items-center justify-between mb-3">
@@ -559,17 +630,17 @@
 
       <!-- SHARE SLIDE-OVER PANEL -->
       <div id="share-overlay" class="hidden fixed inset-0 bg-slate-950/40 backdrop-blur-sm z-40" aria-hidden="true"></div>
-      <aside id="panel-share" class="fixed top-0 right-0 h-full w-full max-w-2xl bg-white dark:bg-slate-900 shadow-2xl z-50 flex flex-col transform translate-x-full transition-transform duration-300 border-l border-slate-200 dark:border-slate-800 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Share form">
+      <aside id="panel-share" class="fixed top-0 right-0 h-full w-full max-w-2xl bg-white dark:bg-slate-900 shadow-2xl z-50 flex flex-col transform translate-x-full transition-transform duration-300 border-l border-slate-200 dark:border-slate-800 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Publish form">
         <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex-shrink-0">
-          <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Share your form</h2>
+          <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Publish</h2>
           <button id="share-close-btn" type="button" class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:border-primary hover:text-primary transition-colors"><span class="material-symbols-outlined icon-sm">close</span></button>
         </div>
         <div class="max-w-3xl mx-auto p-6 sm:p-8">
 
           <!-- Header -->
           <div class="mb-6">
-            <h2 class="text-lg font-bold text-slate-900 dark:text-slate-100">Share your form</h2>
-            <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Publish a link people can open and submit — no account, no code.</p>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-slate-100">Publish your form</h2>
+            <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Create a live link now. After publishing, copy the link or open Responses from this workspace.</p>
           </div>
 
           <div id="share-publish-section" class="mb-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -578,7 +649,7 @@
             <div id="share-publish-idle">
               <div class="flex items-center gap-3 mb-1">
                 <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:rgba(37,99,235,0.1);">
-                  <span class="material-symbols-outlined" style="color:#2563eb;">ios_share</span>
+                  <span class="material-symbols-outlined" style="color:#2563eb;">publish</span>
                 </div>
                 <div>
                   <p class="font-semibold text-slate-900 dark:text-slate-100">Publish this form</p>
@@ -588,7 +659,7 @@
                 </div>
               </div>
               <button id="share-publish-btn" type="button" class="btn-primary w-full sm:w-auto mt-4">
-                <span class="material-symbols-outlined icon-sm">ios_share</span>Publish form
+                <span class="material-symbols-outlined icon-sm">publish</span>Publish form
               </button>
               <p id="share-publish-error" class="hidden mt-3 text-xs text-red-600 dark:text-red-400"></p>
             </div>
@@ -630,16 +701,19 @@
           </div>
 
           <!-- B: Serverless Hosting -->
-          <div class="mb-8">
-            <h3 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">Serverless Hosting</h3>
-            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <details id="share-cloudflare" class="group mb-8 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-3 p-5">
+              <span><span class="block text-sm font-semibold text-slate-900 dark:text-slate-100">Deploy to your Cloudflare</span><span class="mt-1 block text-xs text-slate-500 dark:text-slate-400">Your form and its responses live in your own Cloudflare account (Workers + D1, free tier).</span></span>
+              <span class="material-symbols-outlined text-slate-400 transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="border-t border-slate-200 p-5 dark:border-slate-800">
               <div class="flex items-center gap-3 mb-4">
                 <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:rgba(245,158,11,0.1);">
                   <span class="material-symbols-outlined" style="color:#f59e0b;">cloud</span>
                 </div>
                 <div class="flex-1 min-w-0">
                   <p class="font-semibold text-slate-900 dark:text-slate-100">Cloudflare Workers</p>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Deploy as a serverless endpoint — your account, your data</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Responses are stored in a D1 database in your own Cloudflare account — we never see them</p>
                 </div>
                 <a id="deploy-cloudflare" href="#" class="flex-shrink-0 flex items-center gap-1 text-xs text-amber-600 dark:text-amber-400 hover:underline">
                   <span class="material-symbols-outlined" style="font-size:14px;">open_in_new</span>Use App
@@ -657,6 +731,7 @@
                 <div>
                   <label for="cf-api-token" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">API Token</label>
                   <input id="cf-api-token" type="password" class="preview-input" placeholder="Cloudflare API token">
+                  <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Your token is sent once through the GIC bridge to Cloudflare to create the deployment; it is never stored.</p>
                 </div>
                 <div>
                   <label for="cf-workers-subdomain" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Workers Subdomain <span class="font-normal text-slate-400">(optional)</span></label>
@@ -666,11 +741,19 @@
                   <label for="cf-worker-name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Worker Name <span class="font-normal text-slate-400">(optional)</span></label>
                   <input id="cf-worker-name" type="text" class="preview-input" placeholder="auto-generated">
                 </div>
+                <div class="md:col-span-2">
+                  <label for="cf-responses-password" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Responses page password</label>
+                  <input id="cf-responses-password" type="password" class="preview-input" autocomplete="new-password" minlength="10" placeholder="At least 10 characters — protects /responses">
+                  <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Used to open <code>/responses</code> on your deployed form. Only a salted hash is uploaded; the password never leaves this browser. Enter it again on every re-deploy.</p>
+                </div>
               </div>
               <div class="flex flex-wrap gap-2 mb-3">
                 <button id="deploy-direct-btn" class="btn-primary" style="width:auto;padding:8px 14px;">
                   <span class="material-symbols-outlined icon-sm">rocket_launch</span>Deploy to Cloudflare
                 </button>
+                <a id="cf-download-project" href="#" class="inline-flex items-center gap-1 self-center text-xs text-slate-500 hover:text-primary hover:underline dark:text-slate-400">
+                  <span class="material-symbols-outlined" style="font-size:14px;">download</span>Prefer full control? Download project (wrangler)
+                </a>
               </div>
               <div id="deploy-status"></div>
               <div id="cf-help-text" class="hidden mt-4 rounded-xl bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-900 p-4 text-xs text-sky-800 dark:text-sky-300 space-y-2">
@@ -679,13 +762,14 @@
                   <li>Sign up for a free Cloudflare account at <a href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener" class="text-primary hover:underline">dash.cloudflare.com</a> (no credit card required).</li>
                   <li>Go to the <strong>Workers &amp; Pages</strong> section in the dashboard.</li>
                   <li>Your <strong>Account ID</strong> is on the right sidebar of the Workers overview page — it&apos;s a 32-character hex string.</li>
-                  <li>Create an <strong>API Token</strong>: go to <strong>My Profile → API Tokens</strong>, click <strong>Create Token</strong>, choose <strong>Edit Cloudflare Workers</strong> template, and copy the token.</li>
+                  <li>Create an <strong>API Token</strong>: go to <strong>My Profile → API Tokens</strong>, click <strong>Create Token</strong>, choose the <strong>Edit Cloudflare Workers</strong> template, and <strong>add one more permission: Account → D1 → Edit</strong> (needed to create the database that stores your responses). Copy the token.</li>
                   <li>Optionally set a <strong>Workers Subdomain</strong> (e.g. <code>my-forms</code>) under Workers &amp; Pages → Your subdomain.</li>
                 </ol>
-                <p class="text-sky-600 dark:text-sky-400">All Cloudflare plans include a free tier with 100k requests/day on Workers.</p>
+                <p>Deploying creates a D1 database named <code>gic-form-&lt;name&gt;</code> in your account (re-deploying reuses it and never wipes data). Submissions are saved there; open <code>/responses</code> on your form URL to view them or download a CSV.</p>
+                <p class="text-sky-600 dark:text-sky-400">Cloudflare's free plan includes 100k Worker requests/day and D1 (5 GB, about 100k rows written/day) — no credit card required. We don't store responses for you in this mode.</p>
               </div>
             </div>
-          </div>
+          </details>
 
           <details id="share-advanced" class="group">
             <summary class="mb-4 flex cursor-pointer select-none items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
@@ -1078,13 +1162,11 @@
             <button type="button" class="create-back-btn text-xs text-slate-500 hover:text-primary mb-4 flex items-center gap-1" data-back-to="create-choice-step"><span class="material-symbols-outlined icon-sm">arrow_back</span>Back</button>
             <label for="create-prompt" class="block text-sm font-semibold text-slate-900 dark:text-slate-100 mb-2">Describe the form you need</label>
             <textarea id="create-prompt" rows="3" placeholder="e.g. A customer satisfaction survey for a coffee shop with 8 questions" class="w-full text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3 focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-colors"></textarea>
-            <div id="create-bridge-note" class="hidden mt-2 text-xs text-amber-600 dark:text-amber-400">AI features are being configured. Subscribe now to be ready when they launch.</div>
+            <div id="create-bridge-note" class="hidden mt-2 text-xs text-amber-600 dark:text-amber-400"><span class="gic-pricing-off">AI features are being configured and will be available soon.</span><span class="gic-pricing-ui">AI features are being configured. Subscribe now to be ready when they launch.</span></div>
             <button type="button" id="btn-generate" class="btn-primary mt-3" style="width:auto;padding:8px 16px;"><span class="material-symbols-outlined icon-sm">auto_awesome</span><span id="btn-generate-label">Generate Form</span></button>
             <div id="create-output-panel" class="hidden mt-4">
               <div id="create-status-label" class="hidden text-xs text-slate-500 mb-2 animate-pulse">Generating…</div>
-              <button type="button" id="create-yaml-toggle" class="text-xs text-primary hover:underline mb-2">View YAML</button>
-              <div id="create-yaml-wrap" class="hidden"><pre id="create-output-pre" class="max-h-72 overflow-auto m-0 rounded-xl border border-slate-200 dark:border-slate-700"><code id="create-output-code" class="language-yaml text-sm"></code></pre></div>
-              <button type="button" id="btn-load-generated" class="hidden btn-primary mt-3" style="width:auto;padding:8px 16px;">Use this form</button>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Your form is ready. Opening Live Preview so you can review it or choose Edit Form.</p>
             </div>
           </div>
 
@@ -1275,14 +1357,56 @@
       <button id="responses-export-btn" type="button" class="btn-outline" style="width:auto;padding:6px 12px;font-size:12px;">
         <span class="material-symbols-outlined icon-sm">download</span>Export CSV
       </button>
-      <button id="responses-close-btn" class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:border-primary hover:text-primary transition-colors">
+      <button id="responses-print-btn" type="button" class="btn-outline" style="width:auto;padding:6px 12px;font-size:12px;">
+        <span class="material-symbols-outlined icon-sm">print</span>Print summary
+      </button>
+      <button id="responses-close-btn" type="button" aria-label="Close responses" class="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:border-primary hover:text-primary transition-colors">
         <span class="material-symbols-outlined icon-sm">close</span>
       </button>
     </div>
   </div>
   <div class="flex-1 overflow-y-auto p-5">
+    <div id="responses-insights-controls" class="mb-5 grid grid-cols-1 gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3 sm:grid-cols-2 dark:border-slate-800 dark:bg-slate-950/40">
+      <label class="text-xs font-medium text-slate-600 dark:text-slate-300">From<input id="responses-filter-from" type="date" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"></label>
+      <label class="text-xs font-medium text-slate-600 dark:text-slate-300">To<input id="responses-filter-to" type="date" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"></label>
+      <label class="text-xs font-medium text-slate-600 dark:text-slate-300">Filter question<select id="responses-filter-qid" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"><option value="">All questions</option></select></label>
+      <label class="text-xs font-medium text-slate-600 dark:text-slate-300">Exact answer<input id="responses-filter-value" type="text" list="responses-filter-values" placeholder="Choose or enter an exact answer" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"><datalist id="responses-filter-values"></datalist></label>
+      <button id="responses-refresh-btn" type="button" class="btn-primary sm:col-span-2">Apply filters</button>
+    </div>
+    <section id="payment-management" class="hidden mb-5 rounded-xl border border-amber-200 bg-amber-50/70 p-4 dark:border-amber-900/60 dark:bg-amber-950/20" aria-labelledby="payment-management-title">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <h3 id="payment-management-title" class="text-sm font-semibold text-amber-950 dark:text-amber-100">Stripe Checkout payments</h3>
+          <p class="mt-1 text-xs text-amber-900/80 dark:text-amber-200/80">Owner-only controls. Restricted keys and webhook secrets are sent once over the secure bridge, then cleared from these fields.</p>
+        </div>
+        <button id="payment-management-refresh" type="button" class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;">Refresh</button>
+      </div>
+      <p id="payment-management-status" class="mt-3 text-xs text-slate-700 dark:text-slate-200" role="status"></p>
+      <div class="mt-2 flex flex-wrap items-center gap-2"><p id="payment-management-webhook" class="break-all text-xs text-slate-600 dark:text-slate-300"></p><button id="payment-webhook-copy" type="button" class="btn-outline" style="width:auto;padding:4px 8px;font-size:11px;">Copy URL</button></div>
+      <div class="mt-3 grid gap-3 sm:grid-cols-2">
+        <label class="text-xs font-medium text-slate-700 dark:text-slate-200">Restricted Stripe key
+          <input id="payment-secret-key" type="password" autocomplete="new-password" spellcheck="false" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 font-mono text-xs dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100" placeholder="rk_test_…">
+        </label>
+        <label class="text-xs font-medium text-slate-700 dark:text-slate-200">Webhook signing secret
+          <input id="payment-webhook-secret" type="password" autocomplete="new-password" spellcheck="false" class="mt-1 w-full rounded-lg border border-slate-200 bg-white px-2 py-1.5 font-mono text-xs dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100" placeholder="whsec_…">
+        </label>
+      </div>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <button id="payment-config-save" type="button" class="btn-primary" style="width:auto;padding:6px 10px;font-size:12px;">Configure</button>
+        <button id="payment-config-rotate" type="button" class="btn-outline" style="width:auto;padding:6px 10px;font-size:12px;">Rotate credentials</button>
+        <button id="payment-config-remove" type="button" class="btn-outline" style="width:auto;padding:6px 10px;font-size:12px;">Remove credentials</button>
+      </div>
+      <div id="payment-attempts" class="mt-4"></div>
+    </section>
     <div id="responses-list-body"></div>
     <button id="responses-load-more-btn" type="button" class="hidden btn-outline w-full mt-3 text-sm">Load more</button>
+    <section id="response-detail" class="hidden" aria-live="polite">
+      <div class="mb-3 flex items-center justify-between gap-3">
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-slate-100">Response detail</h3>
+        <button id="response-detail-close" type="button" class="btn-outline" style="width:auto;padding:5px 9px;font-size:12px;">Back to insights</button>
+      </div>
+      <div id="response-detail-body"></div>
+    </section>
   </div>
 </aside>
 
@@ -1354,6 +1478,7 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" integrity="sha384-vtjasyidUo0kW94K5MXDXntzOJpQgBKXmE7e2Ga4LG0skTTLeBi97eFAXsqewJjw" crossorigin="anonymous"></script>
+<script src="docs/assets/monetization-config.js"></script>
 <script src="docs/assets/pro-gate.js"></script>
 <script src="docs/assets/deploy-integrations.js"></script>
 <script src="docs/assets/qr-encoder.js"></script>
